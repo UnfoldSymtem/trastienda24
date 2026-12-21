@@ -91,7 +91,7 @@ cuerpo=f"""<body>
 <header class="top"><div class="w"><a class="marca" href="index.html">Trastienda 24</a><a class="vol" href="index.html">Volver al inicio</a></div></header>
 <main class="w" id="contenido">
 <h1>Términos y condiciones</h1>
-<p class="fecha">Última actualización: 20 de diciembre de 2026</p>
+<p class="fecha">Última actualización: 21 de diciembre de 2026</p>
 <p class="intro">Estas son las reglas para contratar una página con Trastienda 24. Están escritas en palabras sencillas. Si algo no queda claro, escríbanos antes de contratar.</p>
 {idx}
 {h}
@@ -108,7 +108,7 @@ cuerpop=f"""<body>
 <header class="top"><div class="w"><a class="marca" href="index.html">Trastienda 24</a><a class="vol" href="index.html">Volver al inicio</a></div></header>
 <main class="w" id="contenido">
 <h1>Aviso de privacidad</h1>
-<p class="fecha">Última actualización: 20 de diciembre de 2026</p>
+<p class="fecha">Última actualización: 21 de diciembre de 2026</p>
 <p class="intro">Aquí explicamos qué datos suyos usamos, para qué y cómo puede pedirnos verlos, corregirlos o borrarlos.</p>
 {idxp}
 {hp}

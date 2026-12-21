@@ -12,6 +12,7 @@ Usamos solo los datos que usted nos da al escribirnos o al contratar:
 - **De su negocio:** nombre y giro del negocio, productos, precios, fotos, textos, logo y horarios que nos mande para hacer su página.
 - **Para cobrar:** el comprobante de su pago (banco, nombre de quien paga y monto). Nunca pedimos números de tarjeta, contraseñas ni códigos.
 - **Para facturar, solo si nos pide factura:** RFC, nombre o razón social, régimen fiscal y código postal.
+- **En videollamadas:** lo que nos cuente sobre su negocio. No grabamos las videollamadas sin su permiso.
 
 **No pedimos datos sensibles** (salud, religión, origen étnico, opiniones políticas, vida sexual ni datos genéticos o biométricos). Por favor no nos los mande. Si llegan por error, los borramos.
 
