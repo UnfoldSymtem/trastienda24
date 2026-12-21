@@ -1,4 +1,4 @@
-# Trastienda 24 · trastienda24.com
+# Trastienda 24 · Páginas que venden · trastienda24.com
 User-agent: *
 Allow: /
 Disallow: /demos/
