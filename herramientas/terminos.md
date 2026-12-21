@@ -42,15 +42,15 @@ El servicio **no incluye**, salvo acuerdo por escrito:
 
 ## 5. Planes
 
-Los precios son pago único por la Página, en pesos mexicanos, y no incluyen IVA.
+Los precios son pago único por la Página, en pesos mexicanos, con IVA incluido.
 
 | Plan | Precio | Productos | Incluye |
 | --- | --- | --- | --- |
-| Esencial | $1,500 + IVA | Hasta 10 | Fotos, botón de pedido por WhatsApp y dirección web gratis a nombre del Cliente. |
-| Trastienda | $2,500 + IVA | Hasta 25 | Lo de Esencial, cálculo automático del precio, fecha y hora de entrega o cita, aviso de privacidad base y hasta 3 piezas en 3D. |
-| Trastienda Plus | $4,500 + IVA | Hasta 60 | Lo de Trastienda, piezas en 3D sin límite, dominio .com por un año, 3 meses de Mantenimiento y estadísticas de visitas. |
+| Esencial | $1,500 | Hasta 10 | Fotos, botón de pedido por WhatsApp y dirección web gratis a nombre del Cliente. |
+| Trastienda | $2,500 | Hasta 25 | Lo de Esencial, cálculo automático del precio, fecha y hora de entrega o cita, aviso de privacidad base y hasta 3 piezas en 3D. |
+| Trastienda Plus | $4,500 | Hasta 60 | Lo de Trastienda, piezas en 3D sin límite, dominio .com por un año, 3 meses de Mantenimiento y estadísticas de visitas. |
 
-Extra **Pagos en línea**: +$3,000 + IVA con Trastienda y +$2,000 + IVA con Trastienda Plus. No está disponible en Esencial.
+Extra **Pagos en línea**: +$3,000 con Trastienda y +$2,000 con Trastienda Plus. No está disponible en Esencial.
 
 Un "producto" es cada artículo o servicio distinto del catálogo. Sus tamaños, sabores o colores cuentan como el mismo producto. Agregar productos por encima del límite del Plan se cotiza aparte.
 
@@ -72,7 +72,7 @@ Los plazos se detienen mientras esperamos material, respuestas o pagos del Clien
 
 ## 7. Precios e impuestos
 
-Los precios publicados están en pesos mexicanos y **no incluyen IVA**. A cada precio se le suma el IVA vigente (hoy 16 %). Antes de cada pago le decimos por escrito el monto total con IVA. Por ejemplo, el plan Esencial cuesta $1,500 + $240 de IVA = $1,740.
+Los precios publicados están en pesos mexicanos y **ya incluyen IVA**. El precio que ve es el total que paga: no se suma nada más. Por ejemplo, el plan Esencial cuesta $1,500 en total.
 
 Si el Cliente necesita factura, debe pedirla con sus datos fiscales dentro del mismo mes del pago.
 
@@ -97,7 +97,7 @@ La devolución se hace por el mismo medio de pago, en un máximo de 10 días há
 
 ## 10. Mantenimiento mensual
 
-El Mantenimiento es **opcional** y cuesta $300 al mes + IVA. Incluye hasta 10 cambios al mes de precios, fotos, textos o productos ya existentes, hechos en un máximo de 2 días hábiles. No incluye secciones nuevas ni cambios de diseño; esos se cotizan.
+El Mantenimiento es **opcional** y cuesta $300 al mes, con IVA incluido. Incluye hasta 10 cambios al mes de precios, fotos, textos o productos ya existentes, hechos en un máximo de 2 días hábiles. No incluye secciones nuevas ni cambios de diseño; esos se cotizan.
 
 - Se paga por adelantado cada mes. Los cambios que no se usen no se acumulan.
 - El Cliente puede **cancelarlo cuando quiera**, por WhatsApp o por correo, sin penalización y sin dar razones. Confirmamos la cancelación por escrito y no hacemos más cobros desde el siguiente mes.
