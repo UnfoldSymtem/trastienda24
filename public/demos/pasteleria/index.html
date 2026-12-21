@@ -230,8 +230,8 @@ let P=null,sucio=true,vis=true,pop=0,meta=-.12,ult='',arr=null,mano=0,cv=$('lien
 const vista3=s=>({tam:+s.tam,betunC:C.betun[s.betun].c,adornoC:C.betun[s.betun].a,letraC:C.betun[s.betun].l,panC:C.pan[s.pan].c,rellenoC:C.relleno[s.relleno].c,trozos:C.relleno[s.relleno].t,deco:s.deco,velas:s.velas,msj:s.msj.trim(),corte:s.corte});
 window.__pastel={vista3,FAV,TIPOS};
 const pinta=()=>{if(!P)return;const v=vista3(S),k=JSON.stringify(v);if(k===ult)return;const sal=ult!=='';ult=k;P.poner(v);sucio=true;if(sal&&!quieto)pop=performance.now()};
-function cuadro(t){requestAnimationFrame(cuadro);if(!P||!vis||document.hidden)return;let e=1;if(pop){const q=(t-pop)/620;if(q>=1)pop=0;else e=1+Math.sin(q*Math.PI*3)*.055*Math.exp(-q*3.4)}
- const idle=!quieto&&!arr&&t-mano>2500?Math.sin((t-mano-2500)/2600)*.3:0,obj=meta+idle,dy=obj-P.yaw;if(Math.abs(dy)>.0006){P.yaw+=quieto?dy:dy*(arr?.5:.07);sucio=true}if(pop||(S.velas&&!quieto))sucio=true;
+function cuadro(t){requestAnimationFrame(cuadro);if(!P||document.hidden||(!vis&&!sucio))return;let e=1;if(pop){const q=(t-pop)/620;if(q>=1)pop=0;else e=1+Math.sin(q*Math.PI*3)*.055*Math.exp(-q*3.4)}
+ const idle=vis&&!quieto&&!arr&&t-mano>2500?Math.sin((t-mano-2500)/2600)*.3:0,obj=meta+idle,dy=obj-P.yaw;if(Math.abs(dy)>.0006){P.yaw+=quieto?dy:dy*(arr?.5:.07);sucio=true}if(pop||(S.velas&&!quieto))sucio=true;
  if(!sucio)return;sucio=false;const r=cv.getBoundingClientRect();try{P.dibujar(Math.max(50,r.width),Math.max(50,r.height),{dpr:Math.min(devicePixelRatio||1,innerWidth<=860?1.75:2),esc:e,t:quieto?0:t,aire:innerWidth<=860?1.02:1.06})}catch(er){P=null;rehacer()}}
 /* Si el teléfono apaga el 3D (por ejemplo, al ir a WhatsApp y volver), se vuelve a armar el pastel */
 const sinTresD=()=>{P=null;cv.hidden=true;$('poster').hidden=false;$('corte').hidden=true};
