@@ -86,7 +86,7 @@ Los plazos se detienen mientras esperamos material, respuestas o pagos del Clien
 
 ## 7. Comunicación y videollamadas
 
-- **Horario de atención:** lunes a viernes, de 10:00 a 18:00 horas, hora del centro de México. Los mensajes que lleguen fuera de ese horario se atienden el siguiente día hábil.
+- **Horario de atención:** todos los días, de 7:00 a 18:00 horas, hora del centro de México. Los mensajes que lleguen fuera de ese horario se atienden al día siguiente.
 - **Respuesta:** contestamos en un máximo de 1 día hábil.
 - **Videollamadas:** se agendan con anticipación y **se graban** para tener constancia de lo que se acuerda. Lo avisamos al agendar y al empezar cada llamada. Si el Cliente no acepta que se grabe, no hacemos la llamada y seguimos por escrito.
 - **Grabaciones:** solo las ve nuestro equipo. No las publicamos ni las compartimos, salvo que una autoridad las pida conforme a la ley. Las guardamos hasta 12 meses después de terminar el proyecto y luego las borramos. El Cliente puede pedirnos una copia de las llamadas en las que participó.
