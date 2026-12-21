@@ -42,7 +42,7 @@ El servicio **no incluye**, salvo acuerdo por escrito:
 
 ## 5. Planes
 
-Los precios son pago único por la Página, en pesos mexicanos, con IVA incluido.
+Los precios son pago único por la Página, en pesos mexicanos.
 
 | Plan | Precio | Productos | Incluye |
 | --- | --- | --- | --- |
@@ -70,9 +70,9 @@ Hacemos un número limitado de Demos gratis por semana. Podemos no aceptar un pr
 
 Los plazos se detienen mientras esperamos material, respuestas o pagos del Cliente. Si el Cliente no responde en 30 días naturales, damos el proyecto por cerrado; retomarlo después se cotiza como trabajo nuevo.
 
-## 7. Precios e impuestos
+## 7. Precios
 
-Los precios publicados están en pesos mexicanos y **ya incluyen IVA**. El precio que ve es el total que paga: no se suma nada más. Por ejemplo, el plan Esencial cuesta $1,500 en total.
+Los precios publicados están en pesos mexicanos. Antes de cada pago le confirmamos por escrito el monto a pagar.
 
 Si el Cliente necesita factura, debe pedirla con sus datos fiscales dentro del mismo mes del pago.
 
@@ -97,7 +97,7 @@ La devolución se hace por el mismo medio de pago, en un máximo de 10 días há
 
 ## 10. Mantenimiento mensual
 
-El Mantenimiento es **opcional** y cuesta $300 al mes, con IVA incluido. Incluye hasta 10 cambios al mes de precios, fotos, textos o productos ya existentes, hechos en un máximo de 2 días hábiles. No incluye secciones nuevas ni cambios de diseño; esos se cotizan.
+El Mantenimiento es **opcional** y cuesta $300 al mes. Incluye hasta 10 cambios al mes de precios, fotos, textos o productos ya existentes, hechos en un máximo de 2 días hábiles. No incluye secciones nuevas ni cambios de diseño; esos se cotizan.
 
 - Se paga por adelantado cada mes. Los cambios que no se usen no se acumulan.
 - El Cliente puede **cancelarlo cuando quiera**, por WhatsApp o por correo, sin penalización y sin dar razones. Confirmamos la cancelación por escrito y no hacemos más cobros desde el siguiente mes.
@@ -143,7 +143,7 @@ No hacemos páginas para productos o servicios ilegales, armas, drogas, contenid
 
 - La cuenta de Mercado Pago es **del Cliente**, a su nombre, y el Cliente la abre y la verifica. El dinero de las ventas llega directo a esa cuenta.
 - Trastienda 24 **nunca recibe, guarda ni maneja** el dinero de las ventas, ni ve los datos de las tarjetas de los Compradores. Esos datos se escriben en la ventana segura de Mercado Pago.
-- Mercado Pago cobra su comisión por cada venta (alrededor de 3.5 % más IVA hoy). Esa comisión la fija y la puede cambiar Mercado Pago, no nosotros. Trastienda 24 no cobra comisión por venta.
+- Mercado Pago cobra su comisión por cada venta (hoy, alrededor de 3.5 % por venta). Esa comisión la fija y la puede cambiar Mercado Pago, no nosotros. Trastienda 24 no cobra comisión por venta.
 - Los contracargos, reembolsos, aclaraciones, fraudes y retenciones de dinero se resuelven entre el Cliente, el Comprador y Mercado Pago, con las reglas de Mercado Pago.
 - Antes de entregar, hacemos una compra real de prueba. Incluimos 3 meses de apoyo para configurar cobros y reembolsos.
 - La llave secreta de Mercado Pago se guarda cifrada en la cuenta de Cloudflare del Cliente, nunca en el chat ni en el código visible. El Cliente no debe compartirla. Si la cambia, debe avisarnos para que la Página siga cobrando.
