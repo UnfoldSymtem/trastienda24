@@ -12,7 +12,7 @@ Usamos solo los datos que usted nos da al escribirnos o al contratar:
 - **De su negocio:** nombre y giro del negocio, productos, precios, fotos, textos, logo y horarios que nos mande para hacer su página.
 - **Para cobrar:** el comprobante de su pago (banco, nombre de quien paga y monto). Nunca pedimos números de tarjeta, contraseñas ni códigos.
 - **Para facturar, solo si nos pide factura:** RFC, nombre o razón social, régimen fiscal y código postal.
-- **En videollamadas:** lo que nos cuente sobre su negocio. No grabamos las videollamadas sin su permiso.
+- **En videollamadas:** su imagen, su voz y lo que nos cuente sobre su negocio. Las videollamadas se graban; se lo avisamos antes y al empezar.
 
 **No pedimos datos sensibles** (salud, religión, origen étnico, opiniones políticas, vida sexual ni datos genéticos o biométricos). Por favor no nos los mande. Si llegan por error, los borramos.
 
@@ -25,6 +25,7 @@ Usamos solo los datos que usted nos da al escribirnos o al contratar:
 - Hacer, publicar, mantener y dar soporte a su página.
 - Cobrar, dar recibos y, si la pide, emitir su factura.
 - Atender aclaraciones, garantías y reclamos.
+- Tener constancia de lo que acordamos en las videollamadas y aclarar dudas sobre el proyecto.
 - Cumplir con lo que pidan las leyes y las autoridades.
 
 **Para algo extra, que puede rechazar:**
@@ -40,7 +41,7 @@ Si no quiere recibir promociones, escríbanos "No quiero promociones" por WhatsA
 Para trabajar usamos estos proveedores. Ellos guardan o mueven datos por nuestra cuenta y solo para darnos su servicio:
 
 - **Cloudflare:** guarda y entrega nuestro sitio, lo protege de ataques y cuenta visitas.
-- **Google (Gmail):** nuestro correo.
+- **Google (Gmail, Meet y Drive):** nuestro correo, las videollamadas y donde guardamos las grabaciones y archivos del proyecto.
 - **Meta (WhatsApp, Instagram y Facebook) y TikTok:** donde recibimos y contestamos mensajes.
 - **GitHub:** guarda los archivos de las páginas que hacemos.
 
@@ -62,7 +63,7 @@ Usted es responsable de esos datos y debe tener su propio aviso de privacidad. S
 
 ## 7. Cuánto tiempo guardamos sus datos
 
-Mientras trabajemos juntos y después, solo el tiempo que pidan las leyes (por ejemplo, las fiscales) o el necesario para atender una aclaración. Después los borramos.
+Mientras trabajemos juntos y después, solo el tiempo que pidan las leyes (por ejemplo, las fiscales) o el necesario para atender una aclaración. Después los borramos. Las grabaciones de videollamadas se guardan hasta 12 meses después de terminar el proyecto.
 
 ## 8. Sus derechos (ARCO)
 

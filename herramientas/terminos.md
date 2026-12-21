@@ -88,8 +88,10 @@ Los plazos se detienen mientras esperamos material, respuestas o pagos del Clien
 
 - **Horario de atención:** lunes a viernes, de 10:00 a 18:00 horas, hora del centro de México. Los mensajes que lleguen fuera de ese horario se atienden el siguiente día hábil.
 - **Respuesta:** contestamos en un máximo de 1 día hábil.
-- **Videollamadas:** se agendan con anticipación. No las grabamos sin permiso de las dos partes.
-- **Lo que vale es lo escrito:** después de cada videollamada enviamos un resumen por WhatsApp o correo con lo acordado. Si el Cliente no lo corrige en 2 días hábiles, ese resumen cuenta como el acuerdo.
+- **Videollamadas:** se agendan con anticipación y **se graban** para tener constancia de lo que se acuerda. Lo avisamos al agendar y al empezar cada llamada. Si el Cliente no acepta que se grabe, no hacemos la llamada y seguimos por escrito.
+- **Grabaciones:** solo las ve nuestro equipo. No las publicamos ni las compartimos, salvo que una autoridad las pida conforme a la ley. Las guardamos hasta 12 meses después de terminar el proyecto y luego las borramos. El Cliente puede pedirnos una copia de las llamadas en las que participó.
+- **Contraseñas fuera de cámara:** cuando el Cliente escriba una contraseña o un código, pausamos la grabación o el Cliente deja de compartir pantalla.
+- **Lo que vale es lo escrito:** después de cada videollamada enviamos un resumen por WhatsApp o correo con lo acordado. Si el Cliente no lo corrige en 2 días hábiles, ese resumen cuenta como el acuerdo. La grabación sirve para aclarar cualquier duda.
 - **Trato respetuoso:** si hay insultos, amenazas o acoso hacia nuestro equipo, podemos terminar el proyecto. Aplica lo dicho en la sección 10 para el dinero ya pagado.
 
 ## 8. Precios
@@ -138,9 +140,9 @@ El Mantenimiento es **opcional** y cuesta $300 al mes. Incluye hasta 10 cambios 
 
 ## 12. Rondas de cambios
 
-Antes de la Publicación se incluyen **2 Rondas de cambios**. Cada Ronda es una sola lista de cambios enviada junta por escrito. Los cambios sueltos que lleguen después cuentan como una Ronda nueva.
+Antes de la Publicación se incluyen **3 Rondas de cambios**. Cada Ronda es una sola lista de cambios enviada junta por escrito. Los cambios sueltos que lleguen después cuentan como una Ronda nueva.
 
-Después de las 2 Rondas, los cambios se hacen con el Mantenimiento o con una Cotización. Cambiar el giro, el diseño completo o el Plan no es una Ronda: se cotiza como trabajo nuevo.
+Después de las 3 Rondas, los cambios se hacen con el Mantenimiento o con una Cotización. Cambiar el giro, el diseño completo o el Plan no es una Ronda: se cotiza como trabajo nuevo.
 
 ## 13. Entrega y aceptación
 
