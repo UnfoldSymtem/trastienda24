@@ -3,6 +3,7 @@ S='/home/claude/vv/site/'
 def inl(t):
     t=html.escape(t,quote=False)
     t=re.sub(r'\*\*(.+?)\*\*',r'<strong>\1</strong>',t)
+    t=re.sub(r'\[([^\]]+)\]\(([a-z0-9./#-]+)\)',r'<a href="\2">\1</a>',t)
     t=re.sub(r'\[([A-ZÁÉÍÓÚÑ ][A-ZÁÉÍÓÚÑ :,.\-]+)\]',r'<mark>[\1]</mark>',t)
     return t
 def md(src):
@@ -95,10 +96,27 @@ cuerpo=f"""<body>
 {idx}
 {h}
 </main>
-<footer class="pie"><div class="w">© 2026 Trastienda 24 · <a href="index.html">Inicio</a></div></footer>
+<footer class="pie"><div class="w">© 2026 Trastienda 24 · <a href="index.html">Inicio</a> · <a href="privacidad.html">Aviso de privacidad</a></div></footer>
 <style>{css}</style>
 </body>"""
 open(S+'terminos.html','w').write(pagina('Términos y condiciones · Trastienda 24','Reglas para contratar una página con Trastienda 24: planes, pagos, anticipo, cambios, propiedad de la página, pagos en línea y datos personales.',cuerpo,'.',canon='https://trastienda24.com/terminos.html'))
+# aviso de privacidad
+srcp=open('/home/claude/vv/privacidad.md').read()
+hp,tocp=md(srcp)
+idxp='<nav class="indice" aria-label="Índice"><details><summary>Ver índice</summary><ol>'+''.join(f'<li><a href="#{i}">{inl(t)}</a></li>' for i,t in tocp)+'</ol></details></nav>'
+cuerpop=f"""<body>
+<header class="top"><div class="w"><a class="marca" href="index.html">Trastienda 24</a><a class="vol" href="index.html">Volver al inicio</a></div></header>
+<main class="w" id="contenido">
+<h1>Aviso de privacidad</h1>
+<p class="fecha">Última actualización: 20 de diciembre de 2026</p>
+<p class="intro">Aquí explicamos qué datos suyos usamos, para qué y cómo puede pedirnos verlos, corregirlos o borrarlos.</p>
+{idxp}
+{hp}
+</main>
+<footer class="pie"><div class="w">© 2026 Trastienda 24 · <a href="index.html">Inicio</a> · <a href="terminos.html">Términos y condiciones</a></div></footer>
+<style>{css}</style>
+</body>"""
+open(S+'privacidad.html','w').write(pagina('Aviso de privacidad · Trastienda 24','Qué datos personales usa Trastienda 24, para qué, con quién se comparten y cómo ejercer sus derechos de acceso, rectificación, cancelación y oposición.',cuerpop,'.',canon='https://trastienda24.com/privacidad.html'))
 # 404
 cuerpo404="""<body>
 <header class="top"><div class="w"><a class="marca" href="/">Trastienda 24</a></div></header>

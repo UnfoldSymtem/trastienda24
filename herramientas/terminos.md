@@ -1,6 +1,6 @@
 ## 1. Quién presta el servicio
 
-Trastienda 24 es el nombre comercial de Carlo Alberto Contreras Juárez, persona física, con domicilio para oír y recibir notificaciones en [DOMICILIO PARA NOTIFICACIONES], Estado de México, México. En estos términos se le llama "Trastienda 24" o "nosotros".
+Trastienda 24 es el nombre comercial de Carlo Alberto Contreras Juárez, persona física, con domicilio para oír y recibir notificaciones en Calle Constitución Poniente 2, Villa Guerrero, C. P. 51760, Estado de México, México. En estos términos se le llama "Trastienda 24" o "nosotros".
 
 Sitio: trastienda24.com · WhatsApp 722 597 2043 · correo trastienda24@gmail.com · Instagram @vitrina_viva_.
 
@@ -202,11 +202,11 @@ Si detectamos un problema de seguridad que afecte la Página del Cliente, le avi
 
 ## 23. Datos personales
 
-Tratamos los datos del Cliente (nombre, teléfono, correo y datos del negocio) solo para hacer, cobrar y dar soporte a su Página, según nuestro **aviso de privacidad**, conforme a la Ley Federal de Protección de Datos Personales en Posesión de los Particulares de 2025.
+Tratamos los datos del Cliente (nombre, teléfono, correo y datos del negocio) solo para hacer, cobrar y dar soporte a su Página, según nuestro [aviso de privacidad](privacidad.html), conforme a la Ley Federal de Protección de Datos Personales en Posesión de los Particulares de 2025.
 
 Los datos de los Compradores van directo al Cliente por WhatsApp o a Mercado Pago. Trastienda 24 no los guarda. Si durante el Mantenimiento vemos algún dato de Compradores, lo tratamos solo por cuenta del Cliente, con confidencialidad, y no lo usamos para nada más.
 
-Nuestro sitio puede medir visitas con herramientas que no usan cookies ni identifican a las personas. Si un día usamos otras, lo diremos en el aviso de privacidad.
+Nuestro sitio mide visitas con Cloudflare Web Analytics, que no usa cookies ni identifica a las personas. Si un día usamos otras herramientas, lo diremos en el aviso de privacidad.
 
 ## 24. Tiendas de ejemplo
 
