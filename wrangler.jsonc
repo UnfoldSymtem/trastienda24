@@ -2,6 +2,10 @@
   // Configuración de Cloudflare para trastienda24.com
   "name": "trastienda24",
   "compatibility_date": "2026-12-01",
+  "routes": [
+    { "pattern": "trastienda24.com", "custom_domain": true },
+    { "pattern": "www.trastienda24.com", "custom_domain": true }
+  ],
   "assets": {
     "directory": "./public",
     "not_found_handling": "404-page",
