@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="es-MX">
+<head>
+<meta charset="utf-8">
+<title>Pastelería Rosa Migajón</title>
+<meta name="robots" content="noindex">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 32 32%22%3E%3Crect width=%2232%22 height=%2232%22 rx=%228%22 fill=%22%23b80f2e%22/%3E%3Ccircle cx=%2216%22 cy=%2216%22 r=%227%22 fill=%22%23f5a9bc%22/%3E%3C/svg%3E">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Arma tu pastel en línea, ve el precio al momento y pídelo por WhatsApp con 48 horas de anticipación.">
+<meta property="og:title" content="Pastelería Rosa Migajón"><meta property="og:description" content="Arma tu pastel, ve el precio al momento y pídelo por WhatsApp."><meta name="theme-color" content="#f5a9bc">
+<style>
+@font-face{font-family:'Caprasimo';font-style:normal;font-weight:400;font-display:swap;src:url(../../fonts/caprasimo-latin-400-normal.woff2) format('woff2')}
+@font-face{font-family:'Figtree';font-style:normal;font-weight:400;font-display:swap;src:url(../../fonts/figtree-latin-400-normal.woff2) format('woff2')}
+@font-face{font-family:'Figtree';font-style:normal;font-weight:500;font-display:swap;src:url(../../fonts/figtree-latin-500-normal.woff2) format('woff2')}
+@font-face{font-family:'Figtree';font-style:normal;font-weight:600;font-display:swap;src:url(../../fonts/figtree-latin-600-normal.woff2) format('woff2')}
+@font-face{font-family:'Figtree';font-style:normal;font-weight:700;font-display:swap;src:url(../../fonts/figtree-latin-700-normal.woff2) format('woff2')}
+@font-face{font-family:'Pacifico';font-style:normal;font-weight:400;font-display:swap;src:url(../../fonts/pacifico-latin-400-normal.woff2) format('woff2')}
+</style>
+<style>
+/* Idea: la caja rosa de pastelería. Rosa a sangre, cereza para la tinta y la acción, blanco de betún, mantequilla como apoyo. */
+:root{color-scheme:light;--rosa:#f5a9bc;--claro:#fbd3dc;--tinta:#4a0a1e;--cereza:#b80f2e;--blanco:#fffdfb;--mant:#ffd978;--linea:rgba(74,10,30,.2);--vh:clamp(190px,37svh,380px);--g:max(5vw,18px)}
+*{box-sizing:border-box;min-width:0}html{scroll-padding-top:72px;scroll-behavior:smooth}
+body{margin:0;background:var(--rosa);color:var(--tinta);font:400 17px/1.55 Figtree,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Caprasimo,Georgia,serif;font-weight:400;line-height:1.06;margin:0;text-wrap:balance}
+h2{font-size:clamp(32px,4.2vw,52px)}p{margin:0}a{color:inherit}[hidden]{display:none!important}img{max-width:100%;display:block}
+button,input,select{font:inherit;color:inherit}button{cursor:pointer}
+:focus-visible{outline:3px solid var(--tinta);outline-offset:3px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:0 26px;border:0;border-radius:99px;background:var(--cereza);color:#fff;font-weight:700;text-decoration:none;transition:background .15s,transform .15s}
+.btn:hover{background:#8f0a22}.btn:active{transform:scale(.97)}
+.btn.b2{background:var(--blanco);color:var(--tinta)}.btn.b2:hover{background:var(--claro)}
+.w{max-width:1240px;margin:0 auto}.band{padding:clamp(56px,8vw,112px) var(--g)}
+.num{font-variant-numeric:tabular-nums}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<style>
+.salta{position:absolute;left:-999px}.salta:focus{left:12px;top:12px;z-index:30;background:#fff;padding:12px}
+.nav{position:sticky;top:0;z-index:20;background:var(--rosa);padding:0 var(--g)}
+.nav .w{display:flex;align-items:center;gap:30px;height:72px}
+.logo{display:inline-flex;align-items:center;min-height:44px;font:400 24px/1 Caprasimo,Georgia,serif;text-decoration:none;margin-right:auto;white-space:nowrap}
+.nav a.l{font-weight:600;text-decoration:none;padding:12px 0;background:linear-gradient(currentColor,currentColor) 0 calc(100% - 9px)/0 2px no-repeat;transition:background-size .2s}.nav a.l:hover{background-size:100% 2px}
+.nav .btn{min-height:46px;padding:0 20px}
+@media(max-width:860px){.nav a.l{display:none}.nav .w{height:62px}}@media(max-width:420px){.logo{font-size:20px}.nav .btn{padding:0 16px;font-size:15px}}
+</style>
+<a class="salta" href="#arma">Ir a armar mi pastel</a>
+<header class="nav"><div class="w"><a class="logo" href="#inicio">Rosa Migajón</a><a class="l" href="#favoritos">Pasteles</a><a class="l" href="#pedido">Cómo se pide</a><a class="l" href="#visita">Visítanos</a><a class="btn" href="#arma">Armar mi pastel</a></div></header>
+
+<main>
+<style>
+.escena{padding:0 var(--g);position:relative}
+.escena>.w{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.12fr);column-gap:clamp(24px,4vw,64px);grid-template-areas:"intro vista" "form vista"}
+.intro{grid-area:intro;min-height:calc(100vh - 72px);min-height:calc(100svh - 72px);max-height:860px;display:flex;flex-direction:column;justify-content:center;padding:24px 0 48px}
+h1{font-size:clamp(40px,5.1vw,70px)}
+.intro>p{font-size:19px;margin:20px 0 30px;max-width:33em}
+.tipos{display:flex;flex-wrap:wrap;gap:10px;margin:0 0 30px;padding:0;border:0}.tipos legend{font-weight:600;margin-bottom:12px;padding:0}
+.tipos button{min-height:46px;padding:0 20px;border-radius:99px;border:2px solid var(--tinta);background:none;font-weight:600;transition:background .15s}.tipos button:hover{background:var(--claro)}.tipos button[aria-pressed=true]{background:var(--tinta);color:#fff}
+.vista{grid-area:vista;position:sticky;top:72px;height:calc(100vh - 72px);height:calc(100svh - 72px);max-height:860px;align-self:start}
+.vista::before{content:"";position:absolute;left:50%;top:50%;width:min(96%,78vh);aspect-ratio:1;border-radius:50%;background:var(--claro);transform:translate(-50%,-52%)}
+#lienzo,.poster{position:absolute;left:-5%;top:0;width:110%;max-width:none;height:100%}#lienzo{touch-action:pan-y;cursor:grab}#lienzo:active{cursor:grabbing}.poster{object-fit:contain}
+.barra{position:absolute;left:0;right:0;bottom:22px;display:flex;align-items:center;justify-content:space-between;gap:12px}
+.precio{background:var(--mant);border-radius:99px;padding:8px 24px;font:400 30px/1.2 Caprasimo,Georgia,serif}
+.barra button{min-height:46px;border:0;border-radius:99px;background:var(--blanco);font-weight:600;padding:0 20px}.barra button:hover{background:var(--claro)}
+.barra button[aria-pressed=true]{background:var(--tinta);color:#fff}
+@media(max-width:860px){.escena>.w{grid-template-columns:minmax(0,1fr);grid-template-areas:"intro" "vista" "form"}.intro{min-height:0;padding:16px 0 4px}.intro>p{font-size:17px;margin:12px 0 18px}.intro .btn{display:none}.tipos{gap:8px;margin-bottom:8px}.tipos legend{margin-bottom:8px}.tipos button{padding:0 15px;min-height:44px}
+.vista{top:62px;height:var(--vh);z-index:5;background:var(--rosa);margin:0 calc(var(--g)*-1)}.vista::before{width:auto;height:92%}#lienzo,.poster{left:0;width:100%}.barra{left:var(--g);right:var(--g);bottom:10px}.precio{font-size:24px;padding:6px 18px}}
+</style>
+<section class="escena" id="inicio"><div class="w">
+ <div class="intro">
+  <h1>Pasteles personalizados en Puerto Almendro</h1>
+  <p>Arma el tuyo aquí, ve el precio al momento y pídelo por WhatsApp. Lo horneamos en 48 horas.</p>
+  <fieldset class="tipos" id="tipos"><legend>¿Qué celebras?</legend></fieldset>
+  <div><a class="btn" href="#arma">Armar mi pastel</a></div>
+ </div>
+ <div class="vista" id="vista">
+  <img class="poster" id="poster" src="img/poster.webp" alt="Pastel de vainilla con chocolate, fresas y rosetones rosas" width="1100" height="1000" fetchpriority="high">
+  <canvas id="lienzo" role="img" aria-label="Tu pastel en 3D. Arrástralo para girarlo." hidden></canvas>
+  <div class="barra"><output class="precio num" id="precio">$1,040</output><button type="button" id="corte" aria-pressed="false">Ver por dentro</button></div>
+ </div>
+<style>
+.form{grid-area:form;padding:28px 0 56px;min-height:min(860px,calc(100svh - 72px));display:flex;flex-direction:column}.form>h2{margin-bottom:20px}
+.pasos{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:6px;margin-bottom:6px}.pasos button{min-height:48px;padding:10px 2px 0;border:0;border-top:5px solid rgba(74,10,30,.28);background:none;font-weight:600;font-size:16px;text-align:left;transition:border-color .2s}.pasos button.ya{border-color:var(--tinta)}.pasos button[aria-current]{border-color:var(--cereza);color:#8f0a22;font-weight:700}.pasos button:hover{border-color:var(--cereza)}
+.panel:focus{outline:0}.pie{display:flex;gap:12px;margin-top:auto;padding-top:22px}.pie .btn:last-child,.pie #sigue{flex:1}
+.dias{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px}.dias .op span{min-height:62px;padding:8px 4px;text-align:center}.dias small{line-height:1.2}
+.ligs{display:flex;gap:8px 24px;flex-wrap:wrap;margin-top:12px}
+.aviso{position:fixed;z-index:25;left:50%;top:84px;transform:translateX(-50%);display:flex;align-items:center;gap:18px;background:var(--tinta);color:#fff;border-radius:99px;padding:6px 8px 6px 24px;width:max-content;max-width:calc(100vw - 32px)}.aviso button{min-height:44px;border:0;border-radius:99px;background:var(--mant);color:var(--tinta);font-weight:700;padding:0 18px}
+.paso{border:0;padding:22px 0 6px;margin:0}
+.paso legend{float:left;width:100%;font:400 25px/1.15 Caprasimo,Georgia,serif;padding:0;margin-bottom:16px}.paso legend+*{clear:both}
+.ops{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.op{position:relative;display:block}.op input{position:absolute;inset:0;width:100%;height:100%;opacity:0;margin:0;cursor:pointer}
+.op span{display:flex;flex-direction:column;justify-content:center;min-height:64px;padding:11px 16px;background:var(--blanco);border-radius:14px;line-height:1.3;box-shadow:0 0 0 0 var(--cereza);transition:box-shadow .15s,transform .15s}
+.op b{font-weight:700}.op small{font-size:15px;color:#7a3a4d}.op:hover span{transform:translateY(-2px)}
+.op input:checked+span{box-shadow:0 0 0 3px var(--cereza)}.op input:focus-visible+span{outline:3px solid var(--tinta);outline-offset:5px}
+.cols{display:grid;grid-template-columns:repeat(auto-fill,minmax(76px,1fr));gap:14px 4px}.col{text-align:center;font-size:14px;line-height:1.2}.col i{display:block;width:56px;height:56px;margin:0 auto 7px;border-radius:50%;border:3px solid var(--blanco);transition:transform .15s}.col:hover i{transform:scale(1.06)}.col span{all:unset;display:block}.col input:checked+span i{outline:3px solid var(--cereza)}.op.col input:checked+span{box-shadow:none;font-weight:700}
+.campo{display:block;font-weight:600}.campo+.campo{margin-top:16px}.campo input,.campo select{display:block;width:100%;min-height:54px;margin-top:7px;padding:0 16px;border:2px solid transparent;border-radius:14px;background:var(--blanco);font-weight:400}.campo input:focus,.campo select:focus{border-color:var(--cereza);outline:0}
+.dos{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-top:16px}.dos .campo{margin:0}
+.ayuda{font-size:15px;margin-top:7px;font-weight:400}.error{background:var(--tinta);color:#fff;border-radius:10px;padding:8px 14px;margin-top:9px;font-size:15px}
+.cont{display:flex;align-items:center;gap:8px;margin-top:20px;font-weight:600}.cont span{margin-right:auto}.cont button{width:48px;height:48px;border:0;border-radius:50%;background:var(--blanco);font-size:24px;line-height:1}.cont button:hover{background:var(--claro)}.cont output{width:34px;text-align:center;font-size:20px}
+.nota{background:var(--blanco);border-radius:18px;padding:26px clamp(18px,2.4vw,30px);margin-top:8px}.nota h3{font-size:25px;margin-bottom:14px}.nota dl{margin:0}.nota dl div{display:flex;justify-content:space-between;gap:16px;padding:8px 0;border-bottom:1px solid var(--linea)}.nota dd{margin:0;white-space:nowrap}.nota .tot{font:400 27px/1.3 Caprasimo,Georgia,serif;border:0;padding-top:14px}.nota .ant{border:0;padding-top:0}
+.lig{min-height:46px;padding:0;background:none;border:0;font-weight:600;text-decoration:underline;text-underline-offset:4px}
+@media(max-width:860px){.form{padding:14px 0 100px;min-height:calc(100svh - 62px - var(--vh));scroll-margin-top:var(--vh)}html{scroll-padding-top:62px}.form>h2{position:absolute;clip-path:inset(50%);width:1px;height:1px;overflow:hidden}.pasos button{font-size:14px;min-height:44px;padding-top:7px}.paso{padding-top:14px}.paso legend{font-size:22px;margin-bottom:12px}
+.pie{position:fixed;left:0;right:0;bottom:0;z-index:15;background:var(--blanco);padding:10px var(--g) calc(10px + env(safe-area-inset-bottom,0px));border-top:2px solid var(--tinta);transform:translateY(110%);visibility:hidden;transition:transform .25s}.pie.si{transform:none;visibility:visible}.pie .b2{background:var(--claro)}.aviso{font-size:16px;top:auto;bottom:24px}.aviso.alto{bottom:calc(88px + env(safe-area-inset-bottom,0px))}}
+@media(max-width:400px){.op span{padding:10px 12px}.pie .btn{padding:0 18px}}
+</style>
+ <form class="form" id="arma" novalidate>
+  <h2>Arma tu pastel</h2>
+  <nav class="pasos" id="pasos" aria-label="Pasos del pedido"></nav>
+  <div class="panel" data-n="Tamaño"><fieldset class="paso"><legend>¿Para cuántas personas?</legend><div class="ops" id="f-tam"></div></fieldset></div>
+  <div class="panel" data-n="Sabor"><fieldset class="paso"><legend>Pan</legend><div class="ops" id="f-pan"></div></fieldset><fieldset class="paso"><legend>Relleno</legend><div class="ops" id="f-relleno"></div></fieldset></div>
+  <div class="panel" data-n="Color"><fieldset class="paso"><legend>Color del betún</legend><div class="cols" id="f-betun"></div></fieldset><fieldset class="paso"><legend>Mensaje</legend><label class="campo" for="msj">Texto en el pastel<input id="msj" maxlength="22" autocomplete="off" enterkeyhint="done" aria-describedby="cuenta"></label><p class="ayuda" id="cuenta"></p></fieldset></div>
+  <div class="panel" data-n="Adornos"><fieldset class="paso"><legend>Elige los adornos</legend><div class="ops" id="f-deco"></div>
+   <div class="cont"><span id="lv">Velas, $6 cada una</span><button type="button" id="menos" aria-label="Quitar una vela">−</button><output id="nv" class="num" aria-labelledby="lv">0</output><button type="button" id="mas" aria-label="Poner una vela">+</button></div></fieldset></div>
+  <div class="panel" data-n="Entrega"><fieldset class="paso"><legend>¿Cómo lo recibes?</legend><div class="ops" id="f-entrega"></div></fieldset>
+   <fieldset class="paso"><legend>¿Qué día?</legend><div class="dias" id="f-fecha"></div>
+   <div class="dos"><label class="campo" for="fecha">Otro día<input type="date" id="fecha"></label><label class="campo" for="hora">Horario<select id="hora"><option>10:00 a 12:00</option><option>12:00 a 15:00</option><option>15:00 a 18:00</option></select></label></div>
+   <p class="error" id="error" role="alert" hidden></p>
+   <label class="campo" for="nombre" style="margin-top:16px">Tu nombre<input id="nombre" autocomplete="given-name" maxlength="40" enterkeyhint="done"></label></fieldset>
+   <div class="nota"><h3>Tu pedido</h3><dl id="lista" class="num"></dl><div class="ligs"><button class="lig" type="button" id="copiar">Copiar pedido</button><button class="lig" type="button" id="nuevo">Empezar de nuevo</button></div></div></div>
+  <div class="pie" id="pie"><button type="button" class="btn b2" id="atras">Atrás</button><button type="button" class="btn" id="sigue">Siguiente</button><a class="btn" id="pedir" href="#arma" target="_blank" rel="noopener noreferrer" hidden>Pedir por WhatsApp</a></div>
+ </form>
+</div></section>
+
+<style>
+.fav{background:var(--blanco);padding-top:clamp(56px,8vw,104px)}.fav .cab{padding:0 var(--g) 40px}.fav .cab p{margin-top:12px;font-size:18px}
+.fila{display:grid;grid-template-columns:repeat(4,minmax(0,1fr))}
+.pz{position:relative;border:0;padding:0 0 34px;text-align:left;background:var(--c);color:var(--t);display:block;overflow:hidden}
+.pz img{width:100%;height:auto;transition:transform .35s cubic-bezier(.2,.7,.2,1)}.pz:hover img{transform:scale(1.04)}
+.pz span{display:block;padding:0 clamp(18px,2.2vw,34px)}.pz .n{font:400 clamp(23px,2vw,29px)/1.1 Caprasimo,Georgia,serif}.pz .d{margin:9px 0 14px;min-height:4.6em}.pz .p{font-weight:700;font-size:20px}.pz:focus-visible{outline-offset:-6px}
+.pz .e{display:block;margin-top:8px;font-weight:600;text-decoration:underline;text-underline-offset:4px}
+@media(max-width:1000px){.fila{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:520px){.pz{padding-bottom:24px}.pz span{padding:0 16px}.pz .d{font-size:16px;min-height:6em}}
+</style>
+<section class="fav" id="favoritos"><div class="cab"><div class="w"><h2>Cuatro pasteles para empezar</h2><p>Toca uno, cámbiale lo que quieras y pídelo.</p></div></div><div class="fila" id="fila"></div></section>
+
+<style>
+.ped{background:var(--tinta);color:#fff}.ped .w{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(32px,6vw,96px);align-items:center}
+.ped ol{list-style:none;margin:36px 0 0;padding:0}.ped li{padding:22px 0;border-top:1px solid rgba(255,255,255,.25)}.ped h3{font-size:25px;margin-bottom:6px;color:var(--mant)}.ped li p{max-width:34em}
+.chat{background:var(--claro);color:var(--tinta);border-radius:30px;padding:clamp(16px,2.4vw,30px)}.chat .de{font-weight:700;padding-bottom:16px}
+.glo{background:#fff;border-radius:6px 20px 20px 20px;padding:16px 18px;max-width:88%;white-space:pre-line;overflow-wrap:anywhere;line-height:1.5}.glo+.glo{margin-top:12px}.glo.yo{margin-left:auto;background:var(--mant);border-radius:20px 6px 20px 20px}
+@media(max-width:860px){.ped .w{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="ped band" id="pedido"><div class="w">
+ <div><h2>Tu pedido llega completo por WhatsApp</h2><ol>
+  <li><h3>Arma y revisa</h3><p>La página escribe el mensaje con tamaño, sabores, fecha y precio.</p></li>
+  <li><h3>Confirma con 50%</h3><p>Te respondemos para apartar el día. El resto se paga al recibir.</p></li>
+  <li><h3>Recoge o recibe</h3><p>Pasa por él al Centro o te lo llevamos en Puerto Almendro y Lomas del Sauce.</p></li></ol></div>
+ <div class="chat"><p class="de">Pedido para Rosa Migajón</p><div class="glo yo" id="chat"></div><div class="glo" id="resp"></div></div>
+</div></section>
+
+<style>
+.dudas{background:var(--blanco)}.dudas .w{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.4fr);gap:clamp(28px,6vw,96px)}
+details{border-top:2px solid var(--tinta)}details:last-child{border-bottom:2px solid var(--tinta)}summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;gap:20px;padding:20px 0;font-weight:700;font-size:19px}summary::-webkit-details-marker{display:none}summary::after{content:"+";font:400 28px/1 Caprasimo,serif;color:var(--cereza)}details[open] summary::after{content:"−"}summary:hover{color:var(--cereza)}details p{padding:0 40px 24px 0;max-width:40em}
+@media(max-width:860px){.dudas .w{grid-template-columns:minmax(0,1fr)}}
+.vis .w{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:clamp(32px,6vw,96px);align-items:end}.dir{font:400 clamp(46px,8.4vw,118px)/.98 Caprasimo,Georgia,serif;margin:22px 0 30px}
+.vis dl{margin:0}.vis dl div{display:flex;justify-content:space-between;gap:16px;padding:15px 0;border-top:2px solid var(--tinta);font-size:19px}.vis dd{margin:0;font-weight:700}
+@media(max-width:860px){.vis .w{grid-template-columns:minmax(0,1fr)}}
+footer{background:var(--cereza);color:#fff;padding:34px var(--g) 38px}footer .w{display:flex;flex-wrap:wrap;gap:12px 32px;align-items:baseline}footer .logo{margin-right:auto}footer p{font-size:15px}
+</style>
+<section class="dudas band" id="dudas"><div class="w"><h2>Preguntas sobre tu pastel</h2><div>
+ <details open><summary>¿Con cuánto tiempo lo pido?</summary><p>Con 48 horas. Para pasteles de 60 personas, pídelo con una semana.</p></details>
+ <details><summary>¿Hasta dónde entregan?</summary><p>En Puerto Almendro y Lomas del Sauce por $90. También puedes recogerlo en el Centro sin costo.</p></details>
+ <details><summary>¿Qué alérgenos tienen?</summary><p>Todos llevan gluten, huevo y leche. En la misma cocina usamos nuez, así que no son aptos para personas con alergia a ella.</p></details>
+ <details><summary>¿Cómo lo guardo?</summary><p>En refrigeración, hasta tres días. Sácalo 30 minutos antes de partirlo.</p></details>
+ <details><summary>¿Puedo cambiar o cancelar?</summary><p>Sí, hasta 48 horas antes de la entrega. Después ya está en el horno.</p></details>
+</div></div></section>
+<section class="vis band" id="visita"><div class="w"><div><h2>Visítanos</h2><p class="dir">Centro, Puerto Almendro</p></div>
+ <dl class="num"><div><dt>Martes a viernes</dt><dd>9:00 a 19:00</dd></div><div><dt>Sábado</dt><dd>9:00 a 18:00</dd></div><div><dt>Domingo</dt><dd>10:00 a 15:00</dd></div><div><dt>Lunes</dt><dd>Cerrado</dd></div></dl></div></section>
+</main>
+<footer><div class="w"><span class="logo">Rosa Migajón</span><p>Página de ejemplo hecha por <a href="../../index.html" target="_top">Trastienda 24</a>. El negocio, los precios y los horarios son ficticios.</p></div></footer>
+<div class="aviso" id="aviso" role="status" hidden><span id="avt"></span><button type="button" id="deshacer">Deshacer</button></div>
+
+<script src="three.min.js"></script>
+<script src="pastel.js"></script>
+<script>
+{
+const $=i=>document.getElementById(i),pesos=n=>'$'+Math.round(n).toLocaleString('en-US');
+/* ---- Catálogo: aquí se cambian productos y precios ---- */
+const C={
+ tam:{10:{n:'10 personas',p:480,pisos:1},20:{n:'20 personas',p:820,pisos:1},35:{n:'35 personas',p:1490,pisos:2},60:{n:'60 personas',p:2490,pisos:3}},
+ pan:{vainilla:{n:'Vainilla',c:'#f0c980'},chocolate:{n:'Chocolate',c:'#57290f'},leches:{n:'Tres leches',c:'#f8e3b4',x:3},terciopelo:{n:'Terciopelo rojo',c:'#9c1c26',x:3}},
+ relleno:{fresa:{n:'Fresa con crema',c:'#d4263c',t:'#a80f22'},cajeta:{n:'Cajeta con nuez',c:'#c07a2c',t:'#6f4220',x:4},ganache:{n:'Ganache de chocolate',c:'#3b190d',x:4},limon:{n:'Crema de limón',c:'#f5dc62'}},
+ betun:{crema:{n:'Crema',c:'#fff1de',a:'#f28fa9',l:'#a50f2b'},rosa:{n:'Rosa',c:'#f58fab',a:'#fff3e6',l:'#8f0a22'},mantequilla:{n:'Mantequilla',c:'#ffd772',a:'#ffffff',l:'#a50f2b'},cielo:{n:'Cielo',c:'#9fd0e8',a:'#fff6ea',l:'#ffffff'},pistache:{n:'Pistache',c:'#bcd69a',a:'#fff6ea',l:'#4a0a1e'},cereza:{n:'Cereza',c:'#b3142d',a:'#ffd9e0',l:'#ffe9d6'},cacao:{n:'Cacao',c:'#55291a',a:'#f7dcc0',l:'#ffd978'}},
+ deco:{fresas:{n:'Fresas',p:90},rosetones:{n:'Rosetones',p:70},escurrido:{n:'Chocolate escurrido',p:60},chispas:{n:'Chispas de colores',p:30},perlas:{n:'Perlas doradas',p:50}},
+ entrega:{recoger:{n:'Recoger en el Centro',p:0},envio:{n:'Entrega a domicilio',p:90}}};
+const TIPOS={cumple:{n:'Cumpleaños',s:{tam:20,pan:'vainilla',relleno:'fresa',betun:'crema',deco:['fresas','rosetones','escurrido'],velas:0,msj:'Feliz cumple, Sofi'}},boda:{n:'Boda',s:{tam:60,pan:'leches',relleno:'limon',betun:'crema',deco:['rosetones','perlas'],velas:0,msj:''}},bebe:{n:'Baby shower',s:{tam:35,pan:'vainilla',relleno:'limon',betun:'cielo',deco:['rosetones','perlas'],velas:0,msj:'Hola, Mateo'}},quince:{n:'XV años',s:{tam:60,pan:'terciopelo',relleno:'fresa',betun:'rosa',deco:['rosetones','perlas','fresas'],velas:0,msj:'Mis XV'}}};
+const FAV=[{i:'selva',n:'Chocolate y cajeta',d:'Pan de chocolate, cajeta con nuez y chocolate escurrido.',c:'#ffd978',t:'#4a0a1e',s:{tam:20,pan:'chocolate',relleno:'cajeta',betun:'cacao',deco:['escurrido','rosetones'],velas:0,msj:''}},
+{i:'fiesta',n:'Fiesta de colores',d:'Vainilla con fresa, chispas y cinco velas.',c:'#9fd0e8',t:'#4a0a1e',s:{tam:20,pan:'vainilla',relleno:'fresa',betun:'mantequilla',deco:['chispas','rosetones'],velas:5,msj:''}},
+{i:'rojo',n:'Terciopelo rojo',d:'Pan rojo, crema de limón, fresas y betún rosa.',c:'#b80f2e',t:'#ffffff',s:{tam:35,pan:'terciopelo',relleno:'limon',betun:'rosa',deco:['fresas','rosetones'],velas:0,msj:''}},
+{i:'limon',n:'Limón y pistache',d:'Tres leches, crema de limón y perlas doradas.',c:'#f5a9bc',t:'#4a0a1e',s:{tam:10,pan:'leches',relleno:'limon',betun:'pistache',deco:['rosetones','perlas'],velas:0,msj:''}}];
+
+/* ---- Estado ---- */
+const iso=d=>d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0'),mas=n=>{const d=new Date();d.setHours(0,0,0,0);d.setDate(d.getDate()+n);return d};
+const sabado=()=>{let d=mas(3);while(d.getDay()!==6)d.setDate(d.getDate()+1);return iso(d)};
+let S=Object.assign({tipo:'cumple',corte:false,entrega:'recoger',fecha:sabado(),hora:'12:00 a 15:00',nombre:''},structuredClone(TIPOS.cumple.s));
+try{const g=JSON.parse(localStorage.getItem('migajon1'));if(g&&C.tam[g.tam]&&C.pan[g.pan]&&C.relleno[g.relleno]&&C.betun[g.betun]&&C.entrega[g.entrega]&&Array.isArray(g.deco)){g.deco=g.deco.filter(d=>C.deco[d]);S=Object.assign(S,g,{corte:false})}}catch(e){}
+const dias=()=>S.tam==60?7:2;
+const cuenta=s=>{const t=C.tam[s.tam],q=+s.tam,l=[[`Pastel para ${t.n}`,t.p]];const pn=C.pan[s.pan],re=C.relleno[s.relleno];if(pn.x)l.push([pn.n,pn.x*q]);if(re.x)l.push([re.n,re.x*q]);for(const d of s.deco)l.push([C.deco[d].n,C.deco[d].p*t.pisos]);if(s.velas)l.push([s.velas===1?'1 vela':s.velas+' velas',s.velas*6]);if(s.entrega==='envio')l.push(['Entrega a domicilio',90]);return{l,t:l.reduce((a,b)=>a+b[1],0)}};
+const fechaTxt=f=>{if(!f)return'';const[a,m,d]=f.split('-').map(Number);return new Date(a,m-1,d).toLocaleDateString('es-MX',{weekday:'long',day:'numeric',month:'long'})};
+const falla=()=>{if(!S.fecha)return'Elige el día de entrega.';if(S.fecha<iso(mas(dias())))return S.tam==60?'Para 60 personas necesitamos una semana. Elige un día desde el '+fechaTxt(iso(mas(7)))+'.':'Necesitamos 48 horas. Elige un día desde el '+fechaTxt(iso(mas(2)))+'.';const[a,m,d]=S.fecha.split('-').map(Number),w=new Date(a,m-1,d).getDay();if(w===1)return'Los lunes cerramos. Elige otro día.';if(w===0&&S.hora.startsWith('15'))return'Los domingos cerramos a las 15:00. Elige un horario más temprano.';return''};
+const texto=()=>{const k=cuenta(S),L=['Hola, quiero pedir un pastel:','',`• Tamaño: ${C.tam[S.tam].n}`,`• Pan: ${C.pan[S.pan].n}`,`• Relleno: ${C.relleno[S.relleno].n}`,`• Betún: ${C.betun[S.betun].n}`];if(S.deco.length)L.push('• Decoración: '+S.deco.map(d=>C.deco[d].n.toLowerCase()).join(', '));if(S.velas)L.push('• Velas: '+S.velas);if(S.msj.trim())L.push(`• Mensaje: “${S.msj.trim()}”`);L.push(`• ${C.entrega[S.entrega].n}: ${fechaTxt(S.fecha)||'por definir'}, de ${S.hora}`,'',`Total: ${pesos(k.t)}`);if(S.nombre.trim())L.push('Soy '+S.nombre.trim()+'.');L.push('','(Lo armé en la demo de Trastienda 24)');return L.join('\n')};
+
+/* ---- Controles ---- */
+const op=(g,k,o,t,e)=>`<label class="op"><input type="${t}" name="${g}" value="${k}" id="${g}-${k}"><span><b>${o.n}</b><small>${e}</small></span></label>`;
+const porP=o=>o.x?`+$${o.x} por persona`:'Incluido';
+$('f-tam').innerHTML=Object.entries(C.tam).map(([k,o])=>op('tam',k,o,'radio',`Desde ${pesos(o.p)}, ${o.pisos===1?'un piso':o.pisos+' pisos'}`)).join('');
+$('f-pan').innerHTML=Object.entries(C.pan).map(([k,o])=>op('pan',k,o,'radio',porP(o))).join('');
+$('f-relleno').innerHTML=Object.entries(C.relleno).map(([k,o])=>op('relleno',k,o,'radio',porP(o))).join('');
+$('f-deco').innerHTML=Object.entries(C.deco).map(([k,o])=>op('deco',k,o,'checkbox',`+$${o.p} por piso`)).join('');
+$('f-entrega').innerHTML=Object.entries(C.entrega).map(([k,o])=>op('entrega',k,o,'radio',o.p?'Puerto Almendro y Lomas del Sauce, '+pesos(o.p):'Sin costo')).join('');
+const libres=()=>{const o=[];for(let n=dias();o.length<8;n++){const d=mas(n);if(d.getDay()!==1)o.push(d)}return o};
+$('f-betun').innerHTML=Object.entries(C.betun).map(([k,o])=>`<label class="op col"><input type="radio" name="betun" value="${k}" id="betun-${k}"><span><i style="background:${o.c}"></i>${o.n}</span></label>`).join('');
+$('tipos').insertAdjacentHTML('beforeend',Object.entries(TIPOS).map(([k,o])=>`<button type="button" data-t="${k}">${o.n}</button>`).join(''));
+$('fila').innerHTML=FAV.map((f,i)=>`<button type="button" class="pz" data-f="${i}" style="--c:${f.c};--t:${f.t}"><img src="img/${f.i}.webp" srcset="img/${f.i}-400.webp 400w, img/${f.i}.webp 720w" sizes="(max-width:1000px) 50vw, 25vw" alt="" width="720" height="660" loading="lazy"><span class="n">${f.n}</span><span class="d">${f.d}</span><span class="p num">${pesos(cuenta({...f.s}).t)} para ${f.s.tam}</span><span class="e">Pedir este</span></button>`).join('');
+
+/* ---- Pasos ---- */
+const PAN=[...document.querySelectorAll('.panel')];let paso=0;
+$('pasos').innerHTML=PAN.map((p,i)=>`<button type="button" data-i="${i}">${p.dataset.n}</button>`).join('');
+function ir(n,foco){paso=Math.max(0,Math.min(PAN.length-1,n));PAN.forEach((p,i)=>{p.hidden=i!==paso;p.tabIndex=-1;p.setAttribute('aria-label',`Paso ${i+1} de ${PAN.length}: ${p.dataset.n}`);p.setAttribute('role','group')});
+ [...$('pasos').children].forEach((b,i)=>{b.classList.toggle('ya',i<paso);i===paso?b.setAttribute('aria-current','step'):b.removeAttribute('aria-current')});
+ const u=paso===PAN.length-1;$('atras').hidden=!paso;$('sigue').hidden=u;$('pedir').hidden=!u;if(!u)$('sigue').textContent='Seguir con '+PAN[paso+1].dataset.n.toLowerCase();
+ if(foco){$('arma').scrollIntoView({block:'start'});PAN[paso].focus({preventScroll:true})}}
+$('pasos').onclick=e=>{const b=e.target.closest('button');if(b)ir(+b.dataset.i,true)};$('sigue').onclick=()=>ir(paso+1,true);$('atras').onclick=()=>ir(paso-1,true);
+
+/* ---- Deshacer ---- */
+let antes=null,tAv;const avisa=t=>{$('avt').textContent=t;$('aviso').hidden=false;clearTimeout(tAv);tAv=setTimeout(()=>$('aviso').hidden=true,8000)};
+const reemplaza=(o,tipo,t)=>{antes=structuredClone(S);cambia(structuredClone(o),tipo);avisa(t)};
+$('deshacer').onclick=()=>{if(antes){S=antes;antes=null;todo()}$('aviso').hidden=true};
+
+/* ---- Pastel ---- */
+let P=null,sucio=true,vis=true,pop=0,meta=-.12,ult='',arr=null,mano=0;const quieto=matchMedia('(prefers-reduced-motion:reduce)').matches,cv=$('lienzo');
+const vista3=s=>({tam:+s.tam,betunC:C.betun[s.betun].c,adornoC:C.betun[s.betun].a,letraC:C.betun[s.betun].l,panC:C.pan[s.pan].c,rellenoC:C.relleno[s.relleno].c,trozos:C.relleno[s.relleno].t,deco:s.deco,velas:s.velas,msj:s.msj.trim(),corte:s.corte});
+window.__pastel={vista3,FAV,TIPOS};
+const pinta=()=>{if(!P)return;const v=vista3(S),k=JSON.stringify(v);if(k===ult)return;const sal=ult!=='';ult=k;P.poner(v);sucio=true;if(sal&&!quieto)pop=performance.now()};
+function cuadro(t){requestAnimationFrame(cuadro);if(!P||!vis||document.hidden)return;let e=1;if(pop){const q=(t-pop)/620;if(q>=1)pop=0;else e=1+Math.sin(q*Math.PI*3)*.055*Math.exp(-q*3.4)}
+ const idle=!quieto&&!arr&&t-mano>2500&&t-mano<26000?Math.sin((t-mano-2500)/2600)*.2:0,obj=meta+idle,dy=obj-P.yaw;if(Math.abs(dy)>.0006){P.yaw+=quieto?dy:dy*(arr?.5:.07);sucio=true}if(pop||(S.velas&&!quieto))sucio=true;
+ if(!sucio)return;sucio=false;const r=cv.getBoundingClientRect();P.dibujar(Math.max(50,r.width),Math.max(50,r.height),{dpr:Math.min(devicePixelRatio||1,innerWidth<=860?1.75:2),esc:e,t:quieto?0:t,aire:innerWidth<=860?1.02:1.06})}
+cv.addEventListener('pointerdown',e=>{arr={x:e.clientX,m:meta};cv.setPointerCapture(e.pointerId)});
+cv.addEventListener('pointermove',e=>{if(arr){meta=arr.m+(e.clientX-arr.x)/130;mano=performance.now()}});
+for(const n of['pointerup','pointercancel'])cv.addEventListener(n,()=>{arr=null;mano=performance.now()});
+
+/* ---- Pintar todo ---- */
+function todo(){
+ for(const g of['tam','pan','relleno','betun','entrega']){const x=$(g+'-'+S[g]);if(x)x.checked=true}
+ for(const d in C.deco)$('deco-'+d).checked=S.deco.includes(d);
+ if($('msj').value!==S.msj)$('msj').value=S.msj;if($('nombre').value!==S.nombre)$('nombre').value=S.nombre;const L8=libres(),en8=L8.some(d=>iso(d)===S.fecha),kf=iso(L8[0])+S.fecha;if($('f-fecha').dataset.k!==kf){const act=document.activeElement?.name==='fecha'&&document.activeElement.value;$('f-fecha').dataset.k=kf;$('f-fecha').innerHTML=L8.map(d=>`<label class="op"><input type="radio" name="fecha" value="${iso(d)}" ${iso(d)===S.fecha?'checked':''}><span><b>${d.toLocaleDateString('es-MX',{weekday:'short'}).replace('.','')} ${d.getDate()}</b><small>${d.toLocaleDateString('es-MX',{month:'short'}).replace('.','')}</small></span></label>`).join('');if(act)$('f-fecha').querySelector(`[value="${act}"]`)?.focus()}
+ const dom=S.fecha&&new Date(S.fecha+'T12:00').getDay()===0;$('hora').options[2].disabled=dom;if(dom&&S.hora.startsWith('15'))S.hora='12:00 a 15:00';
+ $('fecha').value=en8?'':S.fecha;$('fecha').min=iso(mas(dias()));$('hora').value=S.hora;$('nv').textContent=S.velas;$('menos').disabled=!S.velas;$('mas').disabled=S.velas>=12;
+ $('cuenta').textContent=S.msj.length+' de 22 letras';$('corte').setAttribute('aria-pressed',S.corte);$('corte').textContent=S.corte?'Cerrar el pastel':'Ver por dentro';
+ for(const b of $('tipos').querySelectorAll('button'))b.setAttribute('aria-pressed',b.dataset.t===S.tipo);
+ const k=cuenta(S);$('precio').textContent=pesos(k.t);
+ $('lista').innerHTML=k.l.map(([a,b])=>`<div><dt>${a}</dt><dd>${pesos(b)}</dd></div>`).join('')+`<div class="tot"><dt>Total</dt><dd>${pesos(k.t)}</dd></div><div class="ant"><dt>Anticipo del 50%</dt><dd>${pesos(k.t/2)}</dd></div>`;
+ const er=falla();$('error').textContent=er;$('error').hidden=!er;
+ const tx=texto();$('chat').textContent=tx;$('resp').textContent=er?er:`Hola${S.nombre.trim()?', '+S.nombre.trim():''}. Sí tenemos lugar el ${fechaTxt(S.fecha)}. Lo apartas con ${pesos(k.t/2)}.`;
+ const u='https://wa.me/527225972043?text='+encodeURIComponent(tx);{const a=$('pedir');if(er){a.href='#fecha';a.removeAttribute('target')}else{a.href=u;a.target='_blank';a.rel='noopener'}}
+ try{localStorage.setItem('migajon1',JSON.stringify({...S,nombre:''}))}catch(e){}
+ pinta();
+}
+const cambia=(o,tipo)=>{Object.assign(S,o);if(tipo!==undefined)S.tipo=tipo;if(o.tam&&S.fecha&&S.fecha<iso(mas(dias()))){let d=mas(dias());while(d.getDay()!==6)d.setDate(d.getDate()+1);S.fecha=iso(d)}todo()};
+$('arma').addEventListener('submit',e=>e.preventDefault());
+let esp;$('arma').addEventListener('input',e=>{const x=e.target;if(x.name==='deco')cambia({deco:Object.keys(C.deco).filter(d=>$('deco-'+d).checked)});else if(x.name)cambia({[x.name]:x.name==='tam'?+x.value:x.value});else if(x.id==='msj'){clearTimeout(esp);S.msj=x.value;$('cuenta').textContent=x.value.length+' de 22 letras';meta=-.05;mano=performance.now();esp=setTimeout(todo,220)}else if(x.id==='fecha'&&!x.value)return;else if(x.id)cambia({[x.id]:x.value})});
+$('pedir').addEventListener('click',e=>{if(falla()){e.preventDefault();$('error').scrollIntoView({block:'center'});$('fecha').focus({preventScroll:true})}});
+$('menos').onclick=()=>cambia({velas:Math.max(0,S.velas-1)});$('mas').onclick=()=>cambia({velas:Math.min(12,S.velas+1)});
+$('corte').onclick=()=>{S.corte=!S.corte;meta=S.corte?-.78:-.12;mano=performance.now();todo()};
+$('tipos').onclick=e=>{const b=e.target.closest('button');if(b)reemplaza(TIPOS[b.dataset.t].s,b.dataset.t,TIPOS[b.dataset.t].n+' en tu pastel')};
+$('fila').onclick=e=>{const b=e.target.closest('button');if(b){const f=FAV[b.dataset.f];reemplaza(f.s,'',f.n+' listo');ir(0,true)}};
+$('copiar').onclick=async()=>{let ok=true;try{await navigator.clipboard.writeText(texto())}catch(e){ok=false}$('copiar').textContent=ok?'Pedido copiado':'No se pudo copiar';setTimeout(()=>$('copiar').textContent='Copiar pedido',2200)};
+$('nuevo').onclick=()=>{reemplaza(TIPOS.cumple.s,'cumple','Empezaste de nuevo');ir(0,true)};
+const oF=new IntersectionObserver(([x])=>{$('pie').classList.toggle('si',x.isIntersecting);$('aviso').classList.toggle('alto',x.isIntersecting)},{rootMargin:'0px 0px -25% 0px'});oF.observe($('arma'));
+const oV=new IntersectionObserver(([x])=>{vis=x.isIntersecting;sucio=true});oV.observe($('vista'));
+const oR=new ResizeObserver(()=>{sucio=true});oR.observe(cv);
+ir(0);todo();
+(async()=>{try{await Promise.race([document.fonts.load('200px Pacifico','Feliz'),new Promise(r=>setTimeout(r,2500))]);P=crearPastel(cv);P.yaw=meta;cv.hidden=false;pinta();requestAnimationFrame(cuadro);requestAnimationFrame(()=>requestAnimationFrame(()=>{$('poster').hidden=true}))}catch(e){cv.hidden=true;$('poster').hidden=false;$('corte').hidden=true}})();
+}
+</script>
+</body>
+</html>

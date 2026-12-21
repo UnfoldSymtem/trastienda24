@@ -1,0 +1,6 @@
+Canonical: https://trastienda24.com/.well-known/security.txt
+Contact: mailto:trastienda24@gmail.com
+Contact: https://wa.me/527225972043
+Preferred-Languages: es, en
+Policy: https://trastienda24.com/terminos.html#s22
+Expires: 2027-12-31T23:59:00.000Z

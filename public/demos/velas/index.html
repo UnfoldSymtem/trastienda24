@@ -1,0 +1,673 @@
+<!DOCTYPE html>
+<html lang="es-MX">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Gala Ámbar · Velas de soya hechas a mano</title>
+<meta name="description" content="Velas de soya y difusores hechos a mano. Elige tu aroma, arma tu regalo y pídelo por WhatsApp. Tienda de ejemplo.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#F3ECE2">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%232B1C14'/%3E%3Crect x='18' y='28' width='28' height='28' rx='5' fill='%23F3ECE2'/%3E%3Cpath d='M32 9c5 7 5 12 0 15-5-3-5-8 0-15z' fill='%23C98A3E'/%3E%3C/svg%3E">
+<style>
+@font-face{font-family:'Fraunces';font-style:normal;font-weight:400;font-display:swap;src:url(../../fonts/fraunces-latin-400-normal.woff2) format('woff2')}
+@font-face{font-family:'Fraunces';font-style:normal;font-weight:600;font-display:swap;src:url(../../fonts/fraunces-latin-600-normal.woff2) format('woff2')}
+@font-face{font-family:'Fraunces';font-style:italic;font-weight:400;font-display:swap;src:url(../../fonts/fraunces-latin-400-italic.woff2) format('woff2')}
+@font-face{font-family:'Jost';font-style:normal;font-weight:400;font-display:swap;src:url(../../fonts/jost-latin-400-normal.woff2) format('woff2')}
+@font-face{font-family:'Jost';font-style:normal;font-weight:500;font-display:swap;src:url(../../fonts/jost-latin-500-normal.woff2) format('woff2')}
+@font-face{font-family:'Jost';font-style:normal;font-weight:600;font-display:swap;src:url(../../fonts/jost-latin-600-normal.woff2) format('woff2')}
+</style>
+<style>
+:root{color-scheme:light;--bg:#F3ECE2;--card:#FBF7F1;--esp:#2B1C14;--esp2:#3A2A20;--ink:#2B1C14;--mut:#6E5A4B;--miel:#C98A3E;--mielosc:#9E6522;--line:#E2D6C6;--serif:Fraunces,Georgia,serif}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Jost,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,h4{font-family:var(--serif);font-weight:600;line-height:1.08;margin:0}
+h2{font-size:clamp(30px,4vw,44px)}p{margin:0}a{color:inherit}
+.w{max-width:1240px;margin:0 auto;padding:0 24px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:50px;padding:0 26px;border-radius:999px;background:var(--miel);color:var(--esp);font:500 16px Jost,sans-serif;border:0;text-decoration:none;cursor:pointer;transition:transform .15s,background .15s}
+.btn:hover{transform:translateY(-2px);background:#D89A4E}.btn:active{transform:none}
+.btn.cl{background:var(--card);color:var(--esp)}.btn.cl:hover{background:#fff}
+.flecha{width:48px;height:48px;border-radius:50%;border:0;background:var(--esp);color:var(--bg);display:grid;place-items:center;cursor:pointer;transition:background .15s}
+.flecha:hover{background:var(--esp2)}
+:focus-visible{outline:3px solid var(--miel);outline-offset:3px;border-radius:8px}
+.chips{display:flex;gap:8px;overflow-x:auto;scrollbar-width:none;padding:2px}
+.chips::-webkit-scrollbar{display:none}
+.chip{flex:none;min-height:44px;padding:0 18px;border-radius:999px;border:1.5px solid var(--line);background:transparent;color:var(--ink);font:500 15px Jost,sans-serif;cursor:pointer}
+.chip[aria-pressed=true]{background:var(--esp);border-color:var(--esp);color:var(--bg)}
+.riel{display:grid;grid-auto-flow:column;gap:18px;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;padding-bottom:4px}
+.riel::-webkit-scrollbar{display:none}.riel>*{scroll-snap-align:start}
+.sec{padding:88px 0}
+@media(max-width:700px){body{font-size:16px}.w{padding:0 16px}.sec{padding:60px 0}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs><radialGradient id="gHalo"><stop offset="0" stop-color="#FFD28A" stop-opacity=".75"/><stop offset="1" stop-color="#FFB45C" stop-opacity="0"/></radialGradient><linearGradient id="gLlama" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#FFE7A8"/><stop offset=".55" stop-color="#F2A43A"/><stop offset="1" stop-color="#C9631E"/></linearGradient><linearGradient id="gCera" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#F4E5CC"/><stop offset="1" stop-color="#E2C9A2"/></linearGradient><linearGradient id="gCeraM" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#DCA562"/><stop offset="1" stop-color="#C98A3E"/></linearGradient></defs></svg>
+
+<style>
+.aviso{background:var(--esp);color:#E9DCCB;font-size:14px;text-align:center;padding:8px 16px}
+.top{position:sticky;top:0;z-index:30;background:rgba(243,236,226,.94);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.top .w{display:flex;align-items:center;gap:24px;min-height:66px}
+.top nav{display:flex;gap:26px}
+.top nav a{text-decoration:none;font-size:15px;color:var(--mut);padding:10px 0}.top nav a:hover{color:var(--ink)}
+.marca{font:italic 600 26px var(--serif);text-decoration:none;min-height:44px;display:flex;align-items:center;margin:0 auto}
+.bolsaBtn{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 16px;border-radius:999px;border:1.5px solid var(--line);background:transparent;color:var(--ink);font:500 15px Jost,sans-serif;cursor:pointer}
+.bolsaBtn b{background:var(--miel);color:var(--esp);border-radius:999px;min-width:24px;height:24px;display:grid;place-items:center;font-size:13px}
+@media(min-width:861px){.top nav{order:-1}}
+@media(max-width:860px){.top nav{display:none}.marca{margin:0}.bolsaBtn{margin-left:auto}}
+</style>
+<div class="aviso">Envío gratis en Villa Serena en pedidos desde $800</div>
+<header class="top">
+<div class="w">
+<a class="marca" href="#inicio">Gala Ámbar</a>
+<nav aria-label="Secciones"><a href="#tienda">Tienda</a><a href="#regalos">Regalos</a><a href="#pedir">Cómo pedir</a></nav>
+<span class="velaMini" id="velaMini" title="Vela encendida"><svg viewBox="0 0 40 56" aria-hidden="true"><circle class="halo" cx="20" cy="13" r="12" fill="url(#gHalo)"/><g class="llama"><path d="M20 4C25.5 12 25.5 18.5 20 23 14.5 18.5 14.5 12 20 4Z" fill="url(#gLlama)"/><ellipse cx="20" cy="18.5" rx="2.2" ry="3.2" fill="#FFF8E8"/></g><rect x="8" y="22" width="24" height="31" rx="5" fill="#FBF7F1" fill-opacity=".55"/><path d="M9.2 29.5H30.8V48.2A3.6 3.6 0 0 1 27.2 51.8H12.8A3.6 3.6 0 0 1 9.2 48.2Z" fill="url(#gCera)"/><ellipse cx="20" cy="29.5" rx="10.8" ry="2.4" fill="#FAF1E2"/><ellipse cx="20" cy="29.6" rx="4.6" ry="1.1" fill="#EFD7AE"/><rect x="19.4" y="23" width="1.2" height="6.6" rx=".6" fill="#2B1C14"/><rect x="8" y="22" width="24" height="31" rx="5" fill="none" stroke="#2B1C14" stroke-width="1.5"/><path d="M11.5 26V47" stroke="#fff" stroke-opacity=".55" stroke-width="1.4" stroke-linecap="round"/></svg></span>
+<button type="button" class="bolsaBtn" id="abreBolsa" aria-haspopup="dialog"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 8h12l-1 12H7L6 8z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/></svg>Bolsa <b id="nBolsa">0</b></button>
+</div>
+</header>
+
+<style>
+.hero{padding:28px 0 72px;overflow:hidden}
+.nombre{white-space:nowrap;font:600 clamp(50px,15vw,220px)/.86 var(--serif);letter-spacing:-.03em;color:var(--esp);text-align:center;margin:0 0 -0.16em;position:relative;z-index:2;pointer-events:none}
+.hgrid{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:48px;align-items:end}
+.htxt h2{font-size:clamp(34px,4vw,52px)}
+.htxt p{color:var(--mut);font-size:18px;margin:16px 0 28px;max-width:38ch}
+.slider{position:relative}
+.slides{display:grid;grid-auto-flow:column;grid-auto-columns:100%;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;border-radius:28px;scroll-behavior:smooth;isolation:isolate;-webkit-mask-image:-webkit-radial-gradient(white,black);transform:translateZ(0)}
+.slides::-webkit-scrollbar{display:none}
+.slide{scroll-snap-align:start;position:relative;height:min(74vh,660px);overflow:hidden;background:#E9DFD2;display:flex;align-items:center;justify-content:center}
+.slide::before{content:"";position:absolute;inset:0;background:var(--fondo) center/cover;opacity:.55}
+.slide>img{position:relative;width:100%;height:100%;object-fit:contain;display:block}
+.tilt{position:absolute;inset:-4%;transition:transform .35s ease-out;transform-style:preserve-3d;will-change:transform}
+.tilt img{width:100%;height:100%;object-fit:cover;display:block}
+.brillo{position:absolute;inset:0;pointer-events:none;background:radial-gradient(60% 50% at var(--gx,50%) var(--gy,30%),rgba(255,240,220,.28),transparent 70%);transition:opacity .3s;opacity:0}
+.slide:hover .brillo{opacity:1}
+.flota{position:absolute;right:18px;bottom:18px;background:rgba(251,247,241,.94);backdrop-filter:blur(8px);border-radius:20px;padding:14px 16px;display:flex;align-items:center;gap:14px;box-shadow:0 18px 40px -20px rgba(43,28,20,.5);max-width:calc(100% - 36px)}
+.flota small{display:block;color:var(--mut);font-size:13px}.flota b{display:block;font:600 19px var(--serif)}
+.flota .btn{min-height:44px;padding:0 18px;font-size:15px}
+.ctl{display:flex;align-items:center;gap:10px;margin-top:16px}
+.puntos{display:flex;gap:8px;margin-right:auto}
+.puntos button{width:44px;height:44px;border:0;background:transparent;display:grid;place-items:center;cursor:pointer;padding:0}
+.puntos button::after{content:"";width:28px;height:4px;border-radius:4px;background:var(--line);transition:background .2s}
+.puntos button[aria-current=true]::after{background:var(--miel)}
+@media(max-width:860px){.hgrid{grid-template-columns:minmax(0,1fr);gap:28px}.htxt{order:2}.slide{height:min(70vh,560px)}}
+@media(max-width:700px){.hero{padding:20px 0 56px}.nombre{margin-bottom:-.12em}.flota{left:12px;right:12px;bottom:12px;max-width:none}.flota .btn{margin-left:auto}.htxt .btn{width:100%}}
+</style>
+<section class="hero" id="inicio">
+<div class="w">
+<h1 class="nombre">Gala Ámbar</h1>
+<div class="hgrid">
+<div class="htxt">
+<h2>Calidez en cada rincón de su casa</h2>
+<p>Velas de soya y difusores hechos a mano en Villa Serena, con aromas que invitan a quedarse.</p>
+<a class="btn" href="#tienda">Ver la colección</a>
+</div>
+<div class="slider" aria-roledescription="carrusel" aria-label="Aromas destacados">
+<div class="slides" id="slides"></div>
+<div class="ctl"><div class="puntos" id="puntos"></div><button type="button" class="flecha" id="hPrev" aria-label="Foto anterior"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 6l-6 6 6 6"/></svg></button><button type="button" class="flecha" id="hNext" aria-label="Foto siguiente"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></button></div>
+</div>
+</div>
+</div>
+</section>
+
+
+<style>
+.tienda .head{display:flex;flex-wrap:wrap;align-items:end;justify-content:space-between;gap:18px;margin-bottom:22px}
+.tienda .head p{color:var(--mut);margin-top:10px}
+.flechas{display:flex;gap:8px}
+.tienda .chips{margin-bottom:24px}
+#prods{grid-auto-columns:calc((100% - 54px)/4)}
+.prod{background:var(--card);border-radius:22px;overflow:hidden;border:1px solid var(--line);display:flex;flex-direction:column;cursor:pointer;text-align:left;padding:0;font:inherit;color:inherit;transition:transform .2s,box-shadow .2s}
+.prod:hover{transform:translateY(-3px);box-shadow:0 20px 40px -24px rgba(43,28,20,.45)}
+.prod .ph{position:relative;aspect-ratio:4/5;overflow:hidden;background:#E6DACB}
+.prod img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.prod:hover img{transform:scale(1.03)}
+.etq{position:absolute;top:12px;left:12px;background:var(--miel);color:var(--esp);font-size:13px;font-weight:500;padding:4px 10px;border-radius:999px}
+.prod .in{padding:16px 18px 18px;display:grid;gap:4px}
+.prod small{color:var(--mut);font-size:14px}
+.prod h3{font-size:22px}
+.prod .p{font:600 19px var(--serif);color:var(--mielosc);margin-top:4px}
+@media(max-width:1000px){#prods{grid-auto-columns:calc((100% - 36px)/3)}}
+@media(max-width:700px){#prods{grid-auto-columns:72%}.flechas{display:none}}
+</style>
+<section class="tienda sec" id="tienda" aria-labelledby="t-tienda">
+<div class="w">
+<div class="head"><div><h2 id="t-tienda" class="conVela"><span class="velaTit" id="velaTit" aria-hidden="true"><svg viewBox="0 0 40 56" aria-hidden="true"><circle class="halo" cx="20" cy="13" r="12" fill="url(#gHalo)"/><g class="llama"><path d="M20 4C25.5 12 25.5 18.5 20 23 14.5 18.5 14.5 12 20 4Z" fill="url(#gLlama)"/><ellipse cx="20" cy="18.5" rx="2.2" ry="3.2" fill="#FFF8E8"/></g><rect x="8" y="22" width="24" height="31" rx="5" fill="#F6E3C6" fill-opacity=".5"/><path d="M9.2 29.5H30.8V48.2A3.6 3.6 0 0 1 27.2 51.8H12.8A3.6 3.6 0 0 1 9.2 48.2Z" fill="url(#gCeraM)"/><ellipse cx="20" cy="29.5" rx="10.8" ry="2.4" fill="#E6B877"/><ellipse cx="20" cy="29.6" rx="4.6" ry="1.1" fill="#B97C33"/><rect x="19.4" y="23" width="1.2" height="6.6" rx=".6" fill="#6B4416"/><rect x="8" y="22" width="24" height="31" rx="5" fill="none" stroke="#9E6522" stroke-width="1.6"/><path d="M11.5 26V47" stroke="#fff" stroke-opacity=".55" stroke-width="1.4" stroke-linecap="round"/></svg></span>La colección</h2><p>Toque una vela para ver sus tamaños y aromas.</p></div>
+<div class="flechas"><button type="button" class="flecha" data-riel="prods" data-dir="-1" aria-label="Anteriores"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 6l-6 6 6 6"/></svg></button><button type="button" class="flecha" data-riel="prods" data-dir="1" aria-label="Siguientes"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></button></div></div>
+<div class="chips" id="filtros" role="group" aria-label="Categoría"></div>
+<div class="riel" id="prods" aria-label="Colección de velas, deslice para ver más"></div>
+<div class="cdots" id="cdots" aria-hidden="true"></div>
+</div>
+</section>
+
+<style>
+.regalo{background:var(--esp);color:#EFE4D5;border-radius:32px;overflow:hidden;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
+.regalo .txt{padding:56px;display:flex;flex-direction:column;justify-content:center;gap:16px}
+.regalo h2{color:#F6EEE3}.regalo p{color:#CDBBA6;max-width:40ch}
+.regalo .acc{display:flex;flex-wrap:wrap;gap:12px;margin-top:8px}
+.regalo .btn.cl{background:var(--miel);color:var(--esp)}.regalo .btn.cl:hover{background:#D89A4E}
+.regalo .btn.ln{background:transparent;color:#F6EEE3;box-shadow:inset 0 0 0 1.5px rgba(246,238,227,.4)}
+.regalo .foto{min-height:420px;position:relative}
+.regalo .foto img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+#sets{grid-auto-columns:calc((100% - 36px)/3);margin-top:28px}
+.set{background:var(--card);border:1px solid var(--line);border-radius:22px;overflow:hidden;display:flex;flex-direction:column}
+.set .duo{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));grid-template-rows:minmax(0,1fr);aspect-ratio:16/10;overflow:hidden}
+.set .duo img{width:100%;height:100%;min-height:0;object-fit:cover}
+.set .duo.uno{grid-template-columns:minmax(0,1fr)}
+.set .in{padding:18px 20px 20px;display:flex;flex-direction:column;gap:8px;flex:1}
+.set h3{font-size:24px}.set p{color:var(--mut);font-size:15px}
+.pz{display:flex;align-items:baseline;gap:10px;flex-wrap:wrap;margin-top:auto;padding-top:6px}
+.pz b{font:600 24px var(--serif)}.pz s{color:var(--mut)}.pz span{font-size:13px;color:var(--mielosc);font-weight:500}
+.set .btn{margin-top:10px}
+@media(max-width:860px){.regalo{grid-template-columns:minmax(0,1fr)}.regalo .foto{min-height:300px;order:-1}.regalo .txt{padding:32px 24px}#sets{grid-auto-columns:80%}}
+@media(max-width:700px){.regalo .btn{width:100%}.set .btn{width:100%}}
+</style>
+<section class="sec" id="regalos" aria-labelledby="t-reg" style="padding-top:0">
+<div class="w">
+<div class="regalo">
+<div class="txt"><h2 id="t-reg">Regalos que se sienten</h2><p>Sets en caja con tarjeta y a mejor precio. ¿No sabe cuál elegir? Responda tres preguntas y le sugerimos uno.</p>
+<div class="acc"><button type="button" class="btn cl" id="abreQuiz">Ayúdeme a elegir</button><a class="btn ln" href="#sets">Ver sets</a></div></div>
+<div class="foto"><img src="img/marmol.webp" alt="Difusor de varitas y vela encendida sobre una bandeja de mármol" width="736" height="1104"></div>
+</div>
+<div class="head" style="display:flex;justify-content:space-between;align-items:end;margin-top:56px"><h3 style="font-size:30px">Sets listos para regalar</h3><div class="flechas"><button type="button" class="flecha" data-riel="sets" data-dir="-1" aria-label="Sets anteriores"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 6l-6 6 6 6"/></svg></button><button type="button" class="flecha" data-riel="sets" data-dir="1" aria-label="Sets siguientes"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></button></div></div>
+<div class="riel" id="sets"></div>
+</div>
+</section>
+
+<style>
+.bene{border-block:1px solid var(--line)}
+.bene .w{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px;padding-block:32px}
+.bene div{display:flex;gap:14px;align-items:center}
+.bene svg{flex:none;color:var(--mielosc)}
+.bene b{display:block;font-weight:500}.bene span{font-size:14px;color:var(--mut)}
+.pasos{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;list-style:none;padding:0;margin:32px 0 0;counter-reset:p}
+.pasos li{counter-increment:p;display:grid;grid-template-columns:44px minmax(0,1fr);gap:14px}
+.pasos li::before{content:counter(p);width:44px;height:44px;border-radius:50%;background:var(--miel);color:var(--esp);display:grid;place-items:center;font:600 20px var(--serif)}
+.pasos b{display:block}.pasos span{color:var(--mut);font-size:15px}
+.pie{background:var(--esp);color:#CDBBA6;padding:48px 0 120px;font-size:14px}
+.pie .w{display:flex;flex-wrap:wrap;gap:16px 40px;justify-content:space-between}
+.pie .marca{color:#F6EEE3;margin:0;font-size:32px}
+@media(max-width:760px){.bene .w,.pasos{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="bene" aria-label="Por qué Gala Ámbar">
+<div class="w">
+<div><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3c3 4 3 7 0 9-3-2-3-5 0-9z"/><rect x="6" y="12" width="12" height="9" rx="2"/></svg><p><b>Hechas a mano</b><span>En lotes pequeños, en Villa Serena</span></p></div>
+<div><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 19c8 0 14-6 14-14C11 5 5 11 5 19z"/><path d="M5 19 13 11"/></svg><p><b>Cera de soya</b><span>Combustión limpia y pareja</span></p></div>
+<div><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 7h11v9H3zM14 10h4l3 3v3h-7"/><circle cx="7" cy="17.5" r="1.5"/><circle cx="17" cy="17.5" r="1.5"/></svg><p><b>Envío o recolección</b><span>Gratis en Villa Serena desde $800</span></p></div>
+</div>
+</section>
+<section class="sec" id="pedir" aria-labelledby="t-pedir">
+<div class="w">
+<h2 id="t-pedir">Así de fácil es pedir</h2>
+<ol class="pasos">
+<li><p><b>Elija sus velas</b><span>Por categoría, aroma o un set de regalo.</span></p></li>
+<li><p><b>Revise su bolsa</b><span>Elija envío o recolección y si va envuelto para regalo.</span></p></li>
+<li><p><b>Pague en línea o pida por WhatsApp</b><span>Con tarjeta u OXXO, o le confirmamos el pago por mensaje.</span></p></li>
+</ol>
+</div>
+</section>
+<footer class="pie">
+<div class="w">
+<div><span class="marca">Gala Ámbar</span><p style="margin-top:6px">Velas de soya y difusores · Villa Serena, Valle del Roble</p></div>
+<p style="max-width:52ch">Tienda de ejemplo hecha por <a href="../../index.html" target="_top" style="color:#F6EEE3">Trastienda 24</a>. La marca, los aromas y los precios son ficticios.</p>
+</div>
+</footer>
+
+<style>
+.flot{position:fixed;left:12px;right:12px;bottom:12px;z-index:25;display:none}
+.flot .btn{width:100%;box-shadow:0 14px 30px -10px rgba(43,28,20,.6)}
+@media(max-width:700px){.flot.si{display:block}}
+.toast{position:fixed;left:50%;top:80px;transform:translate(-50%,-16px);opacity:0;pointer-events:none;background:var(--esp);color:var(--bg);padding:8px 8px 8px 18px;border-radius:999px;z-index:40;transition:transform .25s,opacity .25s;display:flex;gap:10px;align-items:center;white-space:nowrap;max-width:calc(100% - 24px)}
+.toast.si{opacity:1;transform:translate(-50%,0);pointer-events:auto}
+.toast span{overflow:hidden;text-overflow:ellipsis}
+.toast button{border:0;background:var(--miel);color:var(--esp);border-radius:999px;font:500 14px Jost,sans-serif;cursor:pointer;min-height:40px;padding:0 14px;flex:none}
+dialog{border:0;padding:0;color:var(--ink);background:var(--bg)}
+dialog::backdrop{background:rgba(43,28,20,.55)}
+.lado{margin:0 0 0 auto;height:100%;max-height:100%;width:min(460px,100%);max-width:100%}
+.hoja{width:min(760px,calc(100% - 32px));border-radius:28px;max-height:calc(100% - 32px)}
+.dcab{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:16px 20px;border-bottom:1px solid var(--line);position:sticky;top:0;background:var(--bg);z-index:2}
+.dcab h2{font-size:26px}
+.cerrar{width:44px;height:44px;flex:none;border-radius:50%;border:1.5px solid var(--line);background:var(--card);color:var(--ink);cursor:pointer;display:grid;place-items:center}
+.ficha{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr)}
+.ficha .ph{position:relative;min-height:100%;overflow:hidden;perspective:1000px;background:#E6DACB}
+.ficha .ph .tilt{inset:-3%}
+.ficha .info{padding:24px;display:flex;flex-direction:column;gap:14px}
+.ficha small{color:var(--mut)}.ficha h3{font-size:32px}
+.ficha .n{font-family:var(--serif);font-style:italic;color:var(--mut)}
+.tams{display:grid;grid-template-columns:repeat(auto-fit,minmax(100px,1fr));gap:8px}
+.tam{min-height:60px;border-radius:14px;border:1.5px solid var(--line);background:var(--card);color:var(--ink);font:500 15px/1.25 Jost,sans-serif;cursor:pointer;padding:8px}
+.tam small{display:block;font-size:13px}
+.tam[aria-pressed=true]{background:var(--esp);border-color:var(--esp);color:var(--bg)}.tam[aria-pressed=true] small{color:#CDBBA6}
+.ficha .pr{font:600 36px var(--serif);color:var(--mielosc)}
+.ficha .btn{width:100%}
+@media(max-width:700px){.hoja{width:100%;max-width:100%;margin:auto 0 0;border-radius:24px 24px 0 0;max-height:92%}.ficha{grid-template-columns:minmax(0,1fr)}.ficha .ph{min-height:0;aspect-ratio:4/3}}
+.bcuerpo{padding:16px 20px 24px;display:flex;flex-direction:column;gap:18px}
+.item{display:grid;grid-template-columns:60px minmax(0,1fr) auto;gap:12px;align-items:center}
+.item img{width:60px;height:72px;object-fit:cover;border-radius:12px}
+.item b{display:block;font-weight:500}.item small{color:var(--mut)}
+.cant{display:flex;align-items:center;gap:4px}
+.cant button{width:44px;height:44px;border-radius:50%;border:1.5px solid var(--line);background:var(--card);color:var(--ink);font-size:18px;cursor:pointer}
+.cant span{min-width:20px;text-align:center}
+.opc{border-top:1px solid var(--line);padding-top:16px;display:grid;gap:12px}
+.opc fieldset{border:0;margin:0;padding:0;display:grid;gap:8px}.opc legend{font-weight:500;margin-bottom:6px;padding:0}
+.radio{display:flex;align-items:center;gap:10px;min-height:48px;padding:0 14px;border-radius:14px;border:1.5px solid var(--line);background:var(--card);cursor:pointer}
+.radio:has(input:checked){border-color:var(--esp)}
+.radio input{accent-color:var(--esp);width:18px;height:18px}.radio span{flex:1}.radio em{font-style:normal;color:var(--mut)}
+.txtf{display:grid;gap:6px;font-size:15px}
+.txtf input,.txtf textarea{font:16px Jost,sans-serif;color:var(--ink);background:var(--card);border:1.5px solid var(--line);border-radius:12px;padding:12px;min-height:48px;width:100%}
+.txtf textarea{min-height:80px;resize:vertical}
+.total{display:flex;justify-content:space-between;align-items:baseline;border-top:1px solid var(--line);padding-top:16px}
+.total b{font:600 32px var(--serif)}
+.bpie .btn{width:100%}.bpie p{font-size:13px;color:var(--mut);margin-top:10px;text-align:center}
+.vaciaB{border:0;background:transparent;color:var(--mut);text-decoration:underline;font:15px Jost,sans-serif;cursor:pointer;min-height:44px}
+.quiz{padding:20px 24px 28px;display:grid;gap:18px}
+.quiz h5{margin:0 0 10px;font:500 16px Jost,sans-serif}
+.quiz .chips{flex-wrap:wrap;overflow:visible}
+.res{display:grid;grid-template-columns:120px minmax(0,1fr);gap:16px;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:20px;padding:12px}
+.res img{width:120px;height:140px;object-fit:cover;border-radius:14px}
+.res small{color:var(--mut)}.res h4{font-size:22px;margin:2px 0 6px}.res b{font:600 22px var(--serif);color:var(--mielosc);display:block;margin-bottom:10px}
+.res .btn{min-height:46px}
+@media(max-width:700px){.res{grid-template-columns:96px minmax(0,1fr)}.res img{width:96px;height:120px}.res .btn{width:100%}}
+</style>
+<style>
+.nombre{margin:0 0 18px}
+#tienda{padding-top:16px}
+@media(max-width:700px){
+.tienda .chips{flex-wrap:wrap;overflow:visible}
+#prods{grid-auto-flow:row;grid-template-columns:repeat(2,minmax(0,1fr));grid-auto-columns:auto;overflow:visible;gap:12px}
+.prod .in{padding:12px 12px 14px}.prod h3{font-size:18px}.prod small{font-size:13px}.prod .p{font-size:17px}
+#sets{grid-auto-flow:row;grid-template-columns:minmax(0,1fr);grid-auto-columns:auto;overflow:visible}
+}
+</style>
+<style>
+.velaMini{width:30px;height:42px;flex:none;cursor:pointer;display:block;margin-left:auto}
+.velaMini svg,.vg svg{width:100%;height:100%;display:block;overflow:visible}
+.llama{transform-origin:20px 23px;animation:flama 1.6s ease-in-out infinite}
+.halo{transform-origin:20px 13px;animation:halo 2.2s ease-in-out infinite}
+.velaMini.aviva .llama{animation:aviva .7s ease-out}
+@keyframes flama{0%,100%{transform:scale(1,1) skewX(0)}25%{transform:scale(.93,1.07) skewX(3deg)}50%{transform:scale(1.04,.95) skewX(-2deg)}75%{transform:scale(.96,1.05) skewX(1.5deg)}}
+@keyframes halo{0%,100%{opacity:.75;transform:scale(1)}50%{opacity:1;transform:scale(1.12)}}
+@keyframes aviva{0%{transform:scale(1)}40%{transform:scale(1.35,1.6)}100%{transform:scale(1)}}
+@media(min-width:861px){.velaMini{margin-left:0}}
+@media(max-width:860px){.bolsaBtn{margin-left:0}}
+.marca{white-space:nowrap}@media(max-width:400px){.marca{font-size:22px}.velaMini{width:26px;height:36px}.top .wrap,.top>div{gap:10px}}
+.conVela{display:flex;align-items:center;gap:.32em}.velaTit{width:.62em;height:.87em;flex:none;display:block;cursor:pointer;margin-top:-.08em}.velaTit svg{width:100%;height:100%;display:block;overflow:visible}.velaTit.aviva .llama{animation:aviva .7s ease-out}
+.paz{position:fixed;inset:0;z-index:60;background:rgba(43,28,20,0);display:none;transition:background .8s}
+.paz.si{display:block}.paz.on{background:radial-gradient(60% 45% at 50% 42%,rgba(110,62,28,.96),rgba(43,28,20,.98) 70%)}
+.vg{position:fixed;transition:left 1s cubic-bezier(.2,.8,.2,1),top 1s cubic-bezier(.2,.8,.2,1),width 1s cubic-bezier(.2,.8,.2,1),height 1s cubic-bezier(.2,.8,.2,1)}
+.paz .frase{position:absolute;left:24px;right:24px;text-align:center;font:italic 600 clamp(30px,6vw,52px)/1.15 var(--serif);color:#F6EEE3;opacity:0;transform:translateY(10px);transition:opacity .9s,transform .9s}
+.paz .sub{display:block;font:400 16px Jost,sans-serif;font-style:normal;color:#D8C6B0;margin-top:14px}
+.paz .frase.si{opacity:1;transform:none}
+.paz .acc{position:absolute;left:24px;right:24px;bottom:max(32px,env(safe-area-inset-bottom));display:flex;flex-direction:column;align-items:center;gap:8px;opacity:0;transition:opacity .6s}
+.paz .acc.si{opacity:1}
+.paz .acc .btn{min-width:min(320px,100%)}
+.paz .volver{border:0;background:transparent;color:#D8C6B0;text-decoration:underline;font:15px Jost,sans-serif;min-height:44px;cursor:pointer}
+</style>
+<style>
+.tienda{overflow-x:clip}
+#prods{--cw:min(330px,30vw);grid-auto-flow:column;grid-template-columns:none;grid-auto-columns:var(--cw);gap:0;overflow-x:auto;overflow-y:hidden;margin-inline:calc(50% - 50vw);padding:26px calc(50vw - var(--cw)/2) 34px;scroll-snap-type:x mandatory;scroll-padding-inline:calc(50vw - var(--cw)/2);overscroll-behavior-x:contain;cursor:grab}
+#prods.arrastra{cursor:grabbing;scroll-snap-type:none;user-select:none}
+#prods>.prod{scroll-snap-align:center;scroll-snap-stop:always;transition:box-shadow .3s;will-change:transform,opacity;transform-origin:50% 50%;backface-visibility:hidden}
+#prods>.prod:hover{box-shadow:none}#prods>.prod:hover img{transform:none}
+#prods>.prod.centro,#prods>.prod.centro:hover{box-shadow:0 28px 50px -26px rgba(43,28,20,.55)}
+#prods>.prod.centro:hover img{transform:scale(1.03)}
+.cdots{display:flex;justify-content:center;gap:7px;margin-top:2px}
+.cdots i{width:7px;height:7px;border-radius:7px;background:var(--line);transition:width .3s,background .3s}
+.cdots i.on{width:22px;background:var(--miel)}
+@media(max-width:700px){
+.tienda #filtros{display:none}
+#prods{--cw:52vw;cursor:auto}
+#prods .prod .in{padding:14px 16px 16px}#prods .prod h3{font-size:20px}#prods .prod small{font-size:14px}#prods .prod .p{font-size:18px}
+}
+</style>
+
+<style>
+[hidden]{display:none!important}
+.progreso{padding:10px 20px 12px;border-bottom:1px solid var(--line);background:var(--bg)}
+.pbar{height:5px;border-radius:5px;background:var(--line);overflow:hidden}.pbar i{display:block;height:100%;width:25%;background:var(--miel);border-radius:5px;transition:width .35s}
+.progreso p{font-size:13.5px;color:var(--mut);margin-top:7px}
+.dcab h2{flex:1;outline:none}
+.paso{display:flex;flex-direction:column;gap:14px}
+.ptit{font:600 22px var(--serif);color:var(--esp)}
+.metodo{display:flex;align-items:center;gap:14px;text-align:left;width:100%;min-height:76px;padding:14px 16px;border-radius:18px;border:1.5px solid var(--line);background:var(--card);color:var(--ink);font:inherit;cursor:pointer;position:relative;transition:border-color .15s,transform .15s}
+.metodo:hover{border-color:var(--esp);transform:translateY(-1px)}
+.metodo.rec{border:2px solid var(--miel)}
+.metodo .mi{flex:none;width:48px;height:48px;border-radius:14px;display:grid;place-items:center;background:var(--bg);color:var(--esp)}
+.metodo.rec .mi{background:var(--miel)}
+.metodo .mt{display:grid;gap:3px;flex:1}.metodo b{font-size:17px;font-weight:500}.metodo small{font-size:14px;color:var(--mut);line-height:1.35}
+.metodo em{position:absolute;top:-11px;right:14px;font-style:normal;font-size:12.5px;font-weight:500;background:var(--miel);color:var(--esp);padding:3px 10px;border-radius:999px}
+.err{color:#A3361F;font-size:14px;margin:-8px 0 0;min-height:0}.err:empty{display:none}
+.txtf input[aria-invalid=true]{border-color:#A3361F}
+.demoAviso{align-self:flex-start;font-size:13.5px;font-weight:500;background:#F4E3C8;color:#6B4416;padding:6px 12px;border-radius:999px}
+.mpago{border:0;margin:0;padding:0;display:grid;gap:8px}.mpago legend{font-weight:500;margin-bottom:6px;padding:0}
+.nota{font-size:14.5px;color:var(--mut);line-height:1.45}
+.resumen{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:14px 16px;display:grid;gap:6px;font-size:15px}
+.resumen .r{display:flex;justify-content:space-between;gap:12px}.resumen .r span:first-child{color:var(--mut)}
+.resumen .rt{border-top:1px solid var(--line);padding-top:8px;margin-top:4px;font-weight:600}
+.seguro{display:flex;align-items:center;justify-content:center;gap:6px;font-size:13px;color:var(--mut)}
+#pagar[aria-busy=true]{opacity:.75;pointer-events:none}
+.ficha2{display:grid;gap:2px;background:var(--card);border:1.5px dashed var(--miel);border-radius:16px;padding:16px 18px}
+.ficha2 span{font-size:13.5px;color:var(--mut)}.ficha2 b{font:600 26px var(--serif);margin-bottom:8px}.ficha2 .ref{font:600 22px Jost,sans-serif;letter-spacing:.06em}
+.pasosOx{margin:0;padding-left:20px;display:grid;gap:6px;font-size:15px}
+.notif{background:#fff;border:1px solid var(--line);border-radius:20px;padding:18px;display:grid;gap:12px;box-shadow:0 18px 40px -26px rgba(43,28,20,.5)}
+.avCab{display:flex;align-items:center;gap:12px}.avIco{flex:none;width:42px;height:42px;border-radius:12px;background:var(--esp);color:var(--miel);display:grid;place-items:center;font:600 16px var(--serif)}
+.avCab div{flex:1;display:grid}.avCab small{color:var(--mut);font-size:13px}
+.pagado{font-style:normal;font-size:13px;font-weight:600;background:#DDEBD3;color:#2F5222;padding:4px 10px;border-radius:999px}
+.avL{display:grid;gap:6px;font-size:15px;border-top:1px solid var(--line);padding-top:12px}
+.avL .r{display:flex;justify-content:space-between;gap:12px}.avL .r span:last-child,.resumen .r span:last-child{white-space:nowrap}.avL .r span:first-child{color:var(--mut)}
+.avL .rt{font-weight:600;font-size:16px}
+.avL .men{font-size:14px;color:var(--mut);font-style:italic}
+.avCli{display:grid;gap:3px;font-size:15px;border-top:1px solid var(--line);padding-top:12px}.avCli b{font-weight:500;margin-bottom:2px}
+</style>
+<div class="flot" id="flot"><button type="button" class="btn" id="flotBtn">Ver bolsa</button></div>
+<div class="toast" id="toast" role="status"><span id="toastTxt">Agregado a la bolsa</span><button type="button" id="toastVer">Ver bolsa</button></div>
+
+<div class="paz" id="paz" role="dialog" aria-modal="true" aria-labelledby="pazFrase">
+<div class="vg" id="vg"><svg viewBox="0 0 40 56" aria-hidden="true"><circle class="halo" cx="20" cy="13" r="12" fill="url(#gHalo)"/><g class="llama"><path d="M20 4C25.5 12 25.5 18.5 20 23 14.5 18.5 14.5 12 20 4Z" fill="url(#gLlama)"/><ellipse cx="20" cy="18.5" rx="2.2" ry="3.2" fill="#FFF8E8"/></g><rect x="8" y="22" width="24" height="31" rx="5" fill="#FBF7F1" fill-opacity=".55"/><path d="M9.2 29.5H30.8V48.2A3.6 3.6 0 0 1 27.2 51.8H12.8A3.6 3.6 0 0 1 9.2 48.2Z" fill="url(#gCera)"/><ellipse cx="20" cy="29.5" rx="10.8" ry="2.4" fill="#FAF1E2"/><ellipse cx="20" cy="29.6" rx="4.6" ry="1.1" fill="#EFD7AE"/><rect x="19.4" y="23" width="1.2" height="6.6" rx=".6" fill="#2B1C14"/><rect x="8" y="22" width="24" height="31" rx="5" fill="none" stroke="#2B1C14" stroke-width="1.5"/><path d="M11.5 26V47" stroke="#fff" stroke-opacity=".55" stroke-width="1.4" stroke-linecap="round"/></svg></div>
+<p class="frase" id="pazFrase">Ahora la paz está en ti<span class="sub">Envíe su pedido por WhatsApp y le confirmamos.</span></p>
+<div class="acc" id="pazAcc"><a class="btn" id="pazWa" href="#" target="_blank" rel="noopener noreferrer">Pedir por WhatsApp</a><button type="button" class="btn" id="pazNeg" hidden>Ver lo que recibe el negocio</button><button type="button" class="volver" id="pazVolver">Volver a la tienda</button></div>
+</div>
+<dialog class="hoja" id="ficha" aria-labelledby="fNom">
+<div class="dcab"><span style="color:var(--mut);font-size:14px" id="fCat">Vela</span><button type="button" class="cerrar" data-cierra="ficha" aria-label="Cerrar"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M18 6 6 18M6 6l12 12"/></svg></button></div>
+<div class="ficha">
+<div class="ph" id="fPh"><div class="tilt"><img id="fImg" src="img/lavanda.webp" alt="" width="736" height="1104"></div><div class="brillo"></div></div>
+<div class="info"><h3 id="fNom">Lavanda y lino</h3><p class="n" id="fNotas"></p><p id="fDesc" style="color:var(--mut)"></p><div class="tams" id="fTams" role="group" aria-label="Tamaño"></div><p class="pr" id="fPr">$280</p><button type="button" class="btn" id="fAdd">Agregar a la bolsa</button></div>
+</div>
+</dialog>
+
+<dialog class="hoja" id="quiz" aria-labelledby="qT">
+<div class="dcab"><h2 id="qT">Ayúdeme a elegir</h2><button type="button" class="cerrar" data-cierra="quiz" aria-label="Cerrar"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M18 6 6 18M6 6l12 12"/></svg></button></div>
+<div class="quiz">
+<div><h5>¿Para quién es?</h5><div class="chips" id="q1" role="group" aria-label="Para quién"></div></div>
+<div><h5>¿Qué ambiente le gusta?</h5><div class="chips" id="q2" role="group" aria-label="Ambiente"></div></div>
+<div><h5>¿Cuánto quiere gastar?</h5><div class="chips" id="q3" role="group" aria-label="Presupuesto"></div></div>
+<div class="res" id="res" aria-live="polite"></div>
+</div>
+</dialog>
+
+<dialog class="lado" id="bolsa" aria-labelledby="t-bolsa">
+<div class="dcab"><button type="button" class="cerrar atras" id="bAtras" hidden aria-label="Regresar al paso anterior"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 18l-6-6 6-6"/></svg></button><h2 id="t-bolsa" tabindex="-1">Su bolsa</h2><button type="button" class="cerrar" data-cierra="bolsa" aria-label="Cerrar bolsa"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M18 6 6 18M6 6l12 12"/></svg></button></div>
+<div class="progreso" id="pasos"><div class="pbar"><i id="pbar"></i></div><p id="ptxt">Paso 1 de 4 · Su bolsa</p></div>
+<div class="bcuerpo">
+<div class="paso" id="p1">
+<div id="items"></div>
+<div class="opc" id="opc">
+<fieldset><legend>Entrega</legend>
+<label class="radio"><input type="radio" name="ent" id="entTienda" value="tienda" checked><span>Recoger en tienda</span><em>Gratis</em></label>
+<label class="radio"><input type="radio" name="ent" id="entEnvio" value="envio"><span>Envío en Villa Serena</span><em id="envTxt">$90</em></label>
+</fieldset>
+<label class="radio"><input type="checkbox" id="envolver"><span>Envolver para regalo con tarjeta</span><em>$40</em></label>
+<label class="txtf" id="msjBox" hidden>Mensaje para la tarjeta<textarea id="msj" maxlength="160" placeholder="Feliz cumpleaños, que tu casa siempre huela a hogar."></textarea></label>
+<label class="txtf">Su nombre<input type="text" id="nombre" autocomplete="name" placeholder="Para saber quién pide"></label>
+<div class="total"><span>Total</span><b id="total">$0</b></div>
+<div class="bpie"><button type="button" class="btn" id="pedirWa">Siguiente</button><p>En el siguiente paso elija cómo pagar: en línea o por WhatsApp.</p></div>
+<button type="button" class="vaciaB" id="vaciar">Vaciar bolsa</button>
+</div>
+</div>
+<div class="paso" id="p2" hidden>
+<p class="ptit">¿Cómo quiere pagar?</p>
+<button type="button" class="metodo rec" id="mLinea"><span class="mi" aria-hidden="true"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2.5" y="5" width="19" height="14" rx="2.5"/><path d="M2.5 9.5h19M6.5 15h4"/></svg></span><span class="mt"><b>Pagar en línea</b><small>Tarjeta u OXXO. Su pedido queda confirmado al pagar.</small></span><em>Recomendado</em></button>
+<button type="button" class="metodo" id="mWa"><span class="mi" aria-hidden="true"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20 11.5a8 8 0 0 1-11.8 7L4 20l1.5-4A8 8 0 1 1 20 11.5Z"/></svg></span><span class="mt"><b>Pedir por WhatsApp</b><small>Le confirmamos el pago y la entrega por mensaje.</small></span></button>
+<div class="total"><span>Total</span><b class="tot2">$0</b></div>
+</div>
+<form class="paso" id="p3" hidden novalidate>
+<p class="ptit">¿A quién le enviamos la confirmación?</p>
+<label class="txtf">Nombre completo<input type="text" id="dNom" autocomplete="name" aria-describedby="eNom"></label><p class="err" id="eNom"></p>
+<label class="txtf">Teléfono a 10 dígitos<input type="tel" id="dTel" inputmode="numeric" autocomplete="tel-national" maxlength="14" aria-describedby="eTel"></label><p class="err" id="eTel"></p>
+<label class="txtf">Correo para su confirmación<input type="email" id="dMail" autocomplete="email" aria-describedby="eMail"></label><p class="err" id="eMail"></p>
+<div id="dirBox"><label class="txtf">Calle, número y colonia para el envío<input type="text" id="dDir" autocomplete="street-address" aria-describedby="eDir"></label><p class="err" id="eDir"></p></div>
+<div class="total"><span>Total</span><b class="tot2">$0</b></div>
+<button type="submit" class="btn">Continuar al pago</button>
+</form>
+<div class="paso" id="p4" hidden>
+<p class="demoAviso">Demostración: no se cobra nada.</p>
+<fieldset class="mpago"><legend>Método de pago</legend>
+<label class="radio"><input type="radio" name="mp" id="mpTarjeta" value="tarjeta" checked><span>Tarjeta de crédito o débito</span></label>
+<label class="radio"><input type="radio" name="mp" id="mpOxxo" value="oxxo"><span>Efectivo en OXXO</span></label>
+</fieldset>
+<p class="nota" id="mpNota"></p>
+<div class="resumen" id="resumen"></div>
+<button type="button" class="btn" id="pagar">Pagar</button>
+<p class="seguro"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="10" width="16" height="11" rx="2.5"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/></svg>Pago procesado por Mercado Pago en la tienda real.</p>
+</div>
+<div class="paso" id="p5" hidden>
+<p class="ptit">Su pedido está apartado</p>
+<p class="nota">Pague en cualquier OXXO en las próximas 48 horas. También le enviamos esta referencia a su correo.</p>
+<div class="ficha2"><span>Monto a pagar</span><b id="oxMonto">$0</b><span>Referencia de ejemplo</span><b class="ref" id="oxRef"></b></div>
+<ol class="pasosOx"><li>Muestre la referencia en caja.</li><li>Pague el monto exacto en efectivo.</li><li>Conserve su ticket. Le avisamos por correo cuando se acredite el pago.</li></ol>
+<button type="button" class="btn" id="oxSim">Simular que ya pagó en OXXO</button>
+<p class="demoAviso">Este botón existe solo en la demostración.</p>
+</div>
+</div>
+</dialog>
+<dialog class="hoja" id="negocio" aria-labelledby="t-neg">
+<div class="dcab"><h2 id="t-neg">Lo que recibe el negocio</h2><button type="button" class="cerrar" data-cierra="negocio" aria-label="Cerrar"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M18 6 6 18M6 6l12 12"/></svg></button></div>
+<div class="bcuerpo"><p class="nota">Gala Ámbar recibe este aviso por correo y en su app de Mercado Pago en cuanto se acredita el pago. No tiene que contestar mensajes para cobrar.</p><div class="notif" id="aviso"></div></div>
+</dialog>
+
+<script>
+{
+const TEL='527225972043';
+const $=i=>document.getElementById(i);
+const mx=n=>'$'+n.toLocaleString('es-MX');
+const IMG={lavanda:['img/lavanda.webp',736,1308],hoja:['img/hoja.webp',736,1104],piedra:['img/piedra.webp',736,977],calma:['img/calma.webp',736,1104],marmol:['img/marmol.webp',736,1104],eucalipto:['img/eucalipto.webp',736,1308],jazmin:['img/jazmin.webp',736,1104],azahar:['img/azahar.webp',574,1024]};
+const CAT={vidrio:'Velas en vidrio',ceramica:'Velas en cerámica',difusores:'Difusores',sets:'Sets de regalo'};
+const P=[
+ {id:'lavanda',n:'Lavanda y lino',c:'ceramica',img:'lavanda',pos:'50% 60%',notas:'lavanda, lino limpio, salvia',desc:'En cerámica artesanal, para dormir mejor y bajar el ritmo.',t:[['Chica','180 g',280],['Grande','320 g',460]],fav:1},
+ {id:'piedra',n:'Algodón y ámbar',c:'vidrio',img:'piedra',pos:'45% 50%',notas:'algodón, ámbar, almizcle blanco',desc:'Suave y limpia, como sábanas recién lavadas.',t:[['Chica','120 g',220],['Mediana','220 g',380],['Grande','400 g',590]],fav:1},
+ {id:'hoja',n:'Higo y hoja verde',c:'ceramica',img:'hoja',pos:'45% 70%',notas:'higo, hoja verde, bergamota',desc:'Fresca y verde, para espacios con luz y plantas.',t:[['Chica','180 g',280],['Grande','320 g',460]]},
+ {id:'calma',n:'Sándalo y salvia',c:'ceramica',img:'calma',pos:'50% 55%',notas:'sándalo, salvia, cedro',desc:'Profunda y serena, en cerámica con tapa para guardar el aroma.',t:[['Chica','180 g',300],['Grande','320 g',490]],fav:1},
+ {id:'eucalipto',n:'Eucalipto y menta',c:'vidrio',img:'eucalipto',pos:'50% 62%',notas:'eucalipto, menta, limón',desc:'Fresca y limpia, para despejar la mente y la casa.',t:[['Chica','120 g',220],['Mediana','220 g',380],['Grande','400 g',590]],fav:1},
+ {id:'jazmin',n:'Jazmín y algodón',c:'vidrio',img:'jazmin',pos:'45% 50%',notas:'jazmín, algodón, almizcle suave',desc:'Floral y delicada, en frasco de vidrio redondo.',t:[['Chica','150 g',240],['Grande','300 g',420]]},
+ {id:'azahar',n:'Azahar y lino',c:'vidrio',img:'azahar',pos:'55% 72%',notas:'flor de azahar, lino, neroli',desc:'Luminosa como una mañana junto a la ventana.',t:[['Chica','120 g',220],['Mediana','220 g',380],['Grande','400 g',590]]},
+ {id:'vainilla',n:'Vainilla y madera',c:'vidrio',img:'marmol',pos:'82% 60%',notas:'vainilla, madera de cedro, haba tonka',desc:'Cálida y dulce, perfecta para la sala.',t:[['Chica','120 g',220],['Mediana','220 g',380],['Grande','400 g',590]]},
+ {id:'difusor',n:'Difusor Vainilla y madera',c:'difusores',img:'marmol',pos:'22% 55%',notas:'vainilla, madera de cedro, haba tonka',desc:'Con varitas de ratán; perfuma sin flama durante unos tres meses.',t:[['200 ml','',420]]}];
+const SETS=[
+ {id:'marmol',n:'Set Mármol',para:'Difusor, vela de vainilla y madera mediana, y bandeja de mármol.',img:['marmol'],v:[['difusor',0],['vainilla',1]],extra:150,p:890},
+ {id:'calma',n:'Set Calma',para:'Lavanda y lino chica y algodón y ámbar chica, en caja de regalo.',img:['lavanda','piedra'],v:[['lavanda',0],['piedra',0]],extra:80,p:540},
+ {id:'jardin',n:'Set Jardín',para:'Jazmín y algodón chica y azahar y lino chica, en caja de regalo.',img:['jazmin','azahar'],v:[['jazmin',0],['azahar',0]],extra:80,p:500},
+ {id:'verde',n:'Set Verde',para:'Higo y hoja verde grande y sándalo y salvia chica, en caja de regalo.',img:['hoja','calma'],v:[['hoja',1],['calma',0]],extra:80,p:780}];
+const pid=id=>P.find(p=>p.id===id);
+const sep=s=>s.v.reduce((t,[id,i])=>t+pid(id).t[i][2],0)+s.extra;
+const desde=p=>Math.min(...p.t.map(x=>x[2]));
+const img=(k,alt,pos,extra='')=>`<img src="${IMG[k][0]}" alt="${alt}" width="${IMG[k][1]}" height="${IMG[k][2]}" style="object-position:${pos||'50% 50%'}"${extra}>`;
+const flecha='<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>';
+const reduce=matchMedia('(prefers-reduced-motion: reduce)');
+
+/* ---------- efecto 3D en fotos ---------- */
+function tilt(caja){const t=caja.querySelector('.tilt'),g=caja.querySelector('.brillo');if(!t)return;
+ const mueve=(x,y)=>{if(reduce.matches)return;const r=caja.getBoundingClientRect(),px=(x-r.left)/r.width-.5,py=(y-r.top)/r.height-.5;t.style.transform=`rotateY(${px*10}deg) rotateX(${-py*8}deg) scale(1.03)`;if(g){g.style.setProperty('--gx',(px+.5)*100+'%');g.style.setProperty('--gy',(py+.5)*100+'%')}};
+ caja.addEventListener('pointermove',e=>mueve(e.clientX,e.clientY));
+ caja.addEventListener('pointerleave',()=>{t.style.transform=''});
+ caja.addEventListener('touchmove',e=>{const p=e.touches[0];mueve(p.clientX,p.clientY)},{passive:true});
+ caja.addEventListener('touchend',()=>{t.style.transform=''})}
+
+/* ---------- carrusel de portada ---------- */
+const HS=['lavanda','eucalipto','jazmin','azahar','piedra','hoja','calma'];
+$('slides').innerHTML=HS.map((id,i)=>{const p=pid(id);return `<div class="slide" style="--fondo:url(${IMG[p.img][0].replace('.webp','-fondo.webp')})" role="group" aria-roledescription="foto" aria-label="${i+1} de ${HS.length}: ${p.n}">${img(p.img,`Vela de ${p.n.toLowerCase()} encendida`,'50% 50%',i?'':' fetchpriority="high"')}<div class="flota"><div><small>${CAT[p.c].replace('Velas en ','Vela en ')}</small><b>${p.n}</b><small>Desde ${mx(desde(p))}</small></div><button type="button" class="btn" data-ver="${p.id}">Ver</button></div></div>`}).join('');
+$('puntos').innerHTML=HS.map((id,i)=>`<button type="button" aria-label="Ver foto ${i+1}" data-i="${i}"${i?'':' aria-current="true"'}></button>`).join('');
+const sl=$('slides');let act=0,auto=false,timer;
+const ir=i=>{act=(i+HS.length)%HS.length;sl.scrollTo({left:act*sl.clientWidth,behavior:reduce.matches?'auto':'smooth'})};
+sl.addEventListener('scroll',()=>{const i=Math.round(sl.scrollLeft/sl.clientWidth);if(i!==act){act=i}document.querySelectorAll('#puntos button').forEach((b,k)=>b.toggleAttribute('aria-current',k===act))},{passive:true});
+const para=()=>{auto=false;clearInterval(timer)};
+const sigue=()=>{if(reduce.matches)return;auto=true;clearInterval(timer);timer=setInterval(()=>ir(act+1),5500)};
+$('hPrev').onclick=()=>{ir(act-1);sigue()};$('hNext').onclick=()=>{ir(act+1);sigue()};
+$('puntos').addEventListener('click',e=>{const b=e.target.closest('[data-i]');if(b){ir(+b.dataset.i);sigue()}});
+sl.addEventListener('touchend',()=>sigue(),{passive:true});
+document.addEventListener('visibilitychange',()=>document.hidden?clearInterval(timer):auto&&sigue());
+sigue();
+reduce.addEventListener?.('change',()=>reduce.matches?para():sigue());
+
+/* ---------- categorías y colección ---------- */
+let filtro='todas';
+function pintaFiltros(){$('filtros').innerHTML=[['todas','Todas'],['fav','Favoritas'],...Object.entries(CAT).filter(([k])=>k!=='sets')].map(([k,n])=>`<button type="button" class="chip" data-f="${k}" aria-pressed="${k===filtro}">${n}</button>`).join('')}
+function pintaProds(){const L=P.filter(p=>filtro==='todas'||(filtro==='fav'?p.fav:p.c===filtro));
+ $('prods').innerHTML=L.map(p=>`<button type="button" class="prod" data-ver="${p.id}"><span class="ph">${img(p.img,`Vela de ${p.n.toLowerCase()}`,p.pos,' loading="lazy"')}${p.fav?'<span class="etq">Favorita</span>':''}</span><span class="in"><small>${CAT[p.c]}</small><h3>${p.n}</h3><span class="p">Desde ${mx(desde(p))}</span></span></button>`).join('');$('prods').scrollLeft=0}
+$('filtros').addEventListener('click',e=>{const b=e.target.closest('[data-f]');if(b){filtro=b.dataset.f;pintaFiltros();pintaProds()}});
+document.querySelectorAll('[data-riel]').forEach(b=>b.onclick=()=>{const r=$(b.dataset.riel);if(r.id==='prods'){const L=[...r.children],k=Math.max(0,L.findIndex(c=>c.classList.contains('centro'))),c=L[Math.min(L.length-1,Math.max(0,k+ +b.dataset.dir))];if(c)r.scrollTo({left:c.offsetLeft-(r.clientWidth-c.offsetWidth)/2,behavior:reduce.matches?'auto':'smooth'});return}r.scrollBy({left:+b.dataset.dir*r.clientWidth*.8,behavior:reduce.matches?'auto':'smooth'})});
+
+/* ---------- ficha de producto ---------- */
+let F={id:'lavanda',i:0};
+function abreFicha(id){const p=pid(id);F={id,i:0};$('fCat').textContent=CAT[p.c];$('fNom').textContent=p.n;$('fNotas').textContent='Notas de '+p.notas;$('fDesc').textContent=p.desc;
+ const im=$('fImg');im.src=IMG[p.img][0];im.width=IMG[p.img][1];im.height=IMG[p.img][2];im.style.objectPosition=p.pos;im.alt=`Vela de ${p.n.toLowerCase()}`;pintaFicha();$('ficha').showModal()}
+function pintaFicha(){const p=pid(F.id);$('fTams').innerHTML=p.t.map((x,i)=>`<button type="button" class="tam" data-i="${i}" aria-pressed="${i===F.i}">${x[0]}${x[1]?`<small>${x[1]}</small>`:''}</button>`).join('');$('fPr').textContent=mx(p.t[F.i][2]);$('fTams').hidden=p.t.length<2}
+$('fTams').addEventListener('click',e=>{const b=e.target.closest('[data-i]');if(b){F.i=+b.dataset.i;pintaFicha()}});
+$('fAdd').onclick=()=>{agrega({p:F.id,i:F.i});$('ficha').close()};
+tilt($('fPh'));
+document.addEventListener('click',e=>{const v=e.target.closest('[data-ver]');if(v){if(v.closest('.slide'))para();abreFicha(v.dataset.ver)}});
+$('ficha').addEventListener('close',()=>{if(!auto)sigue()});
+
+/* ---------- sets ---------- */
+$('sets').innerHTML=SETS.map(s=>`<div class="set"><div class="duo${s.img.length<2?' uno':''}">${s.img.map(k=>img(k,'',k==='marmol'?'50% 60%':'50% 55%',' loading="lazy"')).join('')}</div><div class="in"><h3>${s.n}</h3><p>${s.para}</p><div class="pz"><b>${mx(s.p)}</b><s>${mx(sep(s))}</s><span>Ahorra ${mx(sep(s)-s.p)}</span></div><button type="button" class="btn" data-set="${s.id}">Agregar set</button></div></div>`).join('');
+$('sets').addEventListener('click',e=>{const b=e.target.closest('[data-set]');if(b)agrega({set:b.dataset.set})});
+
+/* ---------- ayuda para elegir ---------- */
+const Q={q1:[['pareja','Mi pareja'],['mama','Mamá'],['amiga','Una amiga o amigo'],['yo','Para mí']],q2:[['relax','Relajante'],['fresco','Fresco'],['acoge','Acogedor'],['profundo','Profundo']],q3:[['b1','Hasta $300'],['b2','$300 a $600'],['b3','Más de $600']]};
+const R={q1:'mama',q2:'acoge',q3:'b2'};
+const MAP={relax:['lavanda','calma'],fresco:['eucalipto','verde'],acoge:['vainilla','marmol'],profundo:['calma','verde']};
+const PARA={pareja:'su pareja',mama:'mamá',amiga:'su amiga o amigo',yo:'usted'};
+function sugerencia(){const[v,s]=MAP[R.q2];const p=pid(v);
+ if(R.q3==='b1')return{p:v,i:0};
+ if(R.q3==='b2'){const set=SETS.find(x=>x.id===s);return set.p<=600?{set:s}:{p:v,i:p.t.length-1}}
+ return{set:s==='calma'?'verde':s}}
+function pintaQ(){Object.entries(Q).forEach(([k,o])=>$(k).innerHTML=o.map(([v,n])=>`<button type="button" class="chip" data-q="${v}" aria-pressed="${R[k]===v}">${n}</button>`).join(''));
+ const s=sugerencia(),set=s.set?SETS.find(x=>x.id===s.set):null,p=set?null:pid(s.p);
+ $('res').innerHTML=`${img(set?set.img[0]:p.img,'',set?'50% 55%':p.pos)}<div><small>Le sugerimos para ${PARA[R.q1]}</small><h4>${set?set.n:p.n+(p.t.length>1?', '+p.t[s.i][0].toLowerCase():'')}</h4><b>${mx(set?set.p:p.t[s.i][2])}</b><button type="button" class="btn" id="resAdd">Agregar a la bolsa</button></div>`;
+ $('resAdd').onclick=()=>{agrega(set?{set:set.id}:{p:p.id,i:s.i});$('quiz').close()}}
+Object.keys(Q).forEach(k=>$(k).addEventListener('click',e=>{const b=e.target.closest('[data-q]');if(b){R[k]=b.dataset.q;pintaQ()}}));
+$('abreQuiz').onclick=()=>{pintaQ();$('quiz').showModal()};
+
+/* ---------- bolsa ---------- */
+let B=[];try{B=JSON.parse(localStorage.getItem('gala2')||'[]').filter(it=>it&&typeof it==='object'&&(it.set?SETS.some(s=>s.id===it.set):pid(it.p))).map(it=>({...it,q:Math.min(99,Math.max(1,parseInt(it.q,10)||1)),i:it.set?0:Math.min(pid(it.p).t.length-1,Math.max(0,parseInt(it.i,10)||0))}))}catch(e){B=[]}
+const guarda=()=>{try{localStorage.setItem('gala2',JSON.stringify(B))}catch(e){}};
+const nom=it=>{if(it.set)return SETS.find(s=>s.id===it.set).n;const p=pid(it.p);return p.t.length>1?`${p.n}, ${p.t[it.i][0].toLowerCase()}`:p.n};
+const pre=it=>it.set?SETS.find(s=>s.id===it.set).p:pid(it.p).t[it.i][2];
+const det=it=>it.set?'En caja de regalo':(pid(it.p).t[it.i][1]||pid(it.p).t[it.i][0]);
+const fot=it=>{if(it.set){const s=SETS.find(x=>x.id===it.set);return[IMG[s.img[0]][0],'50% 55%']}const p=pid(it.p);return[IMG[p.img][0],p.pos]};
+const clave=it=>it.set?'s:'+it.set:it.p+':'+it.i;
+function agrega(it){const k=clave(it),e=B.find(x=>clave(x)===k);if(e)e.q++;else B.push({...it,q:1});guarda();pintaBolsa();aviso(nom(it))}
+let tt;function aviso(n){$('toastTxt').textContent='Agregado: '+n;$('toast').classList.add('si');clearTimeout(tt);tt=setTimeout(()=>$('toast').classList.remove('si'),2800)}
+const sub=()=>B.reduce((t,it)=>t+pre(it)*it.q,0);
+const envio=()=>$('entEnvio').checked?(sub()>=800?0:90):0;
+const total=()=>B.length?sub()+envio()+($('envolver').checked?40:0):0;
+function mensaje(){const L=['Hola, quiero hacer este pedido en Gala Ámbar:',''];
+ B.forEach(it=>L.push(`• ${it.q} × ${nom(it)} — ${mx(pre(it)*it.q)}`));L.push('');
+ if($('envolver').checked){L.push('• Envoltura de regalo con tarjeta — $40');const m=$('msj').value.trim();if(m)L.push(`  Mensaje: “${m}”`)}
+ L.push($('entEnvio').checked?`• Envío en Villa Serena — ${envio()?mx(envio()):'gratis'}`:'• Recojo en tienda');L.push('',`Total: ${mx(total())}`);
+ const n=$('nombre').value.trim();if(n)L.push('Soy '+n+'.');L.push('','(Lo armé en la demo de Trastienda 24)');return L.join('\n')}
+function pintaBolsa(){const n=B.reduce((t,it)=>t+it.q,0);$('nBolsa').textContent=n;
+ $('flot').classList.toggle('si',n>0);$('flotBtn').textContent=`Ver bolsa · ${n} · ${mx(total())}`;
+ $('items').innerHTML=B.length?B.map((it,i)=>{const[f,pos]=fot(it);return `<div class="item"><img src="${f}" alt="" width="60" height="72" style="object-position:${pos}"><div><b>${nom(it)}</b><small>${det(it)} · ${mx(pre(it))}</small></div><div class="cant"><button type="button" data-i="${i}" data-d="-1" aria-label="Quitar uno de ${nom(it)}">−</button><span>${it.q}</span><button type="button" data-i="${i}" data-d="1" aria-label="Agregar uno de ${nom(it)}">+</button></div></div>`}).join(''):'<p style="color:var(--mut)">Su bolsa está vacía. Elija una vela para empezar.</p>';
+ $('opc').hidden=!B.length;$('envTxt').textContent=sub()>=800?'Gratis':'$90';$('total').textContent=mx(total());
+ $('pedirWa').dataset.url='https://wa.me/'+TEL+'?text='+encodeURIComponent(mensaje())}
+$('items').addEventListener('click',e=>{const b=e.target.closest('button[data-i]');if(!b)return;const it=B[+b.dataset.i];it.q+= +b.dataset.d;if(it.q<1)B.splice(+b.dataset.i,1);guarda();pintaBolsa()});
+['entTienda','entEnvio','envolver','msj','nombre'].forEach(id=>$(id).addEventListener('input',()=>{$('msjBox').hidden=!$('envolver').checked;pintaBolsa()}));
+$('vaciar').onclick=()=>{B=[];guarda();pintaBolsa()};
+const abre=()=>{$('toast').classList.remove('si');$('bolsa').showModal()};
+$('abreBolsa').onclick=abre;$('flotBtn').onclick=abre;$('toastVer').onclick=abre;
+document.querySelectorAll('[data-cierra]').forEach(b=>b.onclick=()=>$(b.dataset.cierra).close());
+document.querySelectorAll('dialog').forEach(d=>d.addEventListener('click',e=>{if(e.target===d)d.close()}));
+
+
+/* ---------- vela del encabezado y despedida ---------- */
+$('velaTit').addEventListener('pointerdown',()=>{const v=$('velaTit');v.classList.remove('aviva');void v.offsetWidth;v.classList.add('aviva')});
+$('velaMini').addEventListener('pointerdown',()=>{const v=$('velaMini');v.classList.remove('aviva');void v.offsetWidth;v.classList.add('aviva')});
+let tPaz=[];
+function cierraPaz(){tPaz.forEach(clearTimeout);tPaz=[];const p=$('paz');p.classList.remove('on','si');$('pazFrase').classList.remove('si');$('pazAcc').classList.remove('si')}
+let ultima=null;
+function celebra(url,ord){const p=$('paz'),vg=$('vg'),r=$('velaMini').getBoundingClientRect(),enMarco=window.top!==window;
+ $('pazWa').href=url||'#';$('pazWa').hidden=!!ord;$('pazNeg').hidden=!ord;ultima=ord||null;
+ $('pazFrase').querySelector('.sub').textContent=ord?(ord.metodo==='oxxo'?`Recibimos su pago en OXXO · Pedido ${ord.num}. Le enviamos la confirmación a ${ord.mail}.`:`Pago aprobado · Pedido ${ord.num}. Le enviamos la confirmación a ${ord.mail}.`):'Envíe su pedido por WhatsApp y le confirmamos.';
+ Object.assign(vg.style,{left:r.left+'px',top:r.top+'px',width:r.width+'px',height:r.height+'px'});p.classList.add('si');
+ requestAnimationFrame(()=>requestAnimationFrame(()=>{const W=Math.min(200,innerWidth*.42),H=W*1.4;p.classList.add('on');Object.assign(vg.style,{left:(innerWidth-W)/2+'px',top:Math.max(24,innerHeight*.36-H/2)+'px',width:W+'px',height:H+'px'});
+  $('pazFrase').style.top=(Math.max(24,innerHeight*.36-H/2)+H+28)+'px'}));
+ const rm=reduce.matches;
+ tPaz.push(setTimeout(()=>$('pazFrase').classList.add('si'),rm?0:1000));
+ tPaz.push(setTimeout(()=>{$('pazAcc').classList.add('si');(ord?$('pazNeg'):$('pazWa')).focus({preventScroll:true})},rm?200:1900));}
+$('pedirWa').addEventListener('click',e=>{e.preventDefault();if(!B.length)return;irPaso(2)});
+
+/* ---------- pago en línea (simulado para la demostración) ---------- */
+const PT={1:'Su bolsa',2:'Forma de pago',3:'Sus datos',4:'Pago',5:'Pago pendiente'};let paso=1,pend=null;
+function irPaso(n){paso=n;for(let k=1;k<=5;k++)$('p'+k).hidden=k!==n;$('bAtras').hidden=n===1||n===5;
+ $('t-bolsa').textContent=PT[n];$('ptxt').textContent=n<5?`Paso ${n} de 4 · ${PT[n]}`:'Pedido apartado · falta su pago';$('pbar').style.width=(Math.min(n,4)/4*100)+'%';
+ document.querySelectorAll('.tot2').forEach(b=>b.textContent=mx(total()));
+ if(n===3){if(!$('dNom').value)$('dNom').value=$('nombre').value.trim();$('dirBox').hidden=!$('entEnvio').checked}
+ if(n===4)pintaPago();
+ $('bolsa').scrollTop=0;if(n>1)$('t-bolsa').focus({preventScroll:true})}
+$('bAtras').onclick=()=>irPaso(paso===4?3:paso===3?2:1);
+$('bolsa').addEventListener('close',()=>{if(paso!==5)irPaso(1)});
+$('mWa').onclick=()=>{const url=$('pedirWa').dataset.url;$('bolsa').close();irPaso(1);celebra(url)};
+$('mLinea').onclick=()=>irPaso(3);
+const err=(id,campo,msg)=>{$(id).textContent=msg||'';$(campo).setAttribute('aria-invalid',msg?'true':'false');return!msg};
+$('p3').addEventListener('submit',e=>{e.preventDefault();const tel=$('dTel').value.replace(/\D/g,'');
+ const ok=[err('eNom','dNom',$('dNom').value.trim().length<3?'Escriba su nombre para saber quién pide.':''),
+  err('eTel','dTel',tel.length!==10?'Escriba su teléfono a 10 dígitos, por ejemplo 55 1234 5678.':''),
+  err('eMail','dMail',/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test($('dMail').value.trim())?'':'Escriba un correo válido para enviarle su confirmación.'),
+  $('entEnvio').checked?err('eDir','dDir',$('dDir').value.trim().length<6?'Escriba la calle, el número y la colonia para el envío.':''):err('eDir','dDir','')];
+ if(ok.every(Boolean))irPaso(4);else{const f=$('p3').querySelector('[aria-invalid=true]');f&&f.focus()}});
+['dNom','dTel','dMail','dDir'].forEach(id=>$(id).addEventListener('input',()=>{if($(id).getAttribute('aria-invalid')==='true')$(id).setAttribute('aria-invalid','false')}));
+const metodo=()=>$('mpOxxo').checked?'oxxo':'tarjeta';
+function pintaPago(){const m=metodo();
+ $('mpNota').textContent=m==='oxxo'?'Le damos una referencia para pagar en efectivo en cualquier OXXO. Su pedido queda apartado 48 horas.':'En la tienda real, aquí se abre la ventana segura de Mercado Pago para escribir los datos de su tarjeta. La tienda nunca los ve.';
+ const L=B.map(it=>`<div class="r"><span>${it.q} × ${nom(it)}</span><span>${mx(pre(it)*it.q)}</span></div>`);
+ if($('envolver').checked)L.push('<div class="r"><span>Envoltura con tarjeta</span><span>$40</span></div>');
+ L.push(`<div class="r"><span>${$('entEnvio').checked?'Envío en Villa Serena':'Recoger en tienda'}</span><span>${envio()?mx(envio()):'Gratis'}</span></div>`);
+ L.push(`<div class="r rt"><span>Total</span><span>${mx(total())}</span></div>`);$('resumen').innerHTML=L.join('');
+ $('pagar').textContent=m==='oxxo'?'Generar referencia para OXXO':`Pagar ${mx(total())}`}
+document.querySelectorAll('[name=mp]').forEach(r=>r.addEventListener('change',pintaPago));
+function armaOrden(m){return{num:'GA-'+(1000+Math.floor(Math.random()*9000)),metodo:m,nombre:$('dNom').value.trim(),tel:$('dTel').value.replace(/\D/g,'').replace(/(\d{2})(\d{4})(\d{4})/,'$1 $2 $3'),mail:$('dMail').value.trim(),
+ envio:$('entEnvio').checked,dir:$('dDir').value.trim(),costoEnv:envio(),envolver:$('envolver').checked,msj:$('msj').value.trim(),
+ items:B.map(it=>({n:nom(it),q:it.q,p:pre(it)*it.q})),total:total(),hora:new Date().toLocaleTimeString('es-MX',{hour:'2-digit',minute:'2-digit'})}}
+function termina(ord){B=[];guarda();pintaBolsa();$('nombre').value='';$('envolver').checked=false;$('msj').value='';$('msjBox').hidden=true;paso=1;$('bolsa').close();irPaso(1);celebra(null,ord)}
+$('pagar').onclick=()=>{const b=$('pagar'),m=metodo();b.setAttribute('aria-busy','true');b.textContent='Procesando…';
+ setTimeout(()=>{b.removeAttribute('aria-busy');const ord=armaOrden(m);
+  if(m==='tarjeta')termina(ord);else{pend=ord;$('oxMonto').textContent=mx(ord.total);$('oxRef').textContent=Array.from({length:4},()=>String(1000+Math.floor(Math.random()*9000))).join(' ');irPaso(5)}},reduce.matches?300:1300)};
+$('oxSim').onclick=()=>{if(pend){const o=pend;pend=null;termina(o)}};
+function pintaAviso(o){const com=Math.round(o.total*.035);
+ $('aviso').innerHTML=`<div class="avCab"><span class="avIco" aria-hidden="true">GA</span><div><b>Nuevo pedido pagado</b><small>Pedido ${o.num} · hoy ${o.hora}</small></div><em class="pagado">Pagado</em></div>
+ <div class="avL">${o.items.map(i=>`<div class="r"><span>${i.q} × ${i.n}</span><span>${mx(i.p)}</span></div>`).join('')}
+ ${o.envolver?`<div class="r"><span>Envoltura con tarjeta</span><span>$40</span></div>${o.msj?`<p class="men">Tarjeta: “${o.msj.replace(/[<>&]/g,'')}”</p>`:''}`:''}
+ <div class="r"><span>${o.envio?'Envío en Villa Serena':'Recoge en tienda'}</span><span>${o.envio?(o.costoEnv?mx(o.costoEnv):'Gratis'):'—'}</span></div>
+ <div class="r rt"><span>Total cobrado</span><span>${mx(o.total)}</span></div>
+ <div class="r"><span>Comisión aproximada de Mercado Pago (3.5 %)</span><span>−${mx(com)}</span></div>
+ <div class="r rt"><span>Le queda</span><span>${mx(o.total-com)}</span></div></div>
+ <div class="avCli"><b>Cliente</b><span>${o.nombre.replace(/[<>&]/g,'')}</span><span>${o.tel}</span><span>${o.mail.replace(/[<>&]/g,'')}</span>${o.envio?`<span>${o.dir.replace(/[<>&]/g,'')}</span>`:''}</div>
+ <p class="nota">Pagado con ${o.metodo==='oxxo'?'efectivo en OXXO':'tarjeta'}. El dinero ya está en la cuenta de Mercado Pago de Gala Ámbar.</p>`}
+$('pazNeg').onclick=()=>{if(ultima){pintaAviso(ultima);$('negocio').showModal()}};
+$('pazVolver').onclick=cierraPaz;$('pazWa').addEventListener('click',()=>setTimeout(cierraPaz,800));
+addEventListener('keydown',e=>{if(e.key==='Escape'&&$('paz').classList.contains('si'))cierraPaz()});
+addEventListener('pageshow',cierraPaz);
+
+/* ---------- colección en 3D para teléfono ---------- */
+(()=>{const R=$('prods'),D=$('cdots'),mq={matches:true};let t0=0,visto=false,raf=0,anim=false;
+ const cards=()=>[...R.children];
+ function pinta(){raf=0;const L=cards();if(!mq.matches){L.forEach(c=>{c.style.transform=c.style.opacity=c.style.zIndex='';c.classList.remove('centro')});return}
+  const mid=R.scrollLeft+R.clientWidth/2,now=performance.now();let best=0,bd=1e9;
+  L.forEach((c,i)=>{const w=c.offsetWidth||1,d=Math.max(-2.2,Math.min(2.2,(c.offsetLeft+w/2-mid)/w)),a=Math.abs(d);
+   let e=1;if(!reduce.matches){const m=Math.floor((L.length-1)/2),o=Math.abs(i-m)*2-(i<m?1:0);e=visto?Math.max(0,Math.min(1,(now-t0-Math.max(0,o)*130)/650)):0;e=1-Math.pow(1-e,3)}
+   const rot=reduce.matches?0:d*34,z=-a*140,y=(1-e)*60,x=-d*w*.26;
+   c.style.transform=`perspective(900px) translate3d(${x}px,${y}px,${z}px) rotateY(${rot}deg) scale(${1-a*.08})`;
+   c.style.opacity=(Math.max(.35,1-a*.32)*e).toFixed(3);c.style.zIndex=10-Math.round(a*3);
+   if(a<bd){bd=a;best=i}});
+  L.forEach((c,i)=>c.classList.toggle('centro',i===best));
+  [...D.children].forEach((b,i)=>b.classList.toggle('on',i===best));
+  if(anim&&performance.now()-t0<L.length*160+800)raf=requestAnimationFrame(pinta);else anim=false}
+ const pide=()=>{if(!raf)raf=requestAnimationFrame(pinta)};
+ const alMedio=()=>{const L=cards();if(!L.length)return;const c=L[Math.floor((L.length-1)/2)];R.scrollLeft=c.offsetLeft-(R.clientWidth-c.offsetWidth)/2};
+ function prepara(){D.innerHTML=cards().map(()=>'<i></i>').join('');alMedio();requestAnimationFrame(alMedio);if(visto){t0=performance.now();anim=true}pide()}
+ R.addEventListener('click',e=>{const c=e.target.closest('.prod');if(!mq.matches||!c||movio||c.classList.contains('centro'))return;e.preventDefault();e.stopPropagation();R.scrollTo({left:c.offsetLeft-(R.clientWidth-c.offsetWidth)/2,behavior:reduce.matches?'auto':'smooth'})},true);
+ R.addEventListener('scroll',pide,{passive:true});
+ let dr=null,movio=false;
+ R.addEventListener('pointerdown',e=>{if(e.pointerType!=='mouse'||e.button)return;dr={x:e.clientX,l:R.scrollLeft};movio=false});
+ addEventListener('pointermove',e=>{if(!dr)return;const dx=e.clientX-dr.x;if(Math.abs(dx)>6){movio=true;R.classList.add('arrastra')}if(movio)R.scrollLeft=dr.l-dx});
+ addEventListener('pointerup',()=>{if(!dr)return;dr=null;if(movio){const L=[...R.children],mid=R.scrollLeft+R.clientWidth/2;let c=L[0],bd=1e9;L.forEach(x=>{const d=Math.abs(x.offsetLeft+x.offsetWidth/2-mid);if(d<bd){bd=d;c=x}});
+  const l=c.offsetLeft-(R.clientWidth-c.offsetWidth)/2;R.scrollTo({left:l,behavior:reduce.matches?'auto':'smooth'});setTimeout(()=>R.classList.remove('arrastra'),450)}});
+ R.addEventListener('click',e=>{if(movio){e.preventDefault();e.stopPropagation();movio=false}},true);
+ R.addEventListener('dragstart',e=>e.preventDefault());addEventListener('resize',pide);
+ new MutationObserver(prepara).observe(R,{childList:true});
+ new IntersectionObserver((en,o)=>{if(en.some(x=>x.isIntersecting)){visto=true;t0=performance.now();anim=true;pide();o.disconnect()}},{threshold:.25}).observe(R);
+ prepara();})();
+pintaFiltros();pintaProds();pintaBolsa();
+}
+</script>
+</body>
+</html>
