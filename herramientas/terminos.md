@@ -2,7 +2,7 @@
 
 Trastienda 24 es el nombre comercial de Carlo Alberto Contreras Juárez, persona física, con domicilio para oír y recibir notificaciones en Calle Constitución Poniente 2, Villa Guerrero, C. P. 51760, Estado de México, México. En estos términos se le llama "Trastienda 24" o "nosotros".
 
-Sitio: trastienda24.com · WhatsApp 722 597 2043 · correo trastienda24@gmail.com · Instagram @vitrina_viva_.
+Sitio: trastienda24.com · WhatsApp 722 597 2043 · correo trastienda24@gmail.com · Instagram y TikTok @trastienda.24 · Facebook trastienda ck.
 
 ## 2. Palabras que usamos
 
@@ -152,7 +152,7 @@ No hacemos páginas para productos o servicios ilegales, armas, drogas, contenid
 
 La Página abre WhatsApp con un mensaje ya escrito. El envío ocurre dentro de WhatsApp, que es de Meta. Trastienda 24 no controla WhatsApp, no envía mensajes por el Cliente y no responde por fallas, cambios de reglas, bloqueos o cobros de WhatsApp.
 
-WhatsApp, Instagram, Mercado Pago, OXXO y Cloudflare son marcas de sus dueños. Trastienda 24 no está asociada con ellos.
+WhatsApp, Instagram, Facebook, TikTok, Mercado Pago, OXXO y Cloudflare son marcas de sus dueños. Trastienda 24 no está asociada con ellos.
 
 ## 17. Proveedores y disponibilidad
 
@@ -238,4 +238,4 @@ Si una parte de estos términos resulta inválida, el resto sigue vigente.
 
 ## 29. Contacto
 
-WhatsApp 722 597 2043 · correo trastienda24@gmail.com · Instagram @vitrina_viva_
+WhatsApp 722 597 2043 · correo trastienda24@gmail.com · Instagram y TikTok @trastienda.24 · Facebook trastienda ck

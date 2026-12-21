@@ -40,7 +40,7 @@ Para trabajar usamos estos proveedores. Ellos guardan o mueven datos por nuestra
 
 - **Cloudflare:** guarda y entrega nuestro sitio, lo protege de ataques y cuenta visitas.
 - **Google (Gmail):** nuestro correo.
-- **Meta (WhatsApp e Instagram):** donde recibimos y contestamos mensajes.
+- **Meta (WhatsApp, Instagram y Facebook) y TikTok:** donde recibimos y contestamos mensajes.
 - **GitHub:** guarda los archivos de las páginas que hacemos.
 
 Algunos de estos proveedores guardan información fuera de México. Solo compartiríamos sus datos con una autoridad cuando la ley nos obligue.
