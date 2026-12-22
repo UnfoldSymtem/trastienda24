@@ -201,7 +201,7 @@ h2{font-size:clamp(30px,4vw,44px)}p{margin:0}a{color:inherit}
 <ol class="pasos">
 <li><p><b>Elija sus velas</b><span>Por categoría, aroma o un set de regalo.</span></p></li>
 <li><p><b>Revise su bolsa</b><span>Elija envío o recolección y si va envuelto para regalo.</span></p></li>
-<li><p><b>Pague en línea o pida por WhatsApp</b><span>Con tarjeta u OXXO, o le confirmamos el pago por mensaje.</span></p></li>
+<li><p><b>Pague en línea o pida por WhatsApp</b><span>Con tarjeta o transferencia, o le confirmamos el pago por mensaje.</span></p></li>
 </ol>
 </div>
 </section>
@@ -405,7 +405,7 @@ dialog::backdrop{background:rgba(43,28,20,.55)}
 </div>
 <div class="paso" id="p2" hidden>
 <p class="ptit">¿Cómo quiere pagar?</p>
-<button type="button" class="metodo rec" id="mLinea"><span class="mi" aria-hidden="true"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2.5" y="5" width="19" height="14" rx="2.5"/><path d="M2.5 9.5h19M6.5 15h4"/></svg></span><span class="mt"><b>Pagar en línea</b><small>Tarjeta u OXXO. Su pedido queda confirmado al pagar.</small></span><em>Recomendado</em></button>
+<button type="button" class="metodo rec" id="mLinea"><span class="mi" aria-hidden="true"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2.5" y="5" width="19" height="14" rx="2.5"/><path d="M2.5 9.5h19M6.5 15h4"/></svg></span><span class="mt"><b>Pagar en línea</b><small>Tarjeta o transferencia. Su pedido queda confirmado al pagar.</small></span><em>Recomendado</em></button>
 <button type="button" class="metodo" id="mWa"><span class="mi" aria-hidden="true"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20 11.5a8 8 0 0 1-11.8 7L4 20l1.5-4A8 8 0 1 1 20 11.5Z"/></svg></span><span class="mt"><b>Pedir por WhatsApp</b><small>Le confirmamos el pago y la entrega por mensaje.</small></span></button>
 <div class="total"><span>Total</span><b class="tot2">$0</b></div>
 </div>
@@ -422,7 +422,7 @@ dialog::backdrop{background:rgba(43,28,20,.55)}
 <p class="demoAviso">Demostración: no se cobra nada.</p>
 <fieldset class="mpago"><legend>Método de pago</legend>
 <label class="radio"><input type="radio" name="mp" id="mpTarjeta" value="tarjeta" checked><span>Tarjeta de crédito o débito</span></label>
-<label class="radio"><input type="radio" name="mp" id="mpOxxo" value="oxxo"><span>Efectivo en OXXO</span></label>
+<label class="radio"><input type="radio" name="mp" id="mpTransf" value="transf"><span>Transferencia bancaria</span></label>
 </fieldset>
 <p class="nota" id="mpNota"></p>
 <div class="resumen" id="resumen"></div>
@@ -431,10 +431,10 @@ dialog::backdrop{background:rgba(43,28,20,.55)}
 </div>
 <div class="paso" id="p5" hidden>
 <p class="ptit">Su pedido está apartado</p>
-<p class="nota">Pague en cualquier OXXO en las próximas 48 horas. También le enviamos esta referencia a su correo.</p>
-<div class="ficha2"><span>Monto a pagar</span><b id="oxMonto">$0</b><span>Referencia de ejemplo</span><b class="ref" id="oxRef"></b></div>
-<ol class="pasosOx"><li>Muestre la referencia en caja.</li><li>Pague el monto exacto en efectivo.</li><li>Conserve su ticket. Le avisamos por correo cuando se acredite el pago.</li></ol>
-<button type="button" class="btn" id="oxSim">Simular que ya pagó en OXXO</button>
+<p class="nota">Transfiera desde la app de su banco en las próximas 48 horas. También le enviamos estos datos a su correo.</p>
+<div class="ficha2"><span>Monto a pagar</span><b id="oxMonto">$0</b><span>CLABE de ejemplo, no transfiera</span><b class="ref" id="oxRef"></b></div>
+<ol class="pasosOx"><li>Copie la CLABE en la app de su banco.</li><li>Transfiera el monto exacto.</li><li>Guarde su comprobante. Le avisamos por correo cuando se acredite el pago.</li></ol>
+<button type="button" class="btn" id="oxSim">Simular que ya transferí</button>
 <p class="demoAviso">Este botón existe solo en la demostración.</p>
 </div>
 </div>
@@ -576,7 +576,7 @@ function cierraPaz(){tPaz.forEach(clearTimeout);tPaz=[];const p=$('paz');p.class
 let ultima=null;
 function celebra(url,ord){const p=$('paz'),vg=$('vg'),r=$('velaMini').getBoundingClientRect(),enMarco=window.top!==window;
  $('pazWa').href=url||'#';$('pazWa').hidden=!!ord;$('pazNeg').hidden=!ord;ultima=ord||null;
- $('pazFrase').querySelector('.sub').textContent=ord?(ord.metodo==='oxxo'?`Recibimos su pago en OXXO · Pedido ${ord.num}. Le enviamos la confirmación a ${ord.mail}.`:`Pago aprobado · Pedido ${ord.num}. Le enviamos la confirmación a ${ord.mail}.`):'Envíe su pedido por WhatsApp y le confirmamos.';
+ $('pazFrase').querySelector('.sub').textContent=ord?(ord.metodo==='transf'?`Recibimos su transferencia · Pedido ${ord.num}. Le enviamos la confirmación a ${ord.mail}.`:`Pago aprobado · Pedido ${ord.num}. Le enviamos la confirmación a ${ord.mail}.`):'Envíe su pedido por WhatsApp y le confirmamos.';
  Object.assign(vg.style,{left:r.left+'px',top:r.top+'px',width:r.width+'px',height:r.height+'px'});p.classList.add('si');
  requestAnimationFrame(()=>requestAnimationFrame(()=>{const W=Math.min(200,innerWidth*.42),H=W*1.4;p.classList.add('on');Object.assign(vg.style,{left:(innerWidth-W)/2+'px',top:Math.max(24,innerHeight*.36-H/2)+'px',width:W+'px',height:H+'px'});
   $('pazFrase').style.top=(Math.max(24,innerHeight*.36-H/2)+H+28)+'px'}));
@@ -605,14 +605,14 @@ $('p3').addEventListener('submit',e=>{e.preventDefault();const tel=$('dTel').val
   $('entEnvio').checked?err('eDir','dDir',$('dDir').value.trim().length<6?'Escriba la calle, el número y la colonia para el envío.':''):err('eDir','dDir','')];
  if(ok.every(Boolean))irPaso(4);else{const f=$('p3').querySelector('[aria-invalid=true]');f&&f.focus()}});
 ['dNom','dTel','dMail','dDir'].forEach(id=>$(id).addEventListener('input',()=>{if($(id).getAttribute('aria-invalid')==='true')$(id).setAttribute('aria-invalid','false')}));
-const metodo=()=>$('mpOxxo').checked?'oxxo':'tarjeta';
+const metodo=()=>$('mpTransf').checked?'transf':'tarjeta';
 function pintaPago(){const m=metodo();
- $('mpNota').textContent=m==='oxxo'?'Le damos una referencia para pagar en efectivo en cualquier OXXO. Su pedido queda apartado 48 horas.':'En la tienda real, aquí se abre la ventana segura de Mercado Pago para escribir los datos de su tarjeta. La tienda nunca los ve.';
+ $('mpNota').textContent=m==='transf'?'Le damos una CLABE para transferir desde la app de su banco. Su pedido queda apartado 48 horas.':'En la tienda real, aquí se abre la ventana segura de Mercado Pago para escribir los datos de su tarjeta. La tienda nunca los ve.';
  const L=B.map(it=>`<div class="r"><span>${it.q} × ${nom(it)}</span><span>${mx(pre(it)*it.q)}</span></div>`);
  if($('envolver').checked)L.push('<div class="r"><span>Envoltura con tarjeta</span><span>$40</span></div>');
  L.push(`<div class="r"><span>${$('entEnvio').checked?'Envío en Villa Serena':'Recoger en tienda'}</span><span>${envio()?mx(envio()):'Gratis'}</span></div>`);
  L.push(`<div class="r rt"><span>Total</span><span>${mx(total())}</span></div>`);$('resumen').innerHTML=L.join('');
- $('pagar').textContent=m==='oxxo'?'Generar referencia para OXXO':`Pagar ${mx(total())}`}
+ $('pagar').textContent=m==='transf'?'Ver datos para transferir':`Pagar ${mx(total())}`}
 document.querySelectorAll('[name=mp]').forEach(r=>r.addEventListener('change',pintaPago));
 function armaOrden(m){return{num:'GA-'+(1000+Math.floor(Math.random()*9000)),metodo:m,nombre:$('dNom').value.trim(),tel:$('dTel').value.replace(/\D/g,'').replace(/(\d{2})(\d{4})(\d{4})/,'$1 $2 $3'),mail:$('dMail').value.trim(),
  envio:$('entEnvio').checked,dir:$('dDir').value.trim(),costoEnv:envio(),envolver:$('envolver').checked,msj:$('msj').value.trim(),
@@ -620,7 +620,7 @@ function armaOrden(m){return{num:'GA-'+(1000+Math.floor(Math.random()*9000)),met
 function termina(ord){B=[];guarda();pintaBolsa();$('nombre').value='';$('envolver').checked=false;$('msj').value='';$('msjBox').hidden=true;paso=1;$('bolsa').close();irPaso(1);celebra(null,ord)}
 $('pagar').onclick=()=>{const b=$('pagar'),m=metodo();b.setAttribute('aria-busy','true');b.textContent='Procesando…';
  setTimeout(()=>{b.removeAttribute('aria-busy');const ord=armaOrden(m);
-  if(m==='tarjeta')termina(ord);else{pend=ord;$('oxMonto').textContent=mx(ord.total);$('oxRef').textContent=Array.from({length:4},()=>String(1000+Math.floor(Math.random()*9000))).join(' ');irPaso(5)}},reduce.matches?300:1300)};
+  if(m==='tarjeta')termina(ord);else{pend=ord;$('oxMonto').textContent=mx(ord.total);$('oxRef').textContent='000 000 00000000000 0';irPaso(5)}},reduce.matches?300:1300)};
 $('oxSim').onclick=()=>{if(pend){const o=pend;pend=null;termina(o)}};
 function pintaAviso(o){const com=Math.round(o.total*.035);
  $('aviso').innerHTML=`<div class="avCab"><span class="avIco" aria-hidden="true">GA</span><div><b>Nuevo pedido pagado</b><small>Pedido ${o.num} · hoy ${o.hora}</small></div><em class="pagado">Pagado</em></div>
@@ -631,7 +631,7 @@ function pintaAviso(o){const com=Math.round(o.total*.035);
  <div class="r"><span>Comisión aproximada de Mercado Pago (3.5 %)</span><span>−${mx(com)}</span></div>
  <div class="r rt"><span>Le queda</span><span>${mx(o.total-com)}</span></div></div>
  <div class="avCli"><b>Cliente</b><span>${o.nombre.replace(/[<>&]/g,'')}</span><span>${o.tel}</span><span>${o.mail.replace(/[<>&]/g,'')}</span>${o.envio?`<span>${o.dir.replace(/[<>&]/g,'')}</span>`:''}</div>
- <p class="nota">Pagado con ${o.metodo==='oxxo'?'efectivo en OXXO':'tarjeta'}. El dinero ya está en la cuenta de Mercado Pago de Gala Ámbar.</p>`}
+ <p class="nota">Pagado con ${o.metodo==='transf'?'transferencia':'tarjeta'}. El dinero ya está en la cuenta de Mercado Pago de Gala Ámbar.</p>`}
 $('pazNeg').onclick=()=>{if(ultima){pintaAviso(ultima);$('negocio').showModal()}};
 $('pazVolver').onclick=cierraPaz;$('pazWa').addEventListener('click',()=>setTimeout(cierraPaz,800));
 addEventListener('keydown',e=>{if(e.key==='Escape'&&$('paz').classList.contains('si'))cierraPaz()});

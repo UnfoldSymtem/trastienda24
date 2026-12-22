@@ -358,7 +358,7 @@ input[type=range]{width:100%;accent-color:#FF8A4C;height:44px;cursor:pointer}
 <form class="elige" id="elige" aria-label="Encuentre su plan">
 <fieldset><legend>¿Su precio cambia según tamaño, sabor o color?</legend><div class="sn"><label><input type="radio" name="q1" id="q1si" value="si" checked><span>Sí</span></label><label><input type="radio" name="q1" id="q1no" value="no"><span>No</span></label></div></fieldset>
 <fieldset><legend>¿Quiere su propio .com y que nosotros hagamos sus cambios?</legend><div class="sn"><label><input type="radio" name="q2" id="q2si" value="si"><span>Sí</span></label><label><input type="radio" name="q2" id="q2no" value="no" checked><span>No</span></label></div></fieldset>
-<fieldset><legend>¿Quiere que le paguen en la página con tarjeta u OXXO?</legend><div class="sn"><label><input type="radio" name="q3" id="q3si" value="si"><span>Sí</span></label><label><input type="radio" name="q3" id="q3no" value="no" checked><span>No</span></label></div></fieldset>
+<fieldset><legend>¿Quiere que le paguen en la página con tarjeta o transferencia?</legend><div class="sn"><label><input type="radio" name="q3" id="q3si" value="si"><span>Sí</span></label><label><input type="radio" name="q3" id="q3no" value="no" checked><span>No</span></label></div></fieldset>
 <p class="reco" id="reco" aria-live="polite"></p>
 </form>
 </div>
@@ -367,7 +367,7 @@ input[type=range]{width:100%;accent-color:#FF8A4C;height:44px;cursor:pointer}
 <div class="comp" id="cobro" aria-labelledby="t-comp">
 <div class="compT"><p class="compK">Extra para Trastienda y Trastienda Plus</p><h3 id="t-comp">Pagos en línea</h3><p>Los clientes pagan en línea con tarjeta o transferencia, todo de manera independiente.</p>
 <ul>
-<li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Tarjeta de crédito, débito u OXXO</span></li>
+<li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Tarjeta de crédito o débito, y transferencia</span></li>
 <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Avisos de pago aprobado, pendiente o rechazado</span></li>
 <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Términos de venta y aviso de privacidad</span></li>
 <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Una compra real de prueba antes de entregar</span></li>
@@ -440,7 +440,7 @@ input[type=range]{width:100%;accent-color:#FF8A4C;height:44px;cursor:pointer}
 <details><summary>¿Trabajan fuera de México?</summary><p>Sí. Todo es por WhatsApp y videollamada.</p></details>
 <details><summary>¿Sirve para agendar citas?</summary><p>Sí. Su cliente elige servicio, día y hora, y le manda la solicitud por WhatsApp. Usted confirma cada cita, así nunca se juntan dos clientes. Sirve para barberías, estéticas, consultorios y más.</p></details>
 <details><summary>¿Cuánto tarda?</summary><p>Su demo está lista en 48 horas. Cuando la aprueba, la publicamos en pocos días.</p></details>
-<details><summary>¿La página acepta pagos en línea?</summary><p>Sí, con el extra Pagos en línea, en Trastienda y Trastienda Plus. Su cliente paga con tarjeta u OXXO y el dinero llega a la cuenta de Mercado Pago de su negocio. Mercado Pago cobra cerca de 3.5&nbsp;% por venta; nosotros no cobramos comisión. Sin el extra, su cliente le manda el pedido por WhatsApp y usted acuerda el pago.</p></details>
+<details><summary>¿La página acepta pagos en línea?</summary><p>Sí, con el extra Pagos en línea, en Trastienda y Trastienda Plus. Su cliente paga con tarjeta o transferencia y el dinero llega a la cuenta de Mercado Pago de su negocio. Mercado Pago cobra cerca de 3.5&nbsp;% por venta; nosotros no cobramos comisión. Sin el extra, su cliente le manda el pedido por WhatsApp y usted acuerda el pago.</p></details>
 </div>
 </div>
 </section>
@@ -541,7 +541,7 @@ const EJ={
   vv:'Hola, quiero pedir un pastel:\n• Tamaño: 20 personas\n• Pan: chocolate\n• Betún: rosa, con fresas\n• Mensaje: “Feliz cumple, Ana”\n• Entrega: sábado 13, de 12:00 a 13:00\n\nTotal: $1,040',resp:'¡Perfecto! Te lo aparto con $520 de anticipo.',ok:'Pedido listo en 3 minutos'},
  cit:{av:'B',nom:'Su barbería',hoy:[['Hola, ¿tienes lugar hoy?','9:10'],['¿A qué hora?','9:42'],['¿Cuánto cuesta el corte con barba?','11:05'],['¿Y el sábado en la tarde?','12:30'],['¿Siguen abiertos?','14:18'],['Hola??','15:02']],
   vv:'Hola, quiero apartar una cita:\n• Servicio: corte y barba\n• Día: viernes 12\n• Hora: 5:00 p. m.\n• Barbero: el que esté disponible\n\nTotal: $250\nSoy Luis.',resp:'¡Listo, Luis! Queda tu cita el viernes a las 5:00 p. m.',ok:'Cita lista en 2 minutos'},
- pag:{av:'T',nom:'Su tienda',hoy:[['Hola, ¿cómo te pago?','9:05'],['¿Me pasas tu número de cuenta?','9:40'],['¿Aceptas tarjeta?','10:12'],['Ya te transferí, ¿te llegó?','11:30'],['¿Puedo pagar en OXXO?','12:45'],['Hola??','13:20']],
+ pag:{av:'T',nom:'Su tienda',hoy:[['Hola, ¿cómo te pago?','9:05'],['¿Me pasas tu número de cuenta?','9:40'],['¿Aceptas tarjeta?','10:12'],['Ya te transferí, ¿te llegó?','11:30'],['¿Me pasas la CLABE?','12:45'],['Hola??','13:20']],
   vv:'Hola, ya pagué mi pedido en su página:\n• 2 × Vela Lavanda y lino\n• Envío a domicilio\n\nTotal pagado: $650 con tarjeta\nPedido GA-1047',resp:'¡Gracias, Ana! Su pedido sale mañana.',ok:'Cobrado sin pedir número de cuenta'}};
 let giro='ped',vista='hoy';
 const pinta=()=>{const e=EJ[giro];
@@ -550,7 +550,7 @@ const pinta=()=>{const e=EJ[giro];
  const web=giro==='pag'&&vista!=='hoy';$('telChat').classList.toggle('web',web);
  $('cAv').textContent=web?'':e.av;$('cNom').textContent=web?'Su tienda':e.nom;$('cSub').textContent=web?'Página de pago de ejemplo':'WhatsApp de su negocio';clearTimeout(window.tPagoEj);
  if(web){$('msgs').innerHTML=`<div class="pw"><p class="pwT">Su pedido</p><div class="pwR"><span>2 × Vela Lavanda y lino</span><span>$560</span></div><div class="pwR"><span>Envío a domicilio</span><span>$90</span></div><div class="pwR pwTot"><span>Total</span><span>$650</span></div></div>
- <div class="pw pwFp" style="animation-delay:.25s"><p class="pwT">Forma de pago</p><div class="pwOp on"><i></i>Tarjeta de crédito o débito</div><div class="pwOp"><i></i>Efectivo en OXXO</div></div>
+ <div class="pw pwFp" style="animation-delay:.25s"><p class="pwT">Forma de pago</p><div class="pwOp on"><i></i>Tarjeta de crédito o débito</div><div class="pwOp"><i></i>Transferencia bancaria</div></div>
  <div class="pwBtn" id="pwBtn" style="animation-delay:.5s">Pagar $650</div><p class="pwSeg" style="animation-delay:.5s">Pago seguro · Ejemplo sin dinero real</p>`;
   window.tPagoEj=setTimeout(()=>{const b=$('pwBtn');if(!b)return;b.classList.add('toca');window.tPagoEj=setTimeout(()=>{if(!$('pwBtn'))return;const M=$('msgs');M.querySelectorAll('.pwFp,.pwSeg').forEach(x=>x.remove());b.insertAdjacentHTML('afterend',`<div class="pwOk"><b>✓ Pago aprobado con tarjeta</b><span>Pedido GA-1047 · Le enviamos la confirmación a su correo.</span></div>`);M.insertAdjacentHTML('beforeend',`<div class="ok" style="animation-delay:.4s">${e.ok}</div>`);b.textContent='Pagado';b.classList.add('listo')},900)},1600);return}
  $('msgs').innerHTML=vista==='hoy'
@@ -560,7 +560,7 @@ const pinta=()=>{const e=EJ[giro];
 $('vHoy').onclick=()=>{vista='hoy';pinta()};$('vVv').onclick=()=>{vista='vv';pinta()};
 $('gPed').onclick=()=>{giro='ped';pinta()};$('gCit').onclick=()=>{giro='cit';pinta()};$('gPag').onclick=()=>{giro='pag';pinta()};pinta();
 /* ---------- notificaciones que se salen del teléfono (vista Hoy) ---------- */
-(()=>{const T={ped:['¿precio?','Hola??','¿cuánto cuesta?','¿tienen de 30?','info','¿hacen envíos?','¿sigue disponible?','???','¿y de vainilla?'],cit:['¿tienes lugar?','Hola??','¿cuánto el corte?','¿hoy a las 6?','info','¿siguen abiertos?','???','¿y el sábado?'],pag:['¿me pasas tu cuenta?','¿aceptas tarjeta?','ya te deposité','¿te llegó?','¿CLABE?','¿pago en OXXO?','Hola??','???']};
+(()=>{const T={ped:['¿precio?','Hola??','¿cuánto cuesta?','¿tienen de 30?','info','¿hacen envíos?','¿sigue disponible?','???','¿y de vainilla?'],cit:['¿tienes lugar?','Hola??','¿cuánto el corte?','¿hoy a las 6?','info','¿siguen abiertos?','???','¿y el sábado?'],pag:['¿me pasas tu cuenta?','¿aceptas tarjeta?','ya te deposité','¿te llegó?','¿CLABE?','¿ya te llegó?','Hola??','???']};
  const box=$('burbujas'),tel=$('telChat'),rm=matchMedia('(prefers-reduced-motion: reduce)');let t=null,n=0,lado=0,visible=false;
  const una=()=>{if(vista!=='hoy'||!visible||document.hidden||rm.matches)return;if(box.children.length>=3)return;
   const L=T[giro],w=tel.offsetWidth,mov=innerWidth<700?Math.min(40,(innerWidth-w)/2+20):150;lado^=1;n=n%9+1;
@@ -603,7 +603,7 @@ const PLANES=[
 const x='<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M18 6 6 18M6 6l12 12"/></svg>';
 const mx=n=>'$'+n.toLocaleString('es-MX');
 let cobro=false;
-const plan=(p,pick)=>{const on=cobro&&p.cob,tot=p.p+(on?p.cob:0),nom=p.n+(on?' con pagos en línea':''),f=on?[...p.f,['ex','Pagos en línea: tarjeta y OXXO']]:p.f;
+const plan=(p,pick)=>{const on=cobro&&p.cob,tot=p.p+(on?p.cob:0),nom=p.n+(on?' con pagos en línea':''),f=on?[...p.f,['ex','Pagos en línea: tarjeta y transferencia']]:p.f;
  const add=p.cob?`<label class="addon"><input type="checkbox" class="swCobro" data-p="${p.id}"${cobro?' checked':''}><span class="sw" aria-hidden="true"></span><span class="t">Agregar pagos en línea <b>+${mx(p.cob)}</b>${p.id==='plus'?'<small>Con Trastienda cuesta $3,000</small>':''}</span></label>`:'<p class="noaddon">Pagos en línea no disponibles en este plan</p>';
  return `<article class="plan${pick?' pick':''}" data-id="${p.id}" aria-labelledby="n-${p.id}">${pick?'<span class="tag">Recomendado para usted</span>':''}<div><h3 id="n-${p.id}">${p.n}</h3><p class="para">${p.para}</p></div><div><div class="precio">${mx(tot)}<small>pago único</small></div>${on?`<p class="desg">Plan ${mx(p.p)} + pagos en línea ${mx(p.cob)}</p>`:''}<p class="dia">Menos de $${Math.ceil(tot/365)} al día, durante un año</p></div><ul>${f.map(([t,s])=>`<li class="${t}">${t==='no'?x:chk}<span>${s}</span></li>`).join('')}</ul>${add}<a class="btn" target="_blank" rel="noopener noreferrer" href="${wa('Hola, me interesa el plan '+nom+' de Trastienda 24. Mi negocio es: ')}">Quiero el plan ${p.n}</a><p class="inicio">Al aprobar su demo paga <span class="nw">${mx(tot/2)}</span></p></article>`};
 const elegir=(foco)=>{const q1=document.querySelector('[name=q1]:checked').value,q2=document.querySelector('[name=q2]:checked').value;const id=q2==='si'?'plus':(q1==='si'||cobro)?'trastienda':'esencial';$('cards').innerHTML=PLANES.map(p=>plan(p,p.id===id)).join('');const P=PLANES.find(p=>p.id===id);
