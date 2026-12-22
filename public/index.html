@@ -215,13 +215,15 @@ input[type=range]{width:100%;accent-color:#FF8A4C;height:44px;cursor:pointer}
 .portada img{max-height:360px;width:auto;border-radius:18px}
 .fuera{display:block;text-align:center;margin-top:16px;padding:8px 0;font-size:18px;font-weight:600;color:var(--cutx);text-underline-offset:4px}
 @media(max-width:900px){.demo .w{grid-template-columns:minmax(0,1fr);gap:40px}.pant2{height:640px}}
+@media(min-width:481px){.demo .giro{display:grid;grid-template-columns:1fr 1fr;max-width:390px;margin-inline:auto}.demo .giro button{padding-inline:8px}}
+@media(max-width:480px){.giro{flex-wrap:nowrap;gap:6px}.giro button{padding-inline:clamp(9px,3.4vw,16px)}}
 @media(max-width:700px){.demo .w{gap:24px}.demo .w>div:first-child{display:contents}.demo h2,.demo .lead{order:1;margin:0}.demo .pasos{order:2;margin:0}.demo .w>div:last-child{order:3}.demo .w>div:first-child>.btn{order:4}.pant2{height:min(76vh,640px)}.portada{position:static;padding:32px 20px}.portada img{max-width:240px}.tel2{border-radius:38px;padding:10px}.pant2{border-radius:30px}.fuera{display:block}}
 </style>
 <section class="demo sec-pad" id="demo" aria-labelledby="t-demo">
 <div class="w">
 <div>
 <h2 id="t-demo">Pruébelo como lo haría su cliente</h2>
-<p class="lead">Elija una tienda de ejemplo y úsela como si fuera su cliente.</p>
+<p class="lead">Elija un ejemplo y úselo como si fuera su cliente.</p>
 <ol class="pasos">
 <li><div><b>Elija lo que quiere</b><span>Tamaño, aroma o sabor, como lo haría su cliente.</span></div></li>
 <li><div><b>Observe cómo cambia el precio</b><span>Cada opción se suma al total, sin preguntarle a nadie.</span></div></li>
@@ -230,7 +232,7 @@ input[type=range]{width:100%;accent-color:#FF8A4C;height:44px;cursor:pointer}
 <a class="btn js-wa" href="https://wa.me/527225972043?text=Hola%2C%20quiero%20mi%20demo%20gratis%20de%20Trastienda%2024.%20Mi%20negocio%20es%3A%20" target="_blank" rel="noopener noreferrer" data-msg="demo">Quiero una así para mi negocio</a>
 </div>
 <div>
-<div class="giro" role="group" aria-label="Tienda de ejemplo"><button type="button" data-demo="velas" aria-pressed="true">Velas <span class="pl">· pago en línea</span></button><button type="button" data-demo="pasteleria" aria-pressed="false">Pastelería</button><button type="button" data-demo="spa" aria-pressed="false">Spa <span class="pl">· citas</span></button></div>
+<div class="giro" role="group" aria-label="Ejemplos"><button type="button" data-demo="velas" aria-pressed="true">Velas <span class="pl">· pago en línea</span></button><button type="button" data-demo="pasteleria" aria-pressed="false">Pastelería</button><button type="button" data-demo="spa" aria-pressed="false">Spa <span class="pl">· citas</span></button><button type="button" data-demo="carta" aria-pressed="false">Carta <span class="pl">· menú con QR</span></button></div>
 <div class="tel2">
 <div class="pant2" id="pant2">
 <iframe id="dFrame" title="Demo de Gala Ámbar · Velas" loading="lazy"></iframe>
@@ -538,10 +540,13 @@ $('nPre').addEventListener('input',calc);calc();
 
 const DEMOS={pasteleria:{n:'Pastelería Rosa Migajón',img:'demos/pasteleria/img/poster.webp',w:1100,h:1000,alt:'Pastel de chocolate con fresas y la frase Feliz cumple, Sofi',bg:'#fdf1f4',fg:'#4a0a1e',btn:'#b80f2e',btnfg:'#fff',url:'demos/pasteleria/index.html'},
  velas:{n:'Gala Ámbar · Velas',img:'demos/velas/img/lavanda.webp',w:736,h:1308,alt:'Vela en cerámica junto a un ramo de lavanda',bg:'#F3ECE2',fg:'#2B1C14',btn:'#2B1C14',btnfg:'#F3ECE2',url:'demos/velas/index.html'},
- spa:{n:'Grace · Spa',img:'demos/spa/img/geoda.webp',w:736,h:1308,alt:'Geoda de cuarzo blanco',bg:'#F8EDEB',fg:'#2B2523',btn:'#7A2E3B',btnfg:'#fff',url:'demos/spa/index.html'}};
+ spa:{n:'Grace · Spa',img:'demos/spa/img/geoda.webp',w:736,h:1308,alt:'Geoda de cuarzo blanco',bg:'#F8EDEB',fg:'#2B2523',btn:'#7A2E3B',btnfg:'#fff',url:'demos/spa/index.html'},
+ carta:{n:'Almíbar · Carta de café y pan',img:'demos/carta/img/avocado-toast.webp',w:720,h:900,alt:'Avocado toast con huevo estrellado y tocino',bg:'#D5CAB8',fg:'#3B1A10',btn:'#5A1409',btnfg:'#F3EDE1',url:'demos/carta/index.html',pasos:[['Elija una categoría','Toque una parte del baguette y llegue directo a esa sección.'],['Abra un platillo','Vea la foto, el precio y con qué va bien.'],['Pídalo a su mesero','Se abre con el QR de la mesa, sin descargar nada. Si cambia un precio, no hay que imprimir otra vez.']]}};
+const PASOS=[...document.querySelectorAll('#demo .pasos li')].map(l=>[l.querySelector('b').textContent,l.querySelector('span').textContent]);
 let demo='velas';
 const ponDemo=id=>{if(!DEMOS[id])return;demo=id;const d=DEMOS[id],f=$('dFrame');document.querySelectorAll('[data-demo]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.demo===id));
- $('pant2').style.background=d.bg;if(!anidada&&!f.src.endsWith(d.url))f.src=d.url;f.title='Demo de '+d.n;$('dFuera').href=d.url};
+ $('pant2').style.background=d.bg;if(!anidada&&!f.src.endsWith(d.url))f.src=d.url;f.title='Demo de '+d.n;$('dFuera').href=d.url;
+ (d.pasos||PASOS).forEach(([a,b],i)=>{const l=document.querySelectorAll('#demo .pasos li')[i];l.querySelector('b').textContent=a;l.querySelector('span').textContent=b})};
 document.querySelectorAll('[data-demo]').forEach(b=>b.onclick=()=>ponDemo(b.dataset.demo));
 ponDemo('velas');
 

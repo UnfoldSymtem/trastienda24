@@ -1,0 +1,625 @@
+<!DOCTYPE html>
+<html lang="es-MX">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Almíbar · Carta de café y panadería</title>
+<meta name="description" content="Carta digital de ejemplo para café y panadería: desayunos, sándwiches, bebidas, café y pan dulce. Ábrela desde el QR de tu mesa.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#F3EDE1">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%235A1409'/%3E%3Cpath d='M14 46c0-15 7-27 18-30 11 3 18 15 18 30' fill='none' stroke='%23F3EDE1' stroke-width='6' stroke-linecap='round'/%3E%3C/svg%3E">
+<style>
+@font-face{font-family:'Lexend';font-style:normal;font-weight:300;font-display:swap;src:url(../../fonts/lexend-latin-300-normal.woff2) format('woff2')}
+@font-face{font-family:'Lexend';font-style:normal;font-weight:400;font-display:swap;src:url(../../fonts/lexend-latin-400-normal.woff2) format('woff2')}
+@font-face{font-family:'Lexend';font-style:normal;font-weight:500;font-display:swap;src:url(../../fonts/lexend-latin-500-normal.woff2) format('woff2')}
+@font-face{font-family:'Lexend';font-style:normal;font-weight:700;font-display:swap;src:url(../../fonts/lexend-latin-700-normal.woff2) format('woff2')}
+</style>
+<style>
+/* 60 crema · 30 arena · 10 guinda (tomado de la carta de referencia) */
+:root{
+  color-scheme:light;
+  --crema:#F3EDE1;   /* 60 %: fondo y tarjetas dentro de los paneles */
+  --arena:#E9D6AE;   /* 30 %: barra y botones */
+  --arena-l:#EEE0C1; /* 30 %: panel de cada sección */
+  --guinda:#5A1409;  /* 10 %: títulos, precios, selección */
+  --tinta:#3B1A10;
+  --gris:#6B4C3E;
+  --linea:#DDC9A2;
+  --r:20px;
+  --ease:cubic-bezier(.2,.8,.2,1);
+}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--crema);color:var(--tinta);font:400 16px/1.5 Lexend,system-ui,sans-serif;-webkit-tap-highlight-color:transparent}
+img{display:block;max-width:100%}
+button{font:inherit;color:inherit;-webkit-tap-highlight-color:transparent}
+h1,h2,h3,p{margin:0}
+.carta{max-width:520px;margin:0 auto;padding-bottom:calc(28px + env(safe-area-inset-bottom))}
+:focus-visible{outline:3px solid var(--guinda);outline-offset:3px;border-radius:10px}
+.precio{font-weight:700;color:var(--guinda);font-size:17px;white-space:nowrap;font-variant-numeric:lining-nums tabular-nums}
+
+/* Encabezado */
+.top{padding:22px 20px 16px;display:flex;align-items:center;gap:14px}
+.sello{border:0;padding:0;cursor:pointer;width:52px;height:52px;border-radius:16px;background:var(--guinda);display:grid;place-items:center;flex:none}
+.sello svg{width:30px;height:30px}
+.marca{font-weight:700;white-space:nowrap;font-size:clamp(20px,7.1vw,26px);line-height:1;color:var(--guinda);letter-spacing:-.01em}
+.marca span{font-weight:300}
+.donde{margin-top:6px;font-size:clamp(11.5px,3.7vw,14px);color:var(--gris)}
+
+/* Categorías: cada una es una parte del baguette y todas caben sin deslizar */
+.tab{--c:#DDAE6C;--d:#A8692B;position:relative;border:0;padding:0 6px;background:none;color:var(--guinda);font-weight:500;cursor:pointer;transition:color .25s,transform .15s}
+.tab:active{transform:scale(.97)}
+.tab{touch-action:manipulation;user-select:none;-webkit-user-select:none}
+.tab *{pointer-events:none}
+.tab svg{position:absolute;inset:0;width:100%;height:100%;overflow:visible}
+.tab span{position:relative}
+.tab .f{fill:var(--c);transition:fill .25s}
+.tab .l,.tab .p{fill:none;stroke:var(--d);stroke-width:1.8;stroke-linecap:round;vector-effect:non-scaling-stroke;transition:stroke .25s}
+.tab .p{stroke-width:3.4}
+.tab .o{fill:var(--d);transition:fill .25s}
+.tab .m{fill:#F7E8C4;transition:fill .25s}
+.tab.jamon{--c:#E9B3A5;--d:#B96F60}
+.tab.jamon .m{fill:#F6D9CE}
+.tab.queso{--c:#F3D887;--d:#D9B14F}
+.tab.hoja{--c:#BCC68E;--d:#78864A}
+/* la guinda marca la sección donde vas */
+.fila .tab[aria-current="true"]{--c:var(--guinda);color:var(--crema)}
+.fila .tab.tab[aria-current="true"] .m{fill:#8A3A2A}
+/* una sola línea, siempre visible: debajo del nombre y fija arriba al bajar */
+.tabs{position:sticky;top:0;z-index:5;background:var(--crema)}
+.fila{display:grid;grid-template-columns:74fr 83fr 66fr 60fr 66fr;gap:3px;padding:7px 6px 6px}
+.fila .tab{height:48px;padding:0;font-size:clamp(10.5px,3.1vw,13px);line-height:1.08}
+.fila .l,.fila .o{display:none}
+.fila .pan span{top:2px}
+.fila .base span{top:2.5px}
+.fila .queso span{top:-2px}
+.avance{height:2px;background:var(--linea)}
+.avance i{display:block;height:100%;background:var(--guinda);transform-origin:0 50%;transform:scaleX(0)}
+
+/* Cada sección es un solo panel */
+.sec{padding:26px 16px 0;scroll-margin-top:62px}
+.sec-h{display:flex;align-items:baseline;justify-content:space-between;gap:12px;padding:0 4px}
+.sec h2{font-size:28px;font-weight:700;color:var(--guinda);line-height:1.1}
+.nota{padding:4px 4px 12px;color:var(--gris);font-size:14px}
+.panel{background:var(--arena-l);border-radius:26px;padding:10px}
+
+/* Platillo destacado de la casa */
+.reco{display:block;width:100%;text-align:left;border:0;padding:0;background:var(--crema);border-radius:var(--r);overflow:hidden;cursor:pointer;margin-bottom:10px}
+.reco .foto{display:block;position:relative;aspect-ratio:1/1;overflow:hidden}
+.reco img{width:100%;height:100%;object-fit:cover;object-position:50% 55%;transition:transform .5s var(--ease)}
+.reco .chip{position:absolute;left:12px;top:12px;background:var(--crema);color:var(--guinda);font-weight:500;font-size:14px;padding:7px 13px;border-radius:999px}
+.reco .txt{display:block;padding:14px 16px 16px}
+.reco .n{display:flex;justify-content:space-between;gap:12px;align-items:baseline}
+.reco .h{font-size:22px;font-weight:700;color:var(--guinda);line-height:1.15}
+.reco .d{display:block;margin-top:4px;color:var(--gris);font-size:15px}
+
+/* Estrellas: tarjetas crema dentro del panel */
+.estrellas{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-bottom:4px}
+.est{border:0;padding:0;text-align:left;background:var(--crema);border-radius:var(--r);overflow:hidden;cursor:pointer;display:flex;flex-direction:column}
+.est .ft{display:block;aspect-ratio:4/5;overflow:hidden}
+.est img,.it .th img{width:100%;height:100%;object-fit:cover;transition:transform .5s var(--ease)}
+.est .cuerpo{padding:11px 12px 13px;display:flex;flex-direction:column;gap:4px;flex:1}
+.est .h{display:block;font-size:16px;font-weight:500;line-height:1.25}
+.est .precio{margin-top:auto;padding-top:2px}
+.ancha{grid-column:1/-1;flex-direction:row}
+.ancha .ft{width:42%;flex:none}
+.ancha .cuerpo{padding:16px;justify-content:center}
+.ancha .h{font-size:18px}
+.ancha .d{display:block;color:var(--gris);font-size:14px;line-height:1.45}
+.reco,.est{transition:box-shadow .25s,transform .15s}
+.reco:active,.est:active{transform:scale(.985)}
+@media (hover:hover){
+  .reco:hover img,.est:hover img,.it:hover .th img{transform:scale(1.03)}
+  .est:hover,.reco:hover{box-shadow:0 6px 18px rgba(90,20,9,.10)}
+}
+
+/* Filas: un solo molde para todo */
+.lista{list-style:none;margin:0;padding:0 6px}
+.lista li+li{border-top:1px solid var(--linea)}
+.it{width:100%;border:0;background:none;text-align:left;cursor:pointer;display:flex;gap:14px;align-items:center;padding:13px 4px;min-height:60px;border-radius:12px;transition:background .2s}
+.it:active{background:rgba(233,214,174,.8)}
+@media (hover:hover){.it:hover{background:rgba(233,214,174,.55)}}
+.it .th{display:block;width:56px;height:56px;border-radius:14px;overflow:hidden;flex:none;background:var(--arena)}
+.it .t{display:block;flex:1}
+.it .n{display:flex;justify-content:space-between;gap:12px;align-items:baseline}
+.it .h{font-size:16px;font-weight:500;line-height:1.3}
+.it .d{display:block;color:var(--gris);font-size:14px;line-height:1.45;margin-top:2px}
+.etq{display:inline-block;margin-left:6px;font-size:12px;font-weight:500;color:var(--guinda);background:var(--crema);border-radius:6px;padding:1px 7px;vertical-align:2px}
+/* Café: la misma fila, con dos tamaños */
+.tam{display:flex;justify-content:flex-end;color:var(--gris);font-size:13px;padding:6px 10px 2px}
+.tam span,.it .p2{width:58px;flex:none;text-align:right}
+.it .p2{font-weight:700;color:var(--guinda);font-variant-numeric:lining-nums tabular-nums}
+.it .p2.vacio{color:var(--gris);font-weight:400;opacity:.6}
+.extras{margin:2px 6px 4px;padding:12px 4px 6px;border-top:1px solid var(--linea);font-size:14px;color:var(--gris)}
+
+/* Hilo entre secciones */
+.sigue{display:flex;align-items:center;justify-content:space-between;width:100%;margin-top:6px;border:0;background:var(--guinda);color:var(--crema);font-weight:500;font-size:15px;min-height:52px;padding:0 16px;border-radius:16px;cursor:pointer;transition:background .2s}
+.sigue svg{width:20px;height:20px;transition:transform .2s;flex:none}
+@media (hover:hover){.sigue:hover{background:#6E1D10}.sigue:hover svg{transform:translateY(2px)}}
+
+/* Pie */
+.pie{margin:26px 16px 0;background:var(--arena-l);border-radius:26px;padding:22px 20px}
+.pie h2{font-size:18px;font-weight:700;color:var(--guinda)}
+.pie p{font-size:14px;margin-top:6px}
+.pie .leyenda{margin-top:16px;padding-top:14px;border-top:1px solid var(--linea);color:var(--gris);font-size:13px}
+.pie a{color:var(--guinda)}
+
+/* Ficha del platillo */
+dialog.ficha{padding:0;border:0;margin:auto auto 0;width:100%;max-width:520px;max-height:92dvh;border-radius:26px 26px 0 0;background:var(--crema);color:var(--tinta);overflow:auto;overscroll-behavior:contain}
+dialog.ficha::backdrop{background:rgba(40,14,6,.45)}
+dialog.ficha[open]{animation:sube .32s var(--ease)}
+@keyframes sube{from{transform:translateY(48px);opacity:.5}to{transform:none;opacity:1}}
+.ficha .agarre{width:44px;height:5px;border-radius:9px;background:var(--linea);margin:10px auto 0}
+.ficha .cerrar{position:absolute;right:14px;top:14px;width:44px;height:44px;border-radius:50%;border:0;background:var(--crema);color:var(--guinda);display:grid;place-items:center;cursor:pointer;z-index:2}
+.ficha .cerrar svg{width:20px;height:20px}
+.ficha .fimg{margin:12px 16px 0;border-radius:20px;overflow:hidden;aspect-ratio:4/3;background:var(--arena)}
+.ficha .fimg img{width:100%;height:100%;object-fit:cover}
+.ficha .fcuerpo{padding:16px 22px calc(18px + env(safe-area-inset-bottom))}
+.ficha .ruta{font-size:13px;color:var(--gris)}
+.ficha .fn{display:flex;justify-content:space-between;gap:16px;align-items:baseline;margin-top:2px}
+.ficha h2{font-size:24px;font-weight:700;color:var(--guinda);line-height:1.15}
+.ficha .fp{font-size:22px}
+.ficha .tams{display:flex;gap:8px;margin-top:10px}
+.ficha .tams span{background:var(--arena-l);border-radius:12px;padding:6px 12px;font-size:14px}
+.ficha .tams b{color:var(--guinda);margin-left:6px}
+.ficha .fdesc{margin-top:8px;font-size:16px}
+.ficha .fetq{margin-top:10px}
+.ficha .fetq .etq{margin:0 6px 0 0;font-size:13px;padding:3px 9px;background:var(--arena-l)}
+.ficha .vbc{margin-top:18px}
+.ficha .vbc h3{margin:0 0 8px;font-size:15px;font-weight:500;color:var(--gris)}
+.ficha .pares{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.par{display:flex;align-items:center;gap:10px;border:0;background:var(--arena-l);border-radius:16px;padding:8px;text-align:left;cursor:pointer;min-height:60px;transition:background .2s}
+@media (hover:hover){.par:hover{background:var(--arena)}}
+.par:active{background:var(--arena)}
+.par .pi{width:44px;height:44px;border-radius:11px;overflow:hidden;flex:none;background:var(--arena);display:grid;place-items:center;color:var(--guinda)}
+.par .pi img{width:100%;height:100%;object-fit:cover}
+.par .pi svg{width:22px;height:22px}
+.par .pn{display:block;font-size:13.5px;font-weight:500;line-height:1.25}
+.par .pp{display:block;font-size:14px;font-weight:700;color:var(--guinda)}
+.ficha .nav{display:flex;gap:8px;margin-top:16px}
+.ficha .nav button{flex:1;display:flex;align-items:center;gap:6px;min-height:48px;border:1px solid var(--linea);background:none;border-radius:14px;padding:0 12px;cursor:pointer;color:var(--guinda);font-size:14px;font-weight:500;text-align:left}
+.ficha .nav button:last-child{justify-content:flex-end;text-align:right}
+.ficha .nav button[disabled]{visibility:hidden}
+.ficha .nav svg{width:18px;height:18px;flex:none}
+.ficha .nav span{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.ficha .pide{margin-top:14px;text-align:center;font-size:14px;color:var(--gris)}
+.ficha.sinfoto .cerrar{top:18px}
+.ficha.sinfoto .fcuerpo{padding-top:26px}
+.ficha.sinfoto .ruta{padding-right:54px}
+.ficha .cambia{animation:cambia .28s var(--ease)}
+@keyframes cambia{from{opacity:0;transform:translateX(var(--dx,0px))}to{opacity:1;transform:none}}
+
+::view-transition-group(foto){animation-duration:.38s;animation-timing-function:cubic-bezier(.2,.8,.2,1)}
+
+/* Entrada: el baguette cae, se cierra y se abre en la carta */
+#intro{display:none;position:fixed;inset:0;z-index:50;background:#D5CAB8;touch-action:none;cursor:pointer}
+#intro.corre{background:none}
+#intro canvas{position:absolute;inset:0;display:block;width:100%;height:100%}
+html.intro{overflow:hidden}
+html.intro #intro{display:block}
+
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{transition:none!important;animation:none!important}}
+</style>
+<script>try{if((self!==top||!localStorage.getItem('almibar-entrada'))&&!matchMedia('(prefers-reduced-motion: reduce)').matches)document.documentElement.classList.add('intro')}catch(e){}</script>
+</head>
+<body>
+<div id="intro" aria-hidden="true"><canvas></canvas><canvas></canvas></div>
+<div class="carta">
+
+<header class="top" id="top">
+  <button class="sello" id="sello" aria-label="Ver la entrada otra vez"><svg viewBox="0 0 64 64"><path d="M14 46c0-15 7-27 18-30 11 3 18 15 18 30" fill="none" stroke="#F3EDE1" stroke-width="6" stroke-linecap="round"/><path d="M24 46c0-8 3-15 8-17 5 2 8 9 8 17" fill="none" stroke="#E9D6AE" stroke-width="5" stroke-linecap="round"/></svg></button>
+  <div>
+    <h1 class="marca">Almíbar <span>café y pan</span></h1>
+    <p class="donde">Colonia Los Fresnos, Valle del Roble</p>
+  </div>
+</header>
+
+<nav class="tabs" id="tabs" aria-label="Categorías de la carta">
+  <div class="fila"><button class="tab pan tapa" data-ir="desayunos" aria-current="true"><svg viewBox="0 0 134 58" preserveAspectRatio="none" aria-hidden="true"><path class="f" d="M4 42C2 24 14 12 34 8 46 3 58 7 68 5 82 2 92 6 102 8 122 12 133 25 130 42 129 49 124 51 117 51L17 51C9 51 5 49 4 42Z"/><path class="l" d="M30 17q8-7 19-7M58 15q8-6 19-6M86 15q8-4 17 0"/></svg><span>Desayunos</span></button><button class="tab jamon" data-ir="sandwiches"><svg viewBox="0 0 150 58" preserveAspectRatio="none" aria-hidden="true"><path class="f" d="M5 25C3 12 15 4 30 8 40 11 45 4 60 4 74 4 78 11 92 8 108 3 122 3 133 10 146 18 149 30 141 39 134 47 123 44 115 50 104 57 92 53 82 49 72 46 64 55 50 55 37 55 33 47 22 48 9 48 6 37 5 25Z"/><path class="m" d="M22 48C9 48 6 37 5 25 5 35 12 41 22 41 34 41 38 48 50 48 64 48 72 40 82 43 92 47 104 50 115 43 123 38 134 41 141 33 144 30 145 26 145 23 147 29 146 34 141 39 134 47 123 44 115 50 104 57 92 53 82 49 72 46 64 55 50 55 37 55 33 47 22 48Z"/><path class="l" d="M30 8C17 10 11 20 16 28 20 34 28 30 26 24 24 20 19 22 20 25M115 43C128 39 139 30 133 20 129 14 120 17 122 23 124 27 129 25 128 22M60 4C54 6 52 9 51 13M92 8C87 9 84 11 83 14"/></svg><span>Sándwiches</span></button><button class="tab queso" data-ir="frias"><svg viewBox="0 0 152 58" preserveAspectRatio="none" aria-hidden="true"><path class="f" d="M10 7L139 4C145 4 148 8 147 13L143 41C142 45 139 46 135 46L124 46C121 46 121 50 120 53 119 57 113 57 112 53 111 49 111 46 107 46L54 47C50 47 50 50 48 50 45 51 44 47 41 47L12 48C7 48 5 45 5 41L4 14C4 9 6 7 10 7Z"/><circle class="o" cx="16" cy="17" r="4.5"/><circle class="o" cx="136" cy="15" r="3.5"/><circle class="o" cx="131" cy="38" r="3.8"/><circle class="o" cx="24" cy="40" r="2.6"/><circle class="o" cx="84" cy="10" r="2.4"/></svg><span>Bebidas<br>frías</span></button><button class="tab hoja" data-ir="cafe"><svg viewBox="0 0 122 58" preserveAspectRatio="none" aria-hidden="true"><path class="f" d="M3 30C8 26 13 26 17 24 14 18 18 10 26 12 30 13 32 16 35 16 36 8 46 2 53 7 57 10 57 13 61 13 66 5 77 3 82 9 85 13 84 16 88 18 98 15 112 20 119 29 112 40 98 43 88 40 84 42 85 46 81 49 75 55 65 51 61 45 57 45 57 48 53 50 46 55 36 50 35 43 31 43 29 46 25 46 17 47 14 40 17 35 12 34 8 33 3 30Z"/><path class="l" d="M3 30H27M92 29H114M26 29q-2-7-3-10M26 30q-3 5-3 9M43 17q3-3 6-5M73 17q3-3 5-4M46 45q2-1 4 0M70 45q3 1 5-1M97 29q3-4 7-4M97 30q3 4 7 5"/></svg><span>Café</span></button><button class="tab pan base" data-ir="pan"><svg viewBox="0 0 152 58" preserveAspectRatio="none" aria-hidden="true"><path class="f" d="M4 9C4 5 8 3 13 3L139 3C144 3 148 5 148 9 150 38 141 55 122 56L30 56C11 55 2 38 4 9Z"/><path class="m" d="M4 9C4 5 8 3 13 3L139 3C144 3 148 5 148 9 147 12 138 12 128 11 110 9 96 13 76 11 56 9 42 13 22 11 12 10 5 12 4 9Z"/></svg><span>Pan y<br>postres</span></button></div>
+  <div class="avance" aria-hidden="true"><i id="avance"></i></div>
+</nav>
+
+<main>
+  <section class="sec" id="desayunos" aria-labelledby="h-des" data-n="Desayunos">
+    <div class="sec-h"><h2 id="h-des">Desayunos</h2></div>
+    <p class="nota">Todos los días, de 7:30 a 13:00</p>
+    <div class="panel">
+      <button class="reco" data-p="avocado"><span class="foto"><img src="img/avocado-toast.webp" alt="Avocado toast con huevo estrellado y tocino sobre pan de masa madre" width="720" height="900"><span class="chip">La favorita de la casa</span></span><span class="txt"><span class="n"><span class="h">Avocado toast</span><span class="precio">$149</span></span><span class="d">Masa madre, aguacate con limón, huevo estrellado y tocino crujiente.</span></span></button>
+      <div class="estrellas">
+        <button class="est" data-p="salmon"><span class="ft"><img src="img/salmon-toast-s.webp" alt="Toast de salmón ahumado con queso crema y cebolla morada" width="360" height="450"></span><span class="cuerpo"><span class="h">Toast de salmón ahumado</span><span class="precio">$172</span></span></button>
+        <button class="est" data-p="omelette"><span class="ft"><img src="img/omelette-s.webp" alt="Omelette con champiñones, espinaca y aguacate" width="360" height="450"></span><span class="cuerpo"><span class="h">Omelette de champiñones</span><span class="precio">$138</span></span></button>
+      </div>
+      <ul class="lista">
+        <li><button class="it" data-p="bowl"><span class="th"><img src="img/bowl-s.webp" alt="" width="360" height="450"></span><span class="t"><span class="n"><span class="h">Bowl de res y camote</span><span class="precio">$158</span></span><span class="d">Res molida, camote asado, cottage y aguacate.</span></span></button></li>
+        <li><button class="it" data-p="chilaquiles"><span class="t"><span class="n"><span class="h">Chilaquiles verdes <span class="etq">Picante</span></span><span class="precio">$128</span></span><span class="d">Con pollo o huevo, crema, queso fresco y cebolla.</span></span></button></li>
+        <li><button class="it" data-p="hotcakes"><span class="t"><span class="n"><span class="h">Hotcakes de mantequilla</span><span class="precio">$112</span></span><span class="d">Tres piezas con miel de maple y frutos rojos.</span></span></button></li>
+        <li><button class="it" data-p="yogurt"><span class="t"><span class="n"><span class="h">Yogurt con granola</span><span class="precio">$89</span></span><span class="d">Granola de la casa, plátano y miel.</span></span></button></li>
+      </ul>
+      <button class="sigue" data-ir="sandwiches"><span>Sándwiches</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M6 13l6 6 6-6"/></svg></button>
+    </div>
+  </section>
+
+  <section class="sec" id="sandwiches" aria-labelledby="h-san" data-n="Sándwiches">
+    <div class="sec-h"><h2 id="h-san">Sándwiches</h2></div>
+    <p class="nota">En pan horneado aquí cada mañana</p>
+    <div class="panel">
+      <div class="estrellas">
+        <button class="est" data-p="chipotle"><span class="ft"><img src="img/pollo-chipotle-s.webp" alt="Sándwich de pollo al chipotle en pan integral" width="360" height="450" loading="lazy"></span><span class="cuerpo"><span class="h">Pollo al chipotle</span><span class="precio">$135</span></span></button>
+        <button class="est" data-p="baguette"><span class="ft"><img src="img/baguette-caprese-s.webp" alt="Baguette caprese con jitomate, mozzarella, pesto y albahaca" width="360" height="450" loading="lazy"></span><span class="cuerpo"><span class="h">Baguette caprese</span><span class="precio">$142</span></span></button>
+      </div>
+      <ul class="lista">
+        <li><button class="it" data-p="croissantjq"><span class="t"><span class="n"><span class="h">Croissant de jamón y queso</span><span class="precio">$98</span></span><span class="d">Gratinado, con un toque de mostaza dulce.</span></span></button></li>
+        <li><button class="it" data-p="caprese"><span class="t"><span class="n"><span class="h">Baguette de jamón y queso</span><span class="precio">$118</span></span><span class="d">Jamón de pierna, manchego, arúgula y mantequilla.</span></span></button></li>
+        <li><button class="it" data-p="pavo"><span class="t"><span class="n"><span class="h">Club de pavo</span><span class="precio">$132</span></span><span class="d">Pavo, tocino, lechuga y jitomate en pan de caja.</span></span></button></li>
+      </ul>
+      <button class="sigue" data-ir="frias"><span>Bebidas frías</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M6 13l6 6 6-6"/></svg></button>
+    </div>
+  </section>
+
+  <section class="sec" id="frias" aria-labelledby="h-fri" data-n="Bebidas frías">
+    <div class="sec-h"><h2 id="h-fri">Bebidas frías</h2></div>
+    <p class="nota">Con leche entera, deslactosada, de avena o de almendra</p>
+    <div class="panel">
+      <div class="estrellas">
+        <button class="est" data-p="matcha"><span class="ft"><img src="img/matcha-latte-s.webp" alt="Matcha latte helado en vaso de cristal" width="360" height="450" loading="lazy"></span><span class="cuerpo"><span class="h">Matcha latte helado</span><span class="precio">$79</span></span></button>
+        <button class="est" data-p="iced"><span class="ft"><img src="img/iced-latte-s.webp" alt="Iced latte con hielos de café" width="360" height="450" loading="lazy"></span><span class="cuerpo"><span class="h">Iced latte con hielo de café</span><span class="precio">$72</span></span></button>
+      </div>
+      <ul class="lista">
+        <li><button class="it" data-p="mango"><span class="th"><img src="img/jugo-mango-s.webp" alt="" width="360" height="450" loading="lazy"></span><span class="t"><span class="n"><span class="h">Jugo de mango y naranja</span><span class="precio">$58</span></span><span class="d">Recién hecho, sin azúcar añadida.</span></span></button></li>
+        <li><button class="it" data-p="verde"><span class="th"><img src="img/jugo-verde-s.webp" alt="" width="360" height="450" loading="lazy"></span><span class="t"><span class="n"><span class="h">Jugo verde</span><span class="precio">$58</span></span><span class="d">Nopal, piña, apio y pepino.</span></span></button></li>
+        <li><button class="it" data-p="coldbrew"><span class="t"><span class="n"><span class="h">Cold brew</span><span class="precio">$64</span></span><span class="d">Reposado 18 horas. Suave y sin amargor.</span></span></button></li>
+        <li><button class="it" data-p="chai"><span class="t"><span class="n"><span class="h">Chai helado</span><span class="precio">$68</span></span><span class="d">Especiado, con canela y un toque de vainilla.</span></span></button></li>
+      </ul>
+      <button class="sigue" data-ir="cafe"><span>Café</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M6 13l6 6 6-6"/></svg></button>
+    </div>
+  </section>
+
+  <section class="sec" id="cafe" aria-labelledby="h-caf" data-n="Café">
+    <div class="sec-h"><h2 id="h-caf">Café</h2></div>
+    <p class="nota">Grano de la sierra, tostado cada semana</p>
+    <div class="panel">
+      <div class="tam" aria-hidden="true"><span>Chico</span><span>Grande</span></div>
+      <ul class="lista">
+        <li><button class="it" data-p="espresso"><span class="t"><span class="h">Espresso</span></span><span class="p2">$42</span><span class="p2 vacio">–</span></button></li>
+        <li><button class="it" data-p="americano"><span class="t"><span class="h">Americano</span></span><span class="p2">$45</span><span class="p2">$52</span></button></li>
+        <li><button class="it" data-p="cappuccino"><span class="t"><span class="h">Cappuccino</span></span><span class="p2">$58</span><span class="p2">$66</span></button></li>
+        <li><button class="it" data-p="latte"><span class="t"><span class="h">Latte</span></span><span class="p2">$60</span><span class="p2">$68</span></button></li>
+        <li><button class="it" data-p="flatwhite"><span class="t"><span class="h">Flat white</span></span><span class="p2">$64</span><span class="p2 vacio">–</span></button></li>
+        <li><button class="it" data-p="mocha"><span class="t"><span class="h">Mocha</span></span><span class="p2">$66</span><span class="p2">$74</span></button></li>
+        <li><button class="it" data-p="chocolate"><span class="t"><span class="h">Chocolate caliente</span></span><span class="p2">$58</span><span class="p2">$66</span></button></li>
+      </ul>
+      <p class="extras">Shot extra $15. Leche vegetal $12. Jarabe de vainilla o caramelo $10.</p>
+      <button class="sigue" data-ir="pan"><span>Pan y postres</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M6 13l6 6 6-6"/></svg></button>
+    </div>
+  </section>
+
+  <section class="sec" id="pan" aria-labelledby="h-pan" data-n="Pan y postres">
+    <div class="sec-h"><h2 id="h-pan">Pan y postres</h2></div>
+    <p class="nota">Recién horneado. Cuando se acaba, se acaba.</p>
+    <div class="panel">
+      <div class="estrellas">
+        <button class="est ancha" data-p="affogato"><span class="ft"><img src="img/affogato-s.webp" alt="Affogato con helado de vainilla, caramelo y canela" width="360" height="450" loading="lazy"></span><span class="cuerpo"><span class="h">Affogato</span><span class="d">Helado de vainilla bañado en espresso, con caramelo y canela.</span><span class="precio">$78</span></span></button>
+      </div>
+      <ul class="lista">
+        <li><button class="it" data-p="croissant"><span class="t"><span class="n"><span class="h">Croissant de mantequilla</span><span class="precio">$45</span></span></span></button></li>
+        <li><button class="it" data-p="painchoc"><span class="t"><span class="n"><span class="h">Pain au chocolat</span><span class="precio">$52</span></span></span></button></li>
+        <li><button class="it" data-p="rol"><span class="t"><span class="n"><span class="h">Rol de canela</span><span class="precio">$58</span></span></span></button></li>
+        <li><button class="it" data-p="concha"><span class="t"><span class="n"><span class="h">Concha de vainilla</span><span class="precio">$28</span></span></span></button></li>
+        <li><button class="it" data-p="banana"><span class="t"><span class="n"><span class="h">Pan de plátano con nuez</span><span class="precio">$55</span></span></span></button></li>
+        <li><button class="it" data-p="galleta"><span class="t"><span class="n"><span class="h">Galleta de chispas de chocolate</span><span class="precio">$35</span></span></span></button></li>
+      </ul>
+      <button class="sigue" data-ir="top"><span>Volver al inicio</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19V5M6 11l6-6 6 6"/></svg></button>
+    </div>
+  </section>
+</main>
+
+<footer class="pie">
+  <h2>¿Listo para pedir?</h2>
+  <p>Llama a tu mesero y dile el nombre del platillo. Precios en pesos mexicanos.</p>
+  <p>Abierto todos los días, de 7:30 a 20:00.</p>
+  <p class="leyenda">Carta de ejemplo hecha por <a href="../../index.html" target="_top">Trastienda 24</a>. El negocio, los precios y las descripciones son ficticios.</p>
+</footer>
+</div>
+
+<dialog class="ficha" id="ficha" aria-labelledby="f-n">
+  <div class="agarre" aria-hidden="true"></div>
+  <button class="cerrar" id="cerrar" aria-label="Cerrar"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+  <div class="fimg" id="f-img"><img alt="" id="f-foto"></div>
+  <div class="fcuerpo" id="f-cuerpo">
+    <p class="ruta" id="f-r"></p>
+    <div class="fn"><h2 id="f-n"></h2><span class="precio fp" id="f-p"></span></div>
+    <div class="tams" id="f-t"></div>
+    <p class="fdesc" id="f-d"></p>
+    <p class="fetq" id="f-e"></p>
+    <div class="vbc"><h3>Va bien con</h3><div class="pares" id="f-v"></div></div>
+    <div class="nav"><button id="f-ant"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 6l-6 6 6 6"/></svg><span></span></button><button id="f-sig"><span></span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></button></div>
+    <p class="pide">Para pedirlo, díselo a tu mesero.</p>
+  </div>
+</dialog>
+
+<script>
+(()=>{
+// nombre, precio (o [chico, grande]), descripción, foto, etiquetas, va bien con
+const P={
+ avocado:['Avocado toast','149','Pan de masa madre tostado, aguacate machacado con limón y sal de grano, huevo estrellado y tocino crujiente.','avocado-toast',[],['iced','verde']],
+ salmon:['Toast de salmón ahumado','172','Masa madre con queso crema batido, salmón ahumado, cebolla morada, arúgula y alcaparras.','salmon-toast',[],['matcha','coldbrew']],
+ omelette:['Omelette de champiñones','138','Tres huevos con champiñones salteados, espinaca y finas hierbas. Con aguacate en rebanadas.','omelette',['Vegetariano'],['mango','americano']],
+ bowl:['Bowl de res y camote','158','Res molida sazonada, camote asado, queso cottage y aguacate. Lleno y sin pan.','bowl',['Sin gluten'],['verde','coldbrew']],
+ chilaquiles:['Chilaquiles verdes','128','Totopos en salsa verde de la casa, con pollo deshebrado o huevo, crema, queso fresco y cebolla.','',['Picante'],['mango','americano']],
+ hotcakes:['Hotcakes de mantequilla','112','Tres hotcakes esponjosos con mantequilla, miel de maple y frutos rojos.','',['Vegetariano'],['latte','chocolate']],
+ yogurt:['Yogurt con granola','89','Yogurt natural, granola horneada aquí, plátano y miel de abeja.','',['Vegetariano'],['matcha','cappuccino']],
+ chipotle:['Pollo al chipotle','135','Pollo deshebrado en aderezo de chipotle, lechuga y aguacate en pan integral.','pollo-chipotle',['Picante'],['coldbrew','mango']],
+ baguette:['Baguette caprese','142','Jitomate, mozzarella fresca, pesto y hojas de albahaca en pan rústico.','baguette-caprese',['Vegetariano'],['iced','verde']],
+ croissantjq:['Croissant de jamón y queso','98','Croissant de mantequilla gratinado con jamón, queso y un toque de mostaza dulce.','',[],['cappuccino','mango']],
+ caprese:['Baguette de jamón y queso','118','Baguette crujiente con jamón de pierna, queso manchego, arúgula y mantequilla.','baguette',[],['coldbrew','chai']],
+ pavo:['Club de pavo','132','Pavo, tocino, lechuga y jitomate en pan de caja tostado. Con papas de la casa.','',[],['coldbrew','mango']],
+ matcha:['Matcha latte helado','79','Matcha ceremonial batido a mano con leche fría y hielo.','matcha-latte',[],['croissant','banana']],
+ iced:['Iced latte con hielo de café','72','Espresso doble con leche fría y hielos hechos de café, para que no se agüe.','iced-latte',[],['avocado','rol']],
+ mango:['Jugo de mango y naranja','58','Mango y naranja recién exprimidos, sin azúcar añadida.','jugo-mango',['Vegano'],['avocado','hotcakes']],
+ verde:['Jugo verde','58','Nopal, piña, apio y pepino, recién hecho.','jugo-verde',['Vegano'],['bowl','salmon']],
+ coldbrew:['Cold brew','64','Café reposado en frío durante 18 horas. Suave y sin amargor.','',['Vegano'],['galleta','croissantjq']],
+ chai:['Chai helado','68','Té negro con especias, leche fría, canela y vainilla.','',[],['rol','banana']],
+ espresso:['Espresso','42','Un shot doble, intenso y con crema. Solo en tamaño chico.','',[],['affogato','galleta']],
+ americano:['Americano',['45','52'],'Espresso alargado con agua caliente.','',[],['croissant','concha']],
+ cappuccino:['Cappuccino',['58','66'],'Espresso con leche vaporizada y mucha espuma.','',[],['croissant','painchoc']],
+ latte:['Latte',['60','68'],'Espresso con leche vaporizada, suave y cremoso.','',[],['rol','concha']],
+ flatwhite:['Flat white','64','Doble espresso con poca leche, sedosa. Solo en tamaño chico.','',[],['painchoc','banana']],
+ mocha:['Mocha',['66','74'],'Espresso, chocolate oscuro y leche vaporizada.','',[],['galleta','rol']],
+ chocolate:['Chocolate caliente',['58','66'],'Chocolate de mesa batido con leche, espumoso.','',['Vegetariano'],['concha','rol']],
+ affogato:['Affogato','78','Una bola de helado de vainilla bañada en espresso caliente, con caramelo y canela.','affogato',['Vegetariano'],['galleta','banana']],
+ croissant:['Croissant de mantequilla','45','Hojaldrado y crujiente, horneado cada mañana.','',['Vegetariano'],['cappuccino','matcha']],
+ painchoc:['Pain au chocolat','52','Masa de croissant con dos barras de chocolate oscuro.','',['Vegetariano'],['latte','flatwhite']],
+ rol:['Rol de canela','58','Suave, con mucha canela y glaseado de queso crema.','',['Vegetariano'],['americano','iced']],
+ concha:['Concha de vainilla','28','La de siempre: pan suave con costra de vainilla.','',['Vegetariano'],['chocolate','latte']],
+ banana:['Pan de plátano con nuez','55','Rebanada gruesa de pan de plátano maduro con nuez.','',['Vegetariano'],['americano','chai']],
+ galleta:['Galleta de chispas de chocolate','35','Crujiente por fuera, suave por dentro.','',['Vegetariano'],['iced','mocha']]
+};
+const $=id=>document.getElementById(id),d=$('ficha');
+const sinMov=()=>matchMedia('(prefers-reduced-motion: reduce)').matches;
+const btns=[...document.querySelectorAll('main [data-p]')];
+const orden=btns.map(b=>b.dataset.p);
+const seccion={};btns.forEach(b=>seccion[b.dataset.p]=b.closest('.sec'));
+const precioTxt=p=>Array.isArray(p)?p[0]:p;
+const SVG='http://www.w3.org/2000/svg';
+const ICO={desayunos:['M4 13a8 8 0 0 0 16 0z','M3 13h18','M9 9c0-2 1-3 1-4','M14 9c0-2 1-3 1-4'],sandwiches:['M3 15l9-9 9 9z','M3 15v3h18v-3'],frias:['M7 4h10l-1.5 16h-7z','M8 9h8'],cafe:['M5 9h11v5a5 5 0 0 1-5 5h-1a5 5 0 0 1-5-5z','M16 10h2a2 2 0 0 1 0 4h-2','M9 3v3','M12 3v3'],pan:['M4 15c0-5 4-9 8-9s8 4 8 9c0 2-2 3-4 3H8c-2 0-4-1-4-3z','M9 10l1 4','M15 10l-1 4','M12 9v5']};
+function icono(sec){const s=document.createElementNS(SVG,'svg');s.setAttribute('viewBox','0 0 24 24');s.setAttribute('fill','none');s.setAttribute('stroke','currentColor');s.setAttribute('stroke-width','1.8');s.setAttribute('stroke-linecap','round');s.setAttribute('stroke-linejoin','round');
+  ICO[sec].forEach(dd=>{const p=document.createElementNS(SVG,'path');p.setAttribute('d',dd);s.append(p)});return s}
+let actualP=null,origen=null;
+
+function llenar(id){
+  const p=P[id];actualP=id;
+  $('f-r').textContent=seccion[id].dataset.n;
+  $('f-n').textContent=p[0];
+  const t=$('f-t');t.replaceChildren();
+  if(Array.isArray(p[1])){$('f-p').textContent='';[['Chico',p[1][0]],['Grande',p[1][1]]].forEach(([a,b])=>{const s=document.createElement('span');s.textContent=a;const x=document.createElement('b');x.textContent='$'+b;s.append(x);t.append(s)});t.hidden=false}
+  else{$('f-p').textContent='$'+p[1];t.hidden=true}
+  $('f-d').textContent=p[2];
+  $('f-e').replaceChildren(...p[4].map(x=>{const s=document.createElement('span');s.className='etq';s.textContent=x;return s}));$('f-e').hidden=!p[4].length;
+  if(p[3]){$('f-foto').src='img/'+p[3]+'.webp';$('f-foto').alt=p[0];$('f-img').hidden=false;d.classList.remove('sinfoto')}
+  else{$('f-img').hidden=true;$('f-foto').removeAttribute('src');d.classList.add('sinfoto')}
+  $('f-v').replaceChildren(...p[5].map(k=>{const q=P[k],b=document.createElement('button');b.className='par';b.type='button';
+    const pi=document.createElement('span');pi.className='pi';
+    if(q[3]){const im=document.createElement('img');im.src='img/'+q[3]+'-s.webp';im.alt='';pi.append(im)}else pi.append(icono(seccion[k].id));
+    const tx=document.createElement('span'),n=document.createElement('span'),pr=document.createElement('span');
+    n.className='pn';n.textContent=q[0];pr.className='pp';pr.textContent='$'+precioTxt(q[1]);tx.append(n,pr);
+    b.append(pi,tx);b.addEventListener('click',()=>cambiar(k,0));return b}));
+  const i=orden.indexOf(id),a=$('f-ant'),s=$('f-sig'),ant=orden[i-1],sig=orden[i+1];
+  a.disabled=!ant;s.disabled=!sig;
+  if(ant){a.querySelector('span').textContent=P[ant][0];a.setAttribute('aria-label','Anterior: '+P[ant][0])}
+  if(sig){s.querySelector('span').textContent=P[sig][0];s.setAttribute('aria-label','Siguiente: '+P[sig][0])}
+}
+function cambiar(id,dir){
+  llenar(id);d.scrollTo({top:0,behavior:sinMov()?'auto':'smooth'});
+  d.style.setProperty('--dx',(dir*24)+'px');
+  [$('f-img'),$('f-cuerpo')].forEach(e=>{e.classList.remove('cambia');void e.offsetWidth;e.classList.add('cambia')});
+  origen=document.querySelector('main [data-p="'+id+'"]');   // al cerrar, la carta queda en ese platillo
+}
+$('f-ant').addEventListener('click',()=>{const i=orden.indexOf(actualP);if(orden[i-1])cambiar(orden[i-1],-1)});
+$('f-sig').addEventListener('click',()=>{const i=orden.indexOf(actualP);if(orden[i+1])cambiar(orden[i+1],1)});
+
+function abrir(b){
+  const id=b.dataset.p;if(!P[id])return;origen=b;
+  const img=b.querySelector('img');
+  if(document.startViewTransition&&img&&P[id][3]&&!sinMov()){
+    img.style.viewTransitionName='foto';
+    const vt=document.startViewTransition(()=>{img.style.viewTransitionName='';llenar(id);$('f-foto').style.viewTransitionName='foto';d.showModal();d.scrollTop=0});
+    vt.finished.finally(()=>{$('f-foto').style.viewTransitionName=''});
+  }else{llenar(id);d.showModal();d.scrollTop=0}
+}
+btns.forEach(b=>b.addEventListener('click',()=>abrir(b)));
+
+function cerrar(){
+  const img=origen&&origen.querySelector('img'),r=img&&img.getBoundingClientRect();
+  const visible=r&&r.bottom>70&&r.top<innerHeight;
+  if(document.startViewTransition&&visible&&!$('f-img').hidden&&!sinMov()){
+    $('f-foto').style.viewTransitionName='foto';
+    const vt=document.startViewTransition(()=>{$('f-foto').style.viewTransitionName='';img.style.viewTransitionName='foto';d.close()});
+    vt.finished.finally(()=>{img.style.viewTransitionName=''});
+  }else d.close();
+}
+$('cerrar').addEventListener('click',cerrar);
+d.addEventListener('click',e=>{if(e.target===d)cerrar()});
+d.addEventListener('cancel',e=>{e.preventDefault();cerrar()});
+d.addEventListener('close',()=>{if(!origen)return;origen.focus({preventScroll:true});
+  const r=origen.getBoundingClientRect();if(r.top<70||r.bottom>innerHeight)origen.scrollIntoView({block:'center',behavior:sinMov()?'auto':'smooth'})});
+// gestos: hacia abajo cierra; a los lados cambia de platillo
+let x0=null,y0=null,arriba=false;
+d.addEventListener('touchstart',e=>{x0=e.touches[0].clientX;y0=e.touches[0].clientY;arriba=d.scrollTop<=0},{passive:true});
+d.addEventListener('touchend',e=>{if(x0===null)return;const dx=e.changedTouches[0].clientX-x0,dy=e.changedTouches[0].clientY-y0;x0=null;
+  if(arriba&&dy>90&&Math.abs(dy)>Math.abs(dx))cerrar();
+  else if(Math.abs(dx)>70&&Math.abs(dx)>Math.abs(dy)*1.4){const i=orden.indexOf(actualP),k=orden[i+(dx<0?1:-1)];if(k)cambiar(k,dx<0?1:-1)}},{passive:true});
+
+// Barra de categorías conectada al scroll
+const tabs=[...document.querySelectorAll('.tab')],av=$('avance');
+const secs=[...document.querySelectorAll('.sec')];
+function marcar(id,suave=true){tabs.forEach(t=>{const on=t.dataset.ir===id;t.setAttribute('aria-current',on?'true':'false');
+})}
+let actual='desayunos',meta=null,espera=0,tocado=false;
+const ALTO=62,maximo=()=>document.documentElement.scrollHeight-innerHeight;
+const destino=id=>id==='top'?0:Math.min(maximo(),Math.max(0,Math.round($(id).getBoundingClientRect().top+scrollY-ALTO)));
+// va a la sección y no cambia la marca hasta que la carta se detiene; si algo la frenó, la termina de llevar
+function ir(id){
+  meta=id;tocado=false;if(id!=='top'){actual=id;marcar(id)}
+  scrollTo({top:destino(id),behavior:sinMov()?'auto':'smooth'});reposo(450);
+}
+function reposo(ms){clearTimeout(espera);espera=setTimeout(()=>{const m=meta;meta=null;
+  if(m&&!tocado&&Math.abs(destino(m)-scrollY)>6)scrollTo({top:destino(m),behavior:'instant'});
+  if(tocado||m==='top')revisar()},ms)}
+['touchmove','wheel'].forEach(e=>addEventListener(e,()=>{tocado=true},{passive:true}));
+document.querySelectorAll('[data-ir]').forEach(b=>b.addEventListener('click',()=>ir(b.dataset.ir)));
+function revisar(){
+  const max=document.documentElement.scrollHeight-innerHeight;
+  av.style.transform='scaleX('+(max>0?Math.min(1,scrollY/max):0)+')';
+  if(meta){reposo(160);return}
+  let id=secs[0].id;for(const s of secs){if(s.getBoundingClientRect().top<130)id=s.id}
+  if(scrollY>=max-4)id=secs[secs.length-1].id;
+  if(id!==actual){actual=id;marcar(id)}
+}
+let pend=false;addEventListener('scroll',()=>{if(!pend){pend=true;requestAnimationFrame(()=>{pend=false;revisar()})}},{passive:true});
+addEventListener('resize',()=>marcar(actual,false));
+document.fonts&&document.fonts.ready.then(()=>marcar(actual,false));
+marcar(actual,false);revisar();
+// Fotos: si una falla, se vuelve a pedir; y al terminar de abrir se piden todas las demás
+const fotos=[...document.querySelectorAll('main img')];
+fotos.forEach(im=>{const base=im.getAttribute('src');let n=0;
+  const otra=()=>{im.style.visibility='hidden';if(n>=5)return;n++;setTimeout(()=>{im.loading='eager';im.src=base+(n>1?'?r='+n:'')},[0,300,900,2000,4000,8000][n])};
+  im.addEventListener('error',otra);im.addEventListener('load',()=>{im.style.visibility=''});
+  if(im.complete&&im.getAttribute('loading')!=='lazy'&&!im.naturalWidth)otra();
+  addEventListener('online',()=>{if(im.style.visibility){n=0;otra()}});
+});
+// en la ficha, si falla la foto grande se usa la chica
+$('f-foto').addEventListener('error',e=>{const s=e.target.getAttribute('src');if(s&&!s.includes('-s.webp'))e.target.src=s.replace('.webp','-s.webp')});
+const todas=()=>setTimeout(()=>fotos.forEach(i=>{i.loading='eager'}),1200);
+document.readyState==='complete'?todas():addEventListener('load',todas);
+})();
+</script>
+<script>
+(()=>{
+// Entrada de la carta. Todo ocurre en 2.6 s: cae separado, se cierra y se abre en el menú.
+const R=document.documentElement,caja=document.getElementById('intro'),[cm,cv]=caja.querySelectorAll('canvas'),fondo=cm.getContext('2d'),c=cv.getContext('2d');
+const guardar=()=>{try{if(self===top)localStorage.setItem('almibar-entrada','1')}catch(e){}};
+const CAPAS=['rug','h4','q3','h3','q2','h2','q1','h1','top'],TODO=['bot',...CAPAS],SOM=['top','ham','rug','bot'],I={};let carga=null,vivo=false,cuadro=0;
+// solo dos archivos: el muro y una hoja con todas las piezas
+const A={'ham-m':[0,0,344,570],'rug':[348,0,902,474],'top':[0,574,794,470],'bot':[798,574,700,430],'h3':[0,1048,646,396],'h1':[650,1048,486,386],'rug-m':[0,1448,451,357],'top-m':[455,1448,397,355],'bot-m':[856,1448,350,335],'h4':[0,1809,534,322],'h2':[538,1809,584,304],'q2':[1126,1809,310,210],'q3':[0,2135,324,178],'q1':[328,2135,288,156],'ham-s':[620,2135,118,144],'rug-s':[742,2135,145,91],'top-s':[891,2135,131,91],'bot-s':[1026,2135,120,86],'h3-s':[1150,2135,113,82],'h1-s':[1267,2135,93,80],'h4-s':[1364,2135,99,72],'h2-s':[0,2317,105,70],'q2-s':[109,2317,71,58],'q3-s':[184,2317,72,54],'q1-s':[260,2317,68,52],'mig':[332,2317,288,48]};
+const cargar=()=>carga||(carga=Promise.all(['muro','piezas'].map(n=>{const i=new Image();i.src='img/intro/'+n+'.webp';I[n]=i;return i.decode()})).catch(e=>{carga=null;throw e}));
+const pinta=(n,x,y,w,h)=>{const a=A[n];c.drawImage(I.piezas,a[0],a[1],a[2],a[3],x,y,w,h)};
+// medidas de cada pieza en la foto (respecto al centro de la pila)
+const Z={top:{x:0.5,y:-344.5,w:397,h:235},ham:{x:8,y:-63,w:344,h:450},rug:{x:2.5,y:205.5,w:451,h:237},bot:{x:10,y:356.5,w:350,h:215},h1:{x:58.5,y:-191.5,w:243,h:193},q1:{x:-44,y:-171,w:144,h:78},h2:{x:-4,y:-109,w:292,h:152},q2:{x:57.5,y:-28.5,w:155,h:105},h3:{x:12.5,y:10,w:323,h:198},q3:{x:-29,y:53.5,w:162,h:89},h4:{x:-30.5,y:81.5,w:267,h:161}};
+const CY=274,SUELO=CY+62,T={suelta:.62,abre:1.45,fin:2.55};
+const cl=(v,a=0,b=1)=>v<a?a:v>b?b:v,mix=(a,b,t)=>a+(b-a)*t,sua=t=>t*t*(3-2*t);
+const tramo=(t,a,b)=>cl((t-a)/(b-a));
+// cerrado: x, orilla que asoma (respecto al pan de abajo), giro y qué tanto se acuesta
+const C={rug:{x:4,b:27,r:-.47,f:.5},h4:{x:-26,b:25,r:-.40,f:.62},q3:{x:-34,b:9,r:-.44,f:.6},h3:{x:14,b:5,r:-.50,f:.42},q2:{x:58,b:-5,r:-.44,f:.6},h2:{x:-8,b:-13,r:-.42,f:.52},q1:{x:-52,b:-25,r:-.62,f:.6},h1:{x:34,b:-31,r:-.42,f:.5}};
+for(const n in C){const k=C[n];k.y=k.b-Z[n].h/2*k.f+k.x*-.51}
+C.top={x:6,y:-116,r:-.01,f:1};
+// física: cada pieza cae por su peso y se posa en la de abajo. Nada sube ni rebota: al acercarse solo pierde velocidad
+const PASO=1/1920,G=3900,N=CAPAS.length,SIM=[];
+const entra=t=>-1400*Math.pow(1-Math.min(1,t/.86),3);
+(()=>{
+  const y=TODO.map(n=>Z[n].y+entra(T.suelta)),v0=(entra(T.suelta)-entra(T.suelta-.001))/.001,v=TODO.map(()=>v0);
+  const rep=CAPAS.map((n,i)=>(i?C[CAPAS[i-1]].y:0)-C[n].y),sep=rep.map((q,i)=>Math.min(q,y[i]-y[i+1]));
+  const y0=y[0];
+  for(let s=0;s*PASO<2.3;s++){
+    const t=s*PASO;if(s%8===0)SIM.push(y.slice());
+    // el pan de abajo solo termina de bajar, cada vez más despacio
+    const ab=y0+(SUELO-y0)*(1-Math.exp(-t*v0/(SUELO-y0)));v[0]=(ab-y[0])/PASO;y[0]=ab;
+    for(let i=1;i<=N;i++){
+      const h=mix(sep[i-1],rep[i-1],sua(cl((t-.1-.012*i)/.3))),falta=Math.max(0,Math.min(y[i-1]-h,y[0]+C[CAPAS[i-1]].y)-y[i]);
+      v[i]=Math.max(0,Math.min(v[i]+G*PASO,v[i-1]+falta*26));y[i]+=v[i]*PASO;
+    }
+  }
+})();
+const sim=(i,t)=>{const q=cl((t-T.suelta)*240,0,SIM.length-1.001),a=Math.floor(q);return mix(SIM[a][i],SIM[a+1][i],q-a)};
+const GIRO={bot:.10,rug:-.14,ham:.10,top:-.16};
+function pose(n,t){
+  const i=TODO.indexOf(n),z=Z[n],k=C[n],g=GIRO[n]??GIRO.ham,ant=Math.pow(1-Math.min(1,t),2);
+  let y=t<T.suelta?z.y+entra(t):sim(i,t),x=z.x,r=g*ant*1.6,f=1,s=1;
+  if(i){
+    const D0=Z.bot.y-z.y+k.y,D=t<T.suelta?D0:sim(0,t)+k.y-y,a=cl(1-D/Math.max(D0,1),0,1.12);
+    const p=Math.min(1,a),q=n==='top'?sua(p):p*p*p;
+    x=mix(x,k.x,sua(p));r=mix(r,k.r,q);f=mix(1,k.f,q)*(a>1?1-(a-1)*.6:1);
+  }else{const p=sua(tramo(t,T.suelta,1.15));x=mix(x,0,p);r=mix(r,-.02,p)}
+  // se abre: el pan de arriba sube, lo demás baja y las capas se vuelven a separar
+  const o=tramo(t,T.abre,T.abre+1.04),w=o*o*(1.25-.25*o)*(1+.35*o*o);
+  if(n==='top'){y-=w*760;r-=w*.2;x-=w*20;s=1+w*.12}
+  else{y+=w*(540-(i?i*9:0));s=1+w*.1;x+=w*(i%2?-16:14);if(i){const u=sua(cl(w*1.7));f=mix(f,.95,u);r=mix(r,-.05,u)}else r+=w*.14}
+  return{x,y,r,f,s,o};
+}
+// el jamón completo (solo para su sombra y para la caída rápida)
+const conj=t=>{const a=pose('h2',t),b=pose('h3',t);return{x:Z.ham.x*.8,y:(a.y+b.y)/2+2,r:(a.r+b.r)/2,f:mix(1,.36,cl((2-a.f-b.f)/1.06)),s:a.s}};
+let sem=7;const az=()=>(sem=(sem*16807)%2147483647)/2147483647;
+const TG=1.13;
+const MIG=[...Array(30)].map((_,i)=>{const b=i>13;return{b,i:Math.floor(az()*6),x:b?(az()-.5)*300:(az()-.5)*470,y:(az()-.5)*860,vx:(az()-.5)*(b?460:40),vy:b?-20-az()*150:0,g:az()*6,vg:(az()-.5)*11,s:3+az()*5}});
+// el muro va en su propio lienzo y se pinta una sola vez: así cada cuadro cuesta poco
+function muro(W,H,d){
+  const e=Math.max(W/736,H/1318);fondo.setTransform(d,0,0,d,0,0);fondo.globalAlpha=1;fondo.globalCompositeOperation='source-over';fondo.imageSmoothingQuality='high';
+  fondo.drawImage(I.muro,W/2-368*e,Math.max(H-1318*e,Math.min(0,H*.82-1065*e)),736*e,1318*e);
+}
+function dibujar(t,W,H,K,d){
+  const cx=W/2,cy=H*.44;
+  c.setTransform(1,0,0,1,0,0);c.globalAlpha=1;c.clearRect(0,0,cv.width,cv.height);
+  const P={ham:conj(t)};TODO.forEach(n=>P[n]=pose(n,t));
+  const poner=(n,dx,dy,f)=>{const p=P[n];c.setTransform(d*K,0,0,d*K,d*(cx+(p.x+dx)*K),d*(cy+(p.y+dy)*K));c.rotate(p.r);c.scale(p.s,p.s*p.f);f(Z[n])};
+  const som=(n,dx,dy,a,g)=>poner(n,dx,dy,()=>{const i=A[n+'-s'],w=i[2]*4*g,h=i[3]*4*g;c.globalAlpha=a;pinta(n+'-s',-w/2,-h/2,w,h)});
+  SOM.forEach(n=>som(n,185,95,.34,1.06));
+  const o=P.top.o;
+  if(o>0){
+    const inc=mix(-.5,-.16,sua(o)),L=W+H,med=cy+(CY+10)*K,ar=Math.min(med,cy+(P.top.y+58)*K),ab=Math.max(med,cy+(P.bot.y-24)*K);
+    const pt=(yy,s)=>[cx+s*L,yy+s*L*Math.tan(inc)],franja=q=>{q.beginPath();q.moveTo(...pt(ar,-1));q.lineTo(...pt(ar,1));q.lineTo(...pt(ab,1));q.lineTo(...pt(ab,-1));q.closePath()};
+    [fondo,c].forEach(q=>{q.setTransform(d,0,0,d,0,0);q.globalAlpha=1;q.globalCompositeOperation='destination-out';franja(q);q.fill();q.globalCompositeOperation='source-over'});
+    c.save();franja(c);c.clip();const an=Math.max(1,Math.min(46,(ab-ar)/2));
+    [[ar,1],[ab,-1]].forEach(([yy,s])=>{c.save();c.translate(cx,yy);c.rotate(inc);const g=c.createLinearGradient(0,0,0,s*an);g.addColorStop(0,'rgba(62,30,14,.38)');g.addColorStop(.35,'rgba(62,30,14,.13)');g.addColorStop(1,'rgba(62,30,14,0)');c.fillStyle=g;c.fillRect(-L,s>0?0:-an,2*L,an);c.restore()});
+    c.restore();
+  }
+  const migas=del=>MIG.forEach((g,i)=>{if((i%5===0)!==del)return;let x,y,q=t;
+    if(g.b){q=t-TG;if(q<0)return;x=g.x+g.vx*q;y=CY-10+g.x*-.5+g.vy*q+1500*q*q}
+    else{x=g.x;y=g.y+entra(t)*1.1+1900*Math.pow(Math.max(0,t-.7),2)}
+    if(y>1100)return;
+    c.setTransform(d*K,0,0,d*K,d*(cx+x*K),d*(cy+y*K));c.rotate(g.g+g.vg*q);c.globalAlpha=1;c.drawImage(I.piezas,A.mig[0]+g.i*48,A.mig[1],48,48,-g.s,-g.s,g.s*2,g.s*2)});
+  migas(false);
+  const vel=(entra(t+.008)-entra(t-.008))/.016*K,b=t<T.suelta?cl((vel-900)/1100):0;
+  if(b>0)['bot','rug','ham','top'].forEach(n=>poner(n,0,0,z=>{c.globalAlpha=b;pinta(n+'-m',-z.w/2,-z.h/2-60,z.w,z.h+120)}));
+  if(b<1){
+    const junto=sua(tramo(t,.8,1.1))*(1-tramo(o,.15,.5));
+    TODO.forEach(n=>{
+      if(junto>0&&n!=='bot')som(n,n==='top'?2:3,n==='top'?24:n[0]==='q'?6:10,(n==='top'?.46:.34)*junto,.9);
+      poner(n,0,0,z=>{c.globalAlpha=1-b;pinta(n,-z.w/2,-z.h/2,z.w,z.h)})});
+  }
+  migas(true);c.globalAlpha=1;
+}
+// el menú se desglosa desde el centro del pan
+// (solo se mueve, sin escalar ni transparentar, para que no se trabe)
+const PARTES=()=>[...document.querySelectorAll('.top,.tabs,#desayunos .sec-h,#desayunos .nota,#desayunos .panel')];
+function desglosar(){
+  const cen=innerHeight*.66,dura=(T.fin-T.abre)*1000-60;
+  PARTES().forEach(x=>{if(!x.animate)return;const r=x.getBoundingClientRect(),m=Math.min(r.top+r.height/2,innerHeight*.75);
+    x.animate([{transform:'translateY('+Math.round((cen-m)*.5)+'px)'},{transform:'none'}],{duration:dura,easing:'cubic-bezier(.3,.7,.2,1)',fill:'backwards'})});
+}
+const capas=v=>PARTES().forEach(x=>x.style.willChange=v);
+function terminar(){if(!vivo)return;vivo=false;cancelAnimationFrame(cuadro);guardar();R.classList.remove('intro');caja.classList.remove('corre');capas('');cv.width=cv.height=cm.width=cm.height=1}
+function empezar(){
+  vivo=true;scrollTo({top:0,behavior:'instant'});R.classList.add('intro');capas('transform');
+  const plazo=new Promise((_,no)=>setTimeout(no,2500)),plato=document.querySelector('.reco img');
+  Promise.race([Promise.all([cargar(),plato.decode().catch(()=>{}),document.fonts?document.fonts.ready:0]),plazo]).then(()=>{
+    if(!vivo)return;
+    const W=caja.clientWidth,H=caja.clientHeight,d=Math.min(devicePixelRatio||1,2),K=Math.min(W/520,H/1170);
+    [cm,cv].forEach(q=>{q.width=Math.round(W*d);q.height=Math.round(H*d)});c.imageSmoothingQuality='medium';
+    muro(W,H,d);dibujar(.3,W,H,K,d);dibujar(1.3,W,H,K,d);   // ensayo: deja las imágenes listas antes de empezar
+    c.setTransform(1,0,0,1,0,0);c.clearRect(0,0,cv.width,cv.height);
+    let t=0,ult=0,abierto=false,n=0;
+    const paso=ahora=>{if(!vivo)return;
+      if(n++<2){ult=ahora;caja.classList.add('corre');cuadro=requestAnimationFrame(paso);return}
+      t+=Math.min(.034,(ahora-ult)/1000);ult=ahora;          // si el teléfono se atrasa, no brinca
+      if(t>=T.fin)return terminar();
+      if(!abierto&&t>=T.abre){abierto=true;desglosar()}
+      dibujar(t,W,H,K,d);cuadro=requestAnimationFrame(paso)};
+    cuadro=requestAnimationFrame(paso);
+  }).catch(terminar);
+}
+caja.addEventListener('click',terminar);   // un toque la salta
+document.getElementById('sello').addEventListener('click',()=>{if(!vivo&&!matchMedia('(prefers-reduced-motion: reduce)').matches)empezar()});
+if(R.classList.contains('intro'))empezar();
+})();
+</script>
+</body>
+</html>
